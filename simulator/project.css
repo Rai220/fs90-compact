@@ -1,0 +1,198 @@
+/* Shared by the launcher and both self-contained WebGL labs. */
+:root {
+  color-scheme: light;
+  --project-paper: #f6f6f0;
+  --project-card: #fffefa;
+  --project-ink: #1a2921;
+  --project-muted: #526359;
+  --project-line: #c8cfc4;
+  --project-green: #18523c;
+  --project-tint: #edf3e9;
+  --project-focus: #117899;
+  --project-radius: 10px;
+  --project-font: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --project-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --project-gutter: clamp(14px, 3.6vw, 54px);
+}
+.project-page {
+  margin: 0; color: var(--project-ink); background: var(--project-paper);
+  font: 15px/1.45 var(--project-font);
+  --ink: var(--project-ink); --muted: var(--project-muted); --green: var(--project-green);
+  --surface: var(--project-paper); --line: var(--project-line); --rule: var(--project-line);
+  --bg: var(--project-paper); --panel: var(--project-card); --lime: var(--project-green); --mono: var(--project-mono);
+}
+.project-page *, .project-page *::before, .project-page *::after { box-sizing: border-box; }
+.project-home .shell { max-width: none; padding: 0; }
+.project-page .project-masthead {
+  display: block; width: 100%; max-width: none; margin: 0; padding: 0;
+  background: var(--project-paper); border: 0; border-bottom: 1px solid var(--project-line);
+}
+.project-masthead .project-masthead-inner, .project-page .project-main, .project-home .shell > main {
+  max-width: 1320px; margin: 0 auto; padding-inline: var(--project-gutter);
+}
+.project-masthead .project-masthead-inner {
+  min-height: 58px; display: flex; justify-content: space-between; align-items: center; gap: 15px;
+}
+.project-page .project-brand {
+  display: inline-flex; align-items: center; gap: 10px; white-space: nowrap;
+  color: var(--project-ink); text-decoration: none; font: 700 16px/1.2 var(--project-font); letter-spacing: -.035em;
+}
+.project-masthead .project-mark {
+  display: inline-block; width: 25px; height: 20px; flex: 0 0 auto; background: var(--project-green);
+  clip-path: polygon(0 27%,46% 27%,59% 0,83% 0,100% 23%,86% 41%,73% 42%,66% 100%,52% 100%,50% 58%,26% 58%,15% 100%,0 100%,13% 51%);
+}
+.project-links { display: flex; gap: clamp(10px, 2vw, 24px); align-items: center; }
+.project-masthead .project-links a { color: var(--project-green); font-size: 13px; font-weight: 620; text-decoration: none; white-space: nowrap; }
+.project-masthead .project-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.project-masthead .project-links span { display: inline; }
+.project-page .project-main, .project-home .shell > main { padding-top: clamp(20px, 2.8vw, 36px); padding-bottom: 40px; }
+.project-page h1 {
+  margin: 0; color: var(--project-ink); font: 680 clamp(32px, 4.4vw, 57px)/1.02 var(--project-font);
+  letter-spacing: -.055em; text-wrap: balance;
+}
+.project-intro { display: flex; align-items: end; justify-content: space-between; gap: 14px 24px; margin-bottom: 22px; }
+.project-intro p, .project-home .intro { color: var(--project-muted); margin: 8px 0 0; font-size: 14px; }
+.project-home .intro { margin-bottom: 22px; }
+.project-actions { display: flex; align-items: center; flex-wrap: wrap; justify-content: end; gap: 10px; }
+.model-switch { display: inline-flex; gap: 3px; max-width: 100%; border: 1px solid var(--project-line); padding: 3px; border-radius: 9px; background: #ecefe7; }
+.model-switch > * {
+  display: flex; align-items: baseline; justify-content: center; gap: 6px; flex-wrap: wrap;
+  color: var(--project-muted); font: 650 13px/1.2 var(--project-font); text-decoration: none;
+  min-width: 0; border-radius: 6px; padding: 8px 11px;
+}
+.model-switch small { color: inherit; font-size: 11px; font-weight: 500; white-space: nowrap; }
+.model-switch [aria-current] { background: var(--project-green); color: #fff; }
+.model-switch a:hover { background: #dfe7db; color: var(--project-ink); }
+.project-page :is(a,button,input,select,summary):focus-visible { outline: 3px solid var(--project-focus); outline-offset: 2px; }
+.project-page :is(input,select,button) { font-family: var(--project-font); accent-color: var(--project-green); }
+.project-home #launch, .project-sim .primary, .project-sim .transport .primary {
+  color: white; background: var(--project-green); border-color: var(--project-green); font-weight: 650;
+}
+.project-home #launch:hover, .project-sim .primary:hover { color: white; background: #0c3f2b; }
+.project-sim :is(button,.file) { border-radius: 6px; }
+.project-sim button:disabled { opacity: .55; }
+.project-sim .layout, .project-sim .workspace {
+  align-items: start; grid-template-columns: minmax(0, 1fr) minmax(260px, 30%); gap: 16px;
+}
+.project-sim :is(.controls,.viewport,.tele,.stagebox,.workspace>aside,.below>section,#gripPanel) {
+  border: 1px solid var(--project-line); background: var(--project-card); border-radius: var(--project-radius);
+}
+.project-sim .controls, .project-sim .workspace > aside { padding: clamp(14px, 1.5vw, 21px); }
+.project-sim :is(.viewport,.stagebox) { min-width: 0; overflow: hidden; }
+.project-sim #stage { height: clamp(310px, 46vh, 550px); border-radius: 0; }
+.project-sim :is(.controls,.tele,.pilot,.workspace,.below) h2 { font: 680 19px/1.2 var(--project-font); letter-spacing: -.032em; }
+.project-sim :is(.controls,.workspace>aside,.terrain-cadence,.posefields,.chart) :is(select,input[type=number]),
+.project-sim .transport button:not(.primary), .project-sim .bar button:not(.primary), .project-sim #openLeg {
+  color: var(--project-ink); background: var(--project-card); border: 1px solid var(--project-line); border-radius: 6px;
+}
+.project-sim :is(.transport,.bar) { display: flex; flex-wrap: wrap; align-items: center; min-height: 0; padding: 12px 15px; gap: 7px; }
+.project-sim :is(.transport,.bar) button, .project-sim #openLeg { min-height: 36px; padding: 6px 12px; font-size: 13px; font-weight: 620; }
+.project-sim #openLeg { margin: 0; white-space: nowrap; }
+.project-sim .stagebox .metrics { border-color: var(--project-line); gap: 10px 22px; }
+.project-sim .metrics small, .project-sim .small, .project-sim .hint, .project-sim #status { color: var(--project-muted); }
+.project-sim :is(.transport,.bar,.terrain-cadence,.cards,.chart,.scenarios) button:not([disabled]):hover { border-color: #718b78; }
+.project-sim .cards button { background: var(--project-card); color: var(--project-ink); }
+.project-sim .cards button[aria-pressed=true] { background: var(--project-tint); border-color: var(--project-green); color: var(--project-green); }
+.project-sim .cards canvas { filter: brightness(.57) saturate(.7); }
+.project-sim .transport .time { font-variant-numeric: tabular-nums; }
+.project-sim .params { border-color: var(--project-line); }
+.project-sim .feet span.on { background: var(--project-tint); color: var(--project-green); border-color: #799581; }
+.project-sim .livecell[aria-pressed=true] { outline-color: #658777; }
+.project-sim .livecell:hover { background: var(--project-tint); }
+.project-sim .livecell > span { color: color-mix(in srgb, var(--color) 45%, #15231b); }
+.project-sim .livecell i { background: linear-gradient(to right,var(--color) var(--fill),#d9dfd4 var(--fill)); }
+.project-sim .chart canvas, .project-sim .stat svg { background: #222b24; border-radius: 7px; }
+.project-sim .cameras button { color: #e5eadd; background: transparent; }
+.project-sim .cameras button[aria-pressed=true] { color: var(--project-ink); background: var(--project-tint); }
+.project-sim .hud .dot { background: #c1e7b3; }
+.project-sim .workspace > aside { display: flex; flex-direction: column; }
+.project-sim .workspace > aside > * { flex: 0 0 auto; }
+.project-sim .workspace > aside > .tools, .project-sim .workspace > aside > details { order: 2; }
+.project-sim .workspace > aside > .tools { margin-top: 12px; padding-top: 14px; border-top: 1px solid var(--project-line); }
+.project-sim .workspace > aside > label { font-size: 13px; margin: 5px 0; }
+.project-sim .workspace > aside select { font-size: 13px; }
+.project-sim .workspace > aside > h2 { margin: 0 0 10px; }
+.project-sim .workspace > aside details { margin-top: 12px; font-size: 13px; }
+.project-sim summary { color: var(--project-ink); cursor: pointer; }
+.project-sim .tools button { font-size: 13px; }
+.project-sim .motionpad button, .project-sim .pad button {
+  min-height: 36px; padding: 4px; background: var(--project-card); color: var(--project-ink);
+  border: 1px solid var(--project-line); border-radius: 6px; font-weight: 600;
+}
+.project-sim .motionpad button[aria-pressed=true], .project-sim .pad button[aria-pressed=true] {
+  background: var(--project-green); color: #fff; border-color: var(--project-green);
+}
+.project-sim .pad :nth-child(7) { grid-column: 2; }
+.terrain-manual {
+  display: grid; grid-template-columns: minmax(170px, .85fr) minmax(215px, 1.15fr); gap: 16px 24px;
+  border-top: 1px solid var(--project-line); padding: 16px;
+}
+.terrain-manual h2 { margin: 0; }
+.terrain-manual .pad { max-width: 320px; }
+.terrain-cadence { display: grid; align-content: start; gap: 7px; }
+.terrain-cadence label { display: grid; grid-template-columns: minmax(82px, .8fr) minmax(90px, 1.2fr); align-items: center; gap: 5px; font-size: 12px; }
+.terrain-cadence select { min-width: 0; width: 100%; font-size: 12px; padding: 5px; }
+.terrain-cadence small { color: var(--project-muted); font-size: 12px; }
+.project-sim #shoulderMotion { margin: 0; padding: 12px 16px; border-top: 1px solid var(--project-line); }
+.project-sim #shoulderMotion .tools { gap: 6px 9px; }
+.project-sim #shoulderMotion .tools label { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; }
+.shoulder-readings { display: flex; gap: 6px 14px; flex-wrap: wrap; margin-top: 10px; }
+.shoulder-reading { display: inline-flex; align-items: baseline; gap: 5px; font-size: 13px; }
+.shoulder-reading:nth-child(1) b { color: #14668a; }
+.shoulder-reading:nth-child(2) b { color: #99421c; }
+.shoulder-reading:nth-child(3) b { color: #6846a3; }
+.shoulder-reading:nth-child(4) b { color: #126952; }
+.shoulder-reading output { font-family: var(--project-mono); font-variant-numeric: tabular-nums; }
+.project-terrain .stagebox { display: flex; flex-direction: column; }
+.project-terrain .stagebox > #stage { order: -4; }
+.project-terrain .stagebox > .metrics { order: -3; }
+.project-terrain .stagebox > .bar { order: -2; }
+.project-terrain .terrain-manual { order: -1; }
+.project-sim .below > section { min-width: 0; overflow-x: auto; }
+.project-sim [hidden] { display: none !important; }
+
+@media (max-width: 920px) {
+  .project-intro { flex-wrap: wrap; align-items: start; }
+  .project-actions { justify-content: flex-start; }
+}
+@media (max-width: 820px) {
+  .project-sim .workspace, .project-sim .layout { grid-template-columns: minmax(0, 1fr); }
+  .project-sim #stage { height: clamp(235px, 41vh, 365px); min-height: 0; }
+}
+@media (max-width: 620px) {
+  .project-masthead .project-masthead-inner { flex-wrap: wrap; gap: 2px 10px; min-height: 0; padding-block: 9px; }
+  .project-masthead .project-links { flex-wrap: wrap; gap: 1px 15px; }
+  .project-masthead .project-links a { padding-block: 4px; }
+  .project-sim .project-main { padding-top: 18px; }
+  .project-sim #stage { height: clamp(205px, 32vh, 280px); }
+  .project-intro { display: grid; margin-bottom: 13px; gap: 11px; }
+  .project-page h1 { font-size: clamp(30px, 7.4vw, 40px); }
+  .project-actions { gap: 5px 8px; }
+  .project-actions #openLeg { min-height: 32px; padding: 4px 7px; font-size: 12px; }
+  .model-switch > * { gap: 3px 5px; padding: 7px 8px; font-size: 12px; }
+  .project-sim :is(.transport,.bar) { padding: 10px; gap: 5px; }
+  .project-sim :is(.transport,.bar) button { font-size: 12px; padding-inline: 7px; }
+  .project-sim .stagebox .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 12px; padding: 7px 10px; }
+  .project-sim .stagebox .metrics > div { display: flex; justify-content: space-between; gap: 2px; align-items: center; }
+  .project-sim .stagebox .metrics b { font-size: 14px; white-space: nowrap; }
+  .project-sim .stagebox .metrics small { font-size: 10px; }
+  .terrain-manual { grid-template-columns: minmax(0,1fr); gap: 12px; padding: 12px; }
+  .terrain-manual .pad { max-width: none; }
+  .project-sim .pilot { gap: 12px; }
+  .project-sim .chart select { max-width: 100%; }
+  .project-sim .chart label { min-width: 0; }
+}
+@media (max-width: 460px) {
+  .project-masthead .project-brand { font-size: 15px; }
+  .project-masthead .project-links { column-gap: 10px; }
+  .project-masthead .project-links a { font-size: 12px; }
+  .project-sim .project-masthead-inner { display: grid; gap: 2px; }
+  .project-sim .project-main { padding-inline: 10px; }
+  .project-actions .model-switch small { font-size: 10px; }
+  .project-sim .pilot { grid-template-columns: minmax(0,1fr); padding: 12px; }
+  .project-sim .padbox { max-width: none; }
+  .project-sim .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .project-sim .params { grid-template-columns: minmax(0,1fr); }
+  .project-sim .cameras { top: auto; bottom: 8px; right: 8px; }
+  .project-sim .scale { left: 8px; bottom: 10px; }
+}

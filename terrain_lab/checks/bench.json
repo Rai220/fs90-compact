@@ -5,7 +5,7 @@
     "src/bench.mjs": "6a09db3608b2921b36f9fff0d1df51b8af26367db8df6f649eb261794d1bba41",
     "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
     "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
-    "src/app.mjs": "94a18b2f038c06ce217bdad7a8ec48bfd7450f485d03084d0e90ce8a0454e895",
+    "src/app.mjs": "3616d4e7ae56f922ca27f7ba8affeaba8a004e2c4fabecf757dcfa9cb9a9b199",
     "src/shoulder-inertia.json": "52f3ac3d136d436ef26fd675f2c6a8f1a630856ac11a7b3628277dd315a5b57c",
     "src/shoulder-hulls.json": "fb141f4440c1bb7272ac2c611a1a2f435f627113dba2a013f13b6af71b56cd38",
     "bank-stop.wasm": "f7ded04b73c8e56d8363fe6745b93bd5eef83c7a84ccd172f8e9c62142d5c80b",

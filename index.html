@@ -5,31 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f6f0">
   <title>3D-полигон робособак</title>
+  <link rel="stylesheet" href="simulator/project.css">
   <style>
-    :root {
-      color-scheme: light;
-      --ink: #1a2921;
-      --muted: #526359;
-      --rule: #c8cfc4;
-      --green: #18523c;
-      --surface: #f6f6f0;
-      font: 16px/1.45 Inter, system-ui, sans-serif;
-      color: var(--ink);
-      background: var(--surface);
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; }
-    .shell { max-width: 1080px; padding: 0 clamp(16px, 4vw, 56px); margin: auto; }
-    header {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--rule);
-      font-size: .83rem;
-    }
-    header strong { font-weight: 670; }
-    header a { white-space: nowrap; color: var(--green); text-underline-offset: 4px; }
-    main { padding: clamp(18px, 3.3vw, 38px) 0 32px; }
-    h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.9rem); line-height: 1.03; font-weight: 680; letter-spacing: -.055em; }
-    .intro { margin: 9px 0 21px; color: var(--muted); max-width: 65ch; }
     form { margin: 0; }
     fieldset { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; }
     legend { padding: 0; margin-bottom: 8px; font-size: 1.05rem; font-weight: 680; }
@@ -39,18 +16,18 @@
     label { position: relative; display: block; min-width: 0; cursor: pointer; }
     label input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
     .card {
-      display: flex; height: 100%; border: 1px solid var(--rule); border-radius: 10px;
-      overflow: hidden; background: #fffefa; transition: border-color .14s, background .14s;
+      display: flex; height: 100%; border: 1px solid var(--rule); border-radius: var(--project-radius);
+      overflow: hidden; background: var(--project-card); transition: border-color .14s, background .14s;
     }
     label:hover .card { border-color: #748a78; }
-    label input:checked + .card { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); background: #edf3e9; }
+    label input:checked + .card { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); background: var(--project-tint); }
     label input:focus-visible + .card, a:focus-visible { outline: 3px solid #117899; outline-offset: 3px; }
     .model { flex-direction: column; }
     .model img { width: 100%; height: auto; aspect-ratio: 2.05; object-fit: cover; display: block; background: #cdd4cb; }
     .model-copy { display: grid; padding: 12px 15px 13px; }
     .headline { display: flex; align-items: center; gap: 9px; font-size: 1.18rem; line-height: 1.25; }
     .headline b { font-weight: 700; }
-    .radio { flex: 0 0 auto; width: 15px; height: 15px; margin-left: auto; border-radius: 100%; border: 1px solid #788b7e; background: #fffefa; }
+    .radio { flex: 0 0 auto; width: 15px; height: 15px; margin-left: auto; border-radius: 100%; border: 1px solid #788b7e; background: var(--project-card); }
     input:checked + .card .radio { border: 4.5px solid var(--green); }
     .model-detail, .detail { margin-top: 3px; color: var(--muted); font-size: .86rem; }
     .course { flex-direction: column; padding: 11px 12px; }
@@ -74,7 +51,6 @@
       .run { align-items: start; }
     }
     @media (max-width: 470px) {
-      header { padding: 11px 0; }
       .intro { margin: 9px 0 17px; font-size: .94rem; }
       .models { grid-template-columns: minmax(0, 1fr); }
       .model { flex-direction: row; align-items: stretch; }
@@ -86,10 +62,33 @@
     }
     @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
   </style>
+
+  <style id="bom-styles">
+    .landing-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; }
+    .option-price { color: var(--green, #18523c); white-space: nowrap; }
+    .bom { margin: clamp(30px, 5vw, 54px) 0 6px; border-top: 1px solid var(--rule, #c8cfc4); padding-top: 20px; }
+    .bom h2 { margin: 0; font-size: clamp(1.45rem, 3vw, 2.1rem); line-height: 1.2; letter-spacing: -.035em; }
+    .bom > p { max-width: 78ch; color: var(--muted, #526359); margin: 7px 0 16px; }
+    .bom-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .bom-model { padding: 15px; border: 1px solid var(--rule, #c8cfc4); border-radius: 10px; background: #fffefa; min-width: 0; }
+    .bom-model h3 { margin: 0 0 5px; font-size: 1.1rem; }
+    .bom-model table { width: 100%; border-collapse: collapse; font-size: .9rem; line-height: 1.36; }
+    .bom-model th, .bom-model td { border-bottom: 1px solid #dee3da; padding: 7px 0; vertical-align: top; }
+    .bom-model th { text-align: left; font-weight: 570; padding-right: 8px; }
+    .bom-model th small { display: block; font-weight: 400; font-size: .8rem; color: var(--muted, #526359); }
+    .bom-model td { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .bom-model tfoot th, .bom-model tfoot td { font-weight: 700; color: var(--green, #18523c); border: 0; padding-top: 12px; }
+    .bom-model p { font-size: .83rem; color: var(--muted, #526359); margin: 8px 0; }
+    .bom a, .bom-jump { color: var(--green, #18523c); text-underline-offset: 3px; font-size: .85rem; }
+    @media (max-width: 650px) { .bom-grid { grid-template-columns: minmax(0, 1fr); } }
+  </style>
 </head>
-<body>
+<body class="project-page project-home">
   <div class="shell">
-    <header><strong>Робособаки на ESP32</strong><a href="https://github.com/Rai220/fs90-compact">Проект на GitHub ↗</a></header>
+    <header class="project-masthead"><div class="project-masthead-inner">
+      <a class="project-brand" href="index.html"><span class="project-mark" aria-hidden="true"></span>Робособаки на ESP32</a>
+      <nav class="project-links" aria-label="Проект"><a href="index.html" aria-current="page">Модели и трассы</a><a href="#bom">Комплектующие</a><a href="https://github.com/Rai220/fs90-compact">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div></header>
     <main>
       <h1>3D-полигон робособак</h1>
       <p class="intro">Выберите собаку и трассу. В симуляции можно управлять ходьбой, поворачивать и смотреть нагрузку на каждый сустав.</p>
@@ -97,16 +96,16 @@
         <fieldset>
           <legend>Модель</legend>
           <div class="choices models">
-            <label><input type="radio" name="model" value="compact" checked>
-              <span class="card model"><img src="media/fs90-terrain-preview.webp" alt="Компактная робособака в симуляторе">
-                <span class="model-copy"><span class="headline"><b>FS90 Compact</b><span class="radio" aria-hidden="true"></span></span>
-                <span class="model-detail">Бюджетная · 8 серв · 188 г</span></span>
-              </span>
-            </label>
-            <label><input type="radio" name="model" value="terrain">
+            <label><input type="radio" name="model" value="terrain" checked>
               <span class="card model"><img src="media/st3215-terrain-preview.webp" alt="Робособака на двенадцати приводах в симуляторе">
                 <span class="model-copy"><span class="headline"><b>Terrain ST3215</b><span class="radio" aria-hidden="true"></span></span>
-                <span class="model-detail">Мощная · 12 серв · 1,35 кг</span></span>
+                <span class="model-detail">Мощная · 12 серв · 1,35 кг · <strong class="option-price">≈ 27 300 ₽</strong></span></span>
+              </span>
+            </label>
+            <label><input type="radio" name="model" value="compact">
+              <span class="card model"><img src="media/fs90-terrain-preview.webp" alt="Компактная робособака в симуляторе">
+                <span class="model-copy"><span class="headline"><b>FS90 Compact</b><span class="radio" aria-hidden="true"></span></span>
+                <span class="model-detail">Бюджетная · 8 серв · 188 г · <strong class="option-price">≈ 7 800 ₽</strong></span></span>
               </span>
             </label>
           </div>
@@ -119,23 +118,60 @@
               <span class="detail">Без препятствий</span></span></label>
             <label><input type="radio" name="course" value="home"><span class="card course">
               <span class="headline"><b>Квартира</b><span class="radio" aria-hidden="true"></span></span>
-              <span class="detail" id="home-detail">Порог 15 мм</span></span></label>
+              <span class="detail" id="home-detail">Порог 20 мм</span></span></label>
             <label><input type="radio" name="course" value="yard"><span class="card course">
               <span class="headline"><b>Двор</b><span class="radio" aria-hidden="true"></span></span>
-              <span class="detail" id="yard-detail">Камни 5 мм</span></span></label>
+              <span class="detail" id="yard-detail">Камни 16 мм</span></span></label>
             <label><input type="radio" name="course" value="step"><span class="card course">
               <span class="headline"><b>Порог</b><span class="radio" aria-hidden="true"></span></span>
               <span class="detail">Высота 18 мм</span></span></label>
           </div>
         </fieldset>
         <div class="run">
-          <p id="hint" aria-live="polite">В полигоне нажмите «Начать заезд».</p>
-          <a id="launch" href="simulator/FS90_Lab.html?course=flat#school">Открыть полигон <span aria-hidden="true">→</span></a>
+          <p id="hint" aria-live="polite">Нажмите «Старт».</p>
+          <a id="launch" href="terrain_lab/Terrain_Lab.html?course=flat">Открыть полигон <span aria-hidden="true">→</span></a>
         </div>
       </form>
+      <div class="landing-links">
+        <a id="turn-demo-link" class="bom-jump" href="terrain_lab/Terrain_Lab.html?course=flat&amp;demo=turn">Посмотреть плечевые сервы в повороте →</a>
+      </div>
+      <section id="bom" class="bom" aria-labelledby="bom-heading">
+        <h2 id="bom-heading">Комплектующие и стоимость</h2>
+        <p>Оценка на 1 декабря 2026 года для сборки одной собаки. В каждую сумму входят один аккумулятор, зарядник и 1 кг PLA. Доставка оплачивается отдельно. Для сборки предполагаются свой принтер P1S и инструменты.</p>
+        <div class="bom-grid">
+          <article class="bom-model" id="bom-terrain"><h3>Terrain ST3215</h3>
+            <table aria-label="Смета Terrain ST3215"><tbody>
+              <tr><th scope="row">12 серв с энкодерами<small>FEETECH ST-3215-C018, 12 В</small></th><td>14 158 ₽</td></tr>
+              <tr><th scope="row">Управление<small>ESP32-DevKitC и адаптер шины Waveshare</small></th><td>1 276 ₽</td></tr>
+              <tr><th scope="row">Датчики<small>IMU GY-521, 2 дальномера VL53L4CD и оптический поток MTF-01</small></th><td>6 656 ₽</td></tr>
+              <tr><th scope="row">Аккумулятор, питание и зарядник<small>LiPo 3S 850 мА·ч, UBEC 5 В, балансный зарядник</small></th><td>1 868 ₽</td></tr>
+              <tr><th scope="row">Рама, лапы и монтаж<small>1 кг PLA, проводка, силовая раздача, крепёж, ремни и кольца стоп</small></th><td>3 349 ₽</td></tr>
+            </tbody><tfoot><tr><th scope="row">Расчётная сумма</th><td>27 307 ₽</td></tr></tfoot></table>
+            <p>До бюджета 32 000 ₽ остаётся 4 693 ₽ на доставку и разницу в ценах.</p>
+            <a href="terrain_lab/BUDGET_RU.md">Полная смета Terrain ST3215</a>
+          </article>
+          <article class="bom-model" id="bom-compact"><h3>FS90 Compact</h3>
+            <table aria-label="Смета FS90 Compact"><tbody>
+              <tr><th scope="row">8 позиционных серв<small>FEETECH FS90, по две на лапу</small></th><td>1 680 ₽</td></tr>
+              <tr><th scope="row">Управление<small>ESP32-DevKitC с WROOM-32D, 4 МБ</small></th><td>756 ₽</td></tr>
+              <tr><th scope="row">Питание приводов<small>Преобразователь Pololu D24V50F5 на 5 В</small></th><td>2 545 ₽</td></tr>
+              <tr><th scope="row">Аккумулятор и зарядник<small>1 аккумулятор 2S 300 мА·ч и балансный зарядник</small></th><td>1 076 ₽</td></tr>
+              <tr><th scope="row">Рама, лапы и монтаж<small>1 кг PLA, плата-носитель, контроль батареи, проводка и крепёж</small></th><td>1 699 ₽</td></tr>
+            </tbody><tfoot><tr><th scope="row">Расчётная сумма</th><td>7 756 ₽</td></tr></tfoot></table>
+            <p>В расчёте один аккумулятор стоит около 476 ₽, зарядник — 600 ₽.</p>
+            <a href="BUDGET_RU.md">Полная смета FS90 Compact</a>
+          </article>
+        </div>
+      </section>
     </main>
   </div>
   <script>
+    // Open the formatted estimates on Pages and the included Markdown files offline.
+    if (location.hostname === 'krestnikov.org' || location.hostname.endsWith('.github.io')) {
+      for (const link of document.querySelectorAll('.bom-model a')) {
+        link.href = 'https://github.com/Rai220/fs90-compact/blob/main/' + link.getAttribute('href');
+      }
+    }
     const form = document.querySelector('form');
     const params = new URLSearchParams(location.search);
     for (const name of ['model', 'course']) {
@@ -145,6 +181,7 @@
     function updateSelection() {
       const compact = form.elements.model.value === 'compact';
       const course = form.elements.course.value;
+      document.querySelector('#turn-demo-link').hidden = compact;
       document.querySelector('#home-detail').textContent = compact ? 'Порог 15 мм' : 'Порог 20 мм';
       document.querySelector('#yard-detail').textContent = compact ? 'Камни 5 мм' : 'Камни 16 мм';
       const launch = compact

@@ -1,5 +1,6 @@
 """Run all eight launcher choices in headless Chromium. Pass the deployed launcher URL to test Pages."""
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -18,6 +19,32 @@ FS90_TRIAL = {'flat': 'flat', 'home': 'school_home15', 'yard': 'school_yard42'}
 
 def verify_choice(page, name, value):
     expect(page.locator(f'input[name="{name}"]:checked')).to_have_value(value)
+
+
+def verify_landing(page, url):
+    page.goto(url)
+    verify_choice(page, 'model', 'terrain')
+    target = urlparse(page.locator('#launch').get_attribute('href'))
+    assert target.path.endswith('terrain_lab/Terrain_Lab.html') and parse_qs(target.query)['course'] == ['flat']
+    for model in ('terrain', 'compact'):
+        details = page.locator('#bom-' + model)
+        expect(details).to_be_visible()
+        def rubles(text):
+            assert '₽' in text
+            return int(re.sub(r'[^0-9]', '', text))
+        total = rubles(details.locator('tfoot td').inner_text())
+        assert sum(rubles(s) for s in details.locator('tbody td').all_inner_texts()) == total
+        budget_path = ('terrain_lab/' if model == 'terrain' else '') + 'BUDGET_RU.md'
+        links = details.locator('a')
+        expect(links).to_have_count(1)
+        href = links.get_attribute('href')
+        assert href in (budget_path, 'https://github.com/Rai220/fs90-compact/blob/main/' + budget_path)
+        budget = (ROOT / budget_path).read_text()
+        assert f'{total:,}'.replace(',', ' ') in ' '.join(budget.split())
+        card = page.locator(f'label:has(input[name="model"][value="{model}"])')
+        card.click()
+        assert abs(rubles(card.locator('.option-price').inner_text()) - total) <= 50
+        assert page.locator('#turn-demo-link').is_visible() == (model == 'terrain')
 
 
 def verify_run(page, model, course, references):
@@ -94,8 +121,9 @@ def check_keyboard(page, url):
         if page.locator('input[name=model]:focus').count():
             break
     expect(page.locator('input[name=model]:focus')).to_have_count(1)
-    page.keyboard.press('ArrowRight')
     verify_choice(page, 'model', 'terrain')
+    page.keyboard.press('ArrowRight')
+    verify_choice(page, 'model', 'compact')
     page.keyboard.press('Tab')
     expect(page.locator('input[name=course]:focus')).to_have_count(1)
     page.keyboard.press('ArrowRight')
@@ -104,7 +132,7 @@ def check_keyboard(page, url):
     expect(page.locator('#launch')).to_be_focused()
     page.keyboard.press('Enter')
     page.locator('#play:enabled').wait_for(timeout=60000)
-    expect(page.locator('#mode')).to_have_value('home')
+    expect(page.locator('#cards [aria-pressed=true]')).to_have_attribute('data-mode', 'home')
 
 
 def main():
@@ -119,6 +147,7 @@ def main():
         page = browser.new_page(offline=urlparse(url).scheme == 'file', viewport={'width': 1280, 'height': 840})
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
+        verify_landing(page, url)
         for model in HEIGHTS:
             for course in COURSES:
                 page.goto(url)

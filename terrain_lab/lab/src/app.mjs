@@ -23,6 +23,7 @@ import {newPolicy,drivePolicy,defaultCommand,defaultConfig,states,reasons} from 
 import {terrains,nominalMass} from './world.mjs';
 import {brakeTrial,scoreStop} from './brake.mjs';
 import {View} from './view.mjs';
+import {attachShoulderMotion} from './shoulder-motion.mjs';
 import {getLaunchCourse,updateCourseLinks} from '../../../simulator/course-links.mjs';
 import {sampleSupport,supportGeometry,validSupport} from './support.mjs';
 const $=id=>document.getElementById(id);
@@ -39,7 +40,8 @@ const command=()=>{
  const [, ,forward,side,yaw]=commands[index];
  return {...defaultCommand,hz:Number($('hz').value),forward,side,yaw,adaptive:$('adaptive').value!=='0'};
 };
-function choose(i){selected=i;[...$('pad').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));}
+let turnDemoEnd=null;
+function choose(i){turnDemoEnd=null;selected=i;[...$('pad').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));}
 commands.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c[1];b.onclick=()=>{choose(i);if(live&&!setupError&&!playback&&!live.fallen&&!live.cutout)playing=true;};$('pad').append(b);});choose(1);
 Object.entries(terrains).forEach(([k,v])=>$('mode').add(new Option(v,k)));$('mode').value='home';
 for(let i=0;i<12;i++){const tr=$('joints').insertRow(),name=legs[Math.floor(i/3)]+' · '+axes[i%3];tr.insertCell().textContent=name;
@@ -90,6 +92,7 @@ const videoPanel=attachVideoPanel(()=>({frames,index:+$('timeline').value,hash:o
 },replayAt);
 function leaveReplay(){videoPanel.clear();openedTraceHash=null;$('stopReading').hidden=true;playback?.dispose();playback=null;frames=null;source='simulation';captureMeta={};captureTimes=null;$('useCaptureTiming').hidden=true;$('back').hidden=true;$('hardware').textContent='';if(live)view.setCourse(live.shapes);}
 function restart(){
+ turnDemoEnd=null;
  if(!mj)return false;
  if($('shoulder').value!=='legacy'&&!$('packGrams').validity.valid){playing=false;$('packGrams').reportValidity();return false;}
  if(!$('scanMs').checkValidity()){playing=false;$('scanMs').reportValidity();return false;}
@@ -693,6 +696,7 @@ function update(){
    r.config.shoulder?'Исходная модель с батареей 80 г. Введите массу своего пакета, чтобы пересчитать центр масс и инерцию корпуса.':'Массу батареи можно задать для сборки с печатными или заводскими плечами.';
  }
  const f=list[idx],o=f?.out||r.frame,onRobot=source==='hardware',eff=onRobot?null:f?.effort,t=playback?(f.cycle?f.cycle.start_us/1e6:f.time):r.time;
+ if(view.shoulderMotion)view.shoulderMotion.hardware=onRobot;
  swingView?.update(list,idx,+$('joint').value);
  drawSupport(onRobot?null:(f?f.support:sampleSupport(r)));
  $('beforeStop').hidden=onRobot||!list.at(-1)?.cutout;
@@ -926,7 +930,7 @@ $('file').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;if
  beginReplay(v.frames,v.config,v.source,v.source==='hardware'?{feedback_bus:v.feedback_bus,capture_end:v.capture_end,capture_warnings:v.capture_warnings}:{});openedTraceHash=hash;replayAt(0);}catch(err){$('message').textContent=err.message;}finally{e.target.value='';}};
 async function unpack(id){const b=Uint8Array.from(atob($(id).textContent),c=>c.charCodeAt(0));return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();}
 function animate(now){if(!live){requestAnimationFrame(animate);return;}const dt=Math.min(.08,(now-(last||now))*.001);last=now;
- if(playing&&!playback){debt+=dt;while(debt>=.002&&!live.fallen&&!live.cutout&&live.time<180){live.tick(command());debt-=.002;}if(live.fallen||live.cutout||live.time>=180)playing=false;}
+ if(playing&&!playback){const end=turnDemoEnd??180;debt+=dt;while(debt>=.002&&!live.fallen&&!live.cutout&&live.time<end){live.tick(command());debt-=.002;}if(live.fallen||live.cutout||live.time>=end){playing=false;turnDemoEnd=null;}}
  if(now-lastUI>75){update();lastUI=now;}else{const r=playback||live,f=playback?frames[+$('timeline').value]:live.history.at(-1);view.draw(r,source==='hardware'?null:f?.effort);}
  requestAnimationFrame(animate);}
 try{const [m,w,g,old,prior,oldBalance,oldStep,bankBytes,parkBytes,shoulderBytes,armBytes]=await Promise.all(['mj','policy','cad','before','rangeOld','balanceOld','stepOld','bankStance','bankStop','shoulderCad','armStartWasm'].map(unpack));mj=await load({wasmBinary:new Uint8Array(m)});[policy,before,beforeRange,beforeBalance,beforeStep,bankPolicy,parkPolicy,startPolicy]=await Promise.all([w,old,prior,oldBalance,oldStep,bankBytes,parkBytes,armBytes].map(bytes=>WebAssembly.compile(bytes)));
@@ -952,5 +956,12 @@ try{const [m,w,g,old,prior,oldBalance,oldStep,bankBytes,parkBytes,shoulderBytes,
  attachLegPanel(mj,legModule,g,shoulderBytes,()=>{playing=false;});
  const course=getLaunchCourse();
  if(course)$('mode').value=course.name;
- modeChange(course?.height);$('compareShoulders').disabled=false;$('play').disabled=false;requestAnimationFrame(animate);}
+ view.shoulderMotion=attachShoulderMotion(view,()=>{
+  $('mode').value='flat';modeChange();
+  if(!live||setupError)return false;
+  choose(0);turnDemoEnd=6;playing=true;debt=0;update();return true;
+ });
+ modeChange(course?.height);$('compareShoulders').disabled=false;$('play').disabled=false;
+ if(new URLSearchParams(location.search).get('demo')==='turn')$('turnShoulders').click();
+ requestAnimationFrame(animate);}
 catch(e){$('status').textContent='Ошибка запуска · '+e.message;console.error(e);}

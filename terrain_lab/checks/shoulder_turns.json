@@ -1,0 +1,618 @@
+{
+  "physical_trials": 0,
+  "source": "matched MuJoCo simulations and native firmware replay",
+  "model_config": {
+    "mode": "flat",
+    "seed": 42,
+    "height": 20,
+    "mass": 1.3490684453697093,
+    "voltage": 10.5,
+    "noise": true,
+    "fault": "none",
+    "packGrams": 80,
+    "armStart": "checked",
+    "armSupport": "feet",
+    "armRelease": "gentle",
+    "shoulder": "printed",
+    "scanMs": 5,
+    "downBias": 0,
+    "frontBias": 0,
+    "varied": false,
+    "revision": "bank-stop-v1",
+    "armPose": [
+      0.003865916049107909,
+      -0.0062541174702346325
+    ]
+  },
+  "before_html_sha256": "dc02cb8d6f33f2cca52a1b28ee271ddfdc07fa2232cf06e0202314145869c272",
+  "after_html_sha256": "966240edc8785ebf1d29f2eeb25a5b04bdd5fb0c50b0b7945371b7c31b8dbbdb",
+  "native_max_target_error_deg": {
+    "stand": 2.29e-05,
+    "forward": 8.39e-05,
+    "left": 9.92e-05,
+    "right": 8.39e-05
+  },
+  "sample_hz": 50,
+  "duration_s": 6,
+  "shoulder_window_s": [
+    1,
+    6
+  ],
+  "cad_samples_per_leg_and_command": 26,
+  "command_order": [
+    "stand",
+    "forward",
+    "left",
+    "right"
+  ],
+  "axes": "Left shoulders +X, right shoulders -X; yaw about +Z",
+  "policy_sha256": "2dc7b4fb3028252843c6cc82c5b815e96b961251b641ef27af246b45c84c2fda",
+  "before": {
+    "stand": {
+      "yaw_deg": -0.108,
+      "dx_mm": -4.28,
+      "dy_mm": 0.02,
+      "min_body_z_mm": 176.0,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            3.366,
+            3.374
+          ],
+          "encoder_deg": [
+            3.867,
+            4.219
+          ],
+          "solver_deg": [
+            3.944,
+            4.099
+          ],
+          "peak_nm": 0.19
+        },
+        "fr": {
+          "target_deg": [
+            3.367,
+            3.379
+          ],
+          "encoder_deg": [
+            3.867,
+            4.219
+          ],
+          "solver_deg": [
+            3.954,
+            4.099
+          ],
+          "peak_nm": 0.19
+        },
+        "rl": {
+          "target_deg": [
+            3.351,
+            3.363
+          ],
+          "encoder_deg": [
+            3.516,
+            3.779
+          ],
+          "solver_deg": [
+            3.611,
+            3.692
+          ],
+          "peak_nm": 0.086
+        },
+        "rr": {
+          "target_deg": [
+            3.356,
+            3.364
+          ],
+          "encoder_deg": [
+            3.604,
+            3.779
+          ],
+          "solver_deg": [
+            3.625,
+            3.691
+          ],
+          "peak_nm": 0.086
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "e325a99e6847e5d63eadb90ddb0a6dc350d33476eb3d78761c12c0057986c7c9"
+    },
+    "forward": {
+      "yaw_deg": 0.943,
+      "dx_mm": 374.19,
+      "dy_mm": -7.49,
+      "min_body_z_mm": 172.69,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            2.613,
+            3.629
+          ],
+          "encoder_deg": [
+            2.285,
+            5.01
+          ],
+          "solver_deg": [
+            2.373,
+            5.032
+          ],
+          "peak_nm": 0.472
+        },
+        "fr": {
+          "target_deg": [
+            2.609,
+            3.614
+          ],
+          "encoder_deg": [
+            2.285,
+            5.01
+          ],
+          "solver_deg": [
+            2.374,
+            5.014
+          ],
+          "peak_nm": 0.493
+        },
+        "rl": {
+          "target_deg": [
+            2.727,
+            4.021
+          ],
+          "encoder_deg": [
+            2.109,
+            4.834
+          ],
+          "solver_deg": [
+            2.148,
+            4.858
+          ],
+          "peak_nm": 0.419
+        },
+        "rr": {
+          "target_deg": [
+            2.74,
+            3.971
+          ],
+          "encoder_deg": [
+            2.197,
+            4.834
+          ],
+          "solver_deg": [
+            2.268,
+            4.82
+          ],
+          "peak_nm": 0.41
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "dc514fb48792a94497ab45573e4c70e5700efe70755a387eff75b24a3b723e34"
+    },
+    "left": {
+      "yaw_deg": 73.852,
+      "dx_mm": 115.74,
+      "dy_mm": 62.52,
+      "min_body_z_mm": 172.5,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            -2.285,
+            9.012
+          ],
+          "encoder_deg": [
+            -2.725,
+            8.789
+          ],
+          "solver_deg": [
+            -2.722,
+            8.742
+          ],
+          "peak_nm": 0.631
+        },
+        "fr": {
+          "target_deg": [
+            -1.675,
+            8.78
+          ],
+          "encoder_deg": [
+            -1.055,
+            8.877
+          ],
+          "solver_deg": [
+            -1.025,
+            8.859
+          ],
+          "peak_nm": 0.486
+        },
+        "rl": {
+          "target_deg": [
+            -2.931,
+            8.877
+          ],
+          "encoder_deg": [
+            -3.34,
+            8.877
+          ],
+          "solver_deg": [
+            -3.3,
+            8.766
+          ],
+          "peak_nm": 0.43
+        },
+        "rr": {
+          "target_deg": [
+            -2.273,
+            8.659
+          ],
+          "encoder_deg": [
+            -2.812,
+            8.262
+          ],
+          "solver_deg": [
+            -2.773,
+            8.21
+          ],
+          "peak_nm": 0.459
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "79f3469d8c0bd76b8e30b947f53c38a643b79bb19c752fb7e4aff4b44c056672"
+    },
+    "right": {
+      "yaw_deg": -77.102,
+      "dx_mm": 98.92,
+      "dy_mm": -56.79,
+      "min_body_z_mm": 172.65,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            -1.707,
+            8.769
+          ],
+          "encoder_deg": [
+            -1.055,
+            8.789
+          ],
+          "solver_deg": [
+            -1.041,
+            8.819
+          ],
+          "peak_nm": 0.496
+        },
+        "fr": {
+          "target_deg": [
+            -2.315,
+            9.021
+          ],
+          "encoder_deg": [
+            -2.637,
+            8.789
+          ],
+          "solver_deg": [
+            -2.656,
+            8.809
+          ],
+          "peak_nm": 0.631
+        },
+        "rl": {
+          "target_deg": [
+            -2.328,
+            8.689
+          ],
+          "encoder_deg": [
+            -2.812,
+            8.35
+          ],
+          "solver_deg": [
+            -2.772,
+            8.289
+          ],
+          "peak_nm": 0.46
+        },
+        "rr": {
+          "target_deg": [
+            -2.946,
+            8.922
+          ],
+          "encoder_deg": [
+            -3.252,
+            8.877
+          ],
+          "solver_deg": [
+            -3.263,
+            8.827
+          ],
+          "peak_nm": 0.425
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "cbfa4b908f0e43e652670b945ca1cd834b3cfa0eddcf20de90ed52a428756e3f"
+    }
+  },
+  "after": {
+    "stand": {
+      "yaw_deg": -0.108,
+      "dx_mm": -4.28,
+      "dy_mm": 0.02,
+      "min_body_z_mm": 176.0,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            3.366,
+            3.374
+          ],
+          "encoder_deg": [
+            3.867,
+            4.219
+          ],
+          "solver_deg": [
+            3.944,
+            4.099
+          ],
+          "peak_nm": 0.19
+        },
+        "fr": {
+          "target_deg": [
+            3.367,
+            3.379
+          ],
+          "encoder_deg": [
+            3.867,
+            4.219
+          ],
+          "solver_deg": [
+            3.954,
+            4.099
+          ],
+          "peak_nm": 0.19
+        },
+        "rl": {
+          "target_deg": [
+            3.351,
+            3.363
+          ],
+          "encoder_deg": [
+            3.516,
+            3.779
+          ],
+          "solver_deg": [
+            3.611,
+            3.692
+          ],
+          "peak_nm": 0.086
+        },
+        "rr": {
+          "target_deg": [
+            3.356,
+            3.364
+          ],
+          "encoder_deg": [
+            3.604,
+            3.779
+          ],
+          "solver_deg": [
+            3.625,
+            3.691
+          ],
+          "peak_nm": 0.086
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "e325a99e6847e5d63eadb90ddb0a6dc350d33476eb3d78761c12c0057986c7c9",
+      "display_max_error_deg": 0.0491
+    },
+    "forward": {
+      "yaw_deg": 0.943,
+      "dx_mm": 374.19,
+      "dy_mm": -7.49,
+      "min_body_z_mm": 172.69,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            2.613,
+            3.629
+          ],
+          "encoder_deg": [
+            2.285,
+            5.01
+          ],
+          "solver_deg": [
+            2.373,
+            5.032
+          ],
+          "peak_nm": 0.472
+        },
+        "fr": {
+          "target_deg": [
+            2.609,
+            3.614
+          ],
+          "encoder_deg": [
+            2.285,
+            5.01
+          ],
+          "solver_deg": [
+            2.374,
+            5.014
+          ],
+          "peak_nm": 0.493
+        },
+        "rl": {
+          "target_deg": [
+            2.727,
+            4.021
+          ],
+          "encoder_deg": [
+            2.109,
+            4.834
+          ],
+          "solver_deg": [
+            2.148,
+            4.858
+          ],
+          "peak_nm": 0.419
+        },
+        "rr": {
+          "target_deg": [
+            2.74,
+            3.971
+          ],
+          "encoder_deg": [
+            2.197,
+            4.834
+          ],
+          "solver_deg": [
+            2.268,
+            4.82
+          ],
+          "peak_nm": 0.41
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "dc514fb48792a94497ab45573e4c70e5700efe70755a387eff75b24a3b723e34",
+      "display_max_error_deg": 0.05
+    },
+    "left": {
+      "yaw_deg": 73.852,
+      "dx_mm": 115.74,
+      "dy_mm": 62.52,
+      "min_body_z_mm": 172.5,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            -2.285,
+            9.012
+          ],
+          "encoder_deg": [
+            -2.725,
+            8.789
+          ],
+          "solver_deg": [
+            -2.722,
+            8.742
+          ],
+          "peak_nm": 0.631
+        },
+        "fr": {
+          "target_deg": [
+            -1.675,
+            8.78
+          ],
+          "encoder_deg": [
+            -1.055,
+            8.877
+          ],
+          "solver_deg": [
+            -1.025,
+            8.859
+          ],
+          "peak_nm": 0.486
+        },
+        "rl": {
+          "target_deg": [
+            -2.931,
+            8.877
+          ],
+          "encoder_deg": [
+            -3.34,
+            8.877
+          ],
+          "solver_deg": [
+            -3.3,
+            8.766
+          ],
+          "peak_nm": 0.43
+        },
+        "rr": {
+          "target_deg": [
+            -2.273,
+            8.659
+          ],
+          "encoder_deg": [
+            -2.812,
+            8.262
+          ],
+          "solver_deg": [
+            -2.773,
+            8.21
+          ],
+          "peak_nm": 0.459
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "79f3469d8c0bd76b8e30b947f53c38a643b79bb19c752fb7e4aff4b44c056672",
+      "display_max_error_deg": 0.0498
+    },
+    "right": {
+      "yaw_deg": -77.102,
+      "dx_mm": 98.92,
+      "dy_mm": -56.79,
+      "min_body_z_mm": 172.65,
+      "shoulders": {
+        "fl": {
+          "target_deg": [
+            -1.707,
+            8.769
+          ],
+          "encoder_deg": [
+            -1.055,
+            8.789
+          ],
+          "solver_deg": [
+            -1.041,
+            8.819
+          ],
+          "peak_nm": 0.496
+        },
+        "fr": {
+          "target_deg": [
+            -2.315,
+            9.021
+          ],
+          "encoder_deg": [
+            -2.637,
+            8.789
+          ],
+          "solver_deg": [
+            -2.656,
+            8.809
+          ],
+          "peak_nm": 0.631
+        },
+        "rl": {
+          "target_deg": [
+            -2.328,
+            8.689
+          ],
+          "encoder_deg": [
+            -2.812,
+            8.35
+          ],
+          "solver_deg": [
+            -2.772,
+            8.289
+          ],
+          "peak_nm": 0.46
+        },
+        "rr": {
+          "target_deg": [
+            -2.946,
+            8.922
+          ],
+          "encoder_deg": [
+            -3.252,
+            8.877
+          ],
+          "solver_deg": [
+            -3.263,
+            8.827
+          ],
+          "peak_nm": 0.425
+        }
+      },
+      "visible_cad_max_error_deg": 0.0,
+      "trace_sha256": "cbfa4b908f0e43e652670b945ca1cd834b3cfa0eddcf20de90ed52a428756e3f",
+      "display_max_error_deg": 0.0493
+    }
+  }
+}

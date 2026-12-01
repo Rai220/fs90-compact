@@ -1,6 +1,7 @@
 """Verify file provenance across the offline page, binary, print projects and trial reports; package the deliverables."""
 import argparse,base64,gzip,hashlib,io,json,math,re,subprocess
 from pathlib import Path
+from urllib.parse import urlsplit
 from zipfile import ZipFile,ZIP_DEFLATED
 import xml.etree.ElementTree as ET
 import numpy as np
@@ -460,8 +461,8 @@ def validate(check_only=False):
     verify_video()
     html=(ROOT/'Terrain_Lab.html').read_text()
     shared = [
-        'index.html', 'media/fs90-terrain-preview.webp', 'media/st3215-terrain-preview.webp',
-        'simulator/FS90_Lab.html', 'simulator/model-switch.mjs', 'simulator/course-links.mjs',
+        'index.html', 'BUDGET_RU.md', 'media/fs90-terrain-preview.webp', 'media/st3215-terrain-preview.webp',
+        'simulator/FS90_Lab.html', 'simulator/model-switch.mjs', 'simulator/course-links.mjs', 'simulator/project.css',
         'checks/check_model_switch.py', 'checks/check_courses.py', 'checks/walk_loads.json',
     ]
     shared.extend('simulator/src/'+n for n in ['physics.mjs', 'loads.mjs', 'threshold.mjs', 'gait.json'])
@@ -472,6 +473,15 @@ def validate(check_only=False):
     assert 'href="../terrain_lab/Terrain_Lab.html"' in compact
     assert 'href="../index.html?model=terrain"' in html and 'href="../index.html?model=compact"' in compact
     launcher = (ROOT.parent/'index.html').read_text()
+    theme = (ROOT.parent/'simulator/project.css').read_text()
+    assert '<link rel="stylesheet" href="simulator/project.css">' in launcher
+    for page in (html, compact):
+        assert '<style id="project-theme">' + theme + '</style>' in page
+    turn = json.loads((ROOT/'checks/shoulder_turns.json').read_text())
+    assert turn['physical_trials'] == 0 and turn['duration_s'] == 6
+    assert turn['after_html_sha256'] == digest(ROOT/'Terrain_Lab.html')
+    assert turn['policy_sha256'] == digest(ROOT/'lab/arm-start.wasm')
+    assert set(turn['after']) == {'stand','forward','left','right'}
     assert 'http-equiv="refresh"' not in launcher.lower()
     assert set(re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', launcher)) == {
         'media/fs90-terrain-preview.webp', 'media/st3215-terrain-preview.webp',
@@ -915,7 +925,7 @@ def validate(check_only=False):
     for doc in ROOT.rglob('*.md'):
         if any(k in doc.parts for k in ['node_modules','.pio','.venv','licenses']):continue
         for label,url in re.findall(r'\[([^\]]+)\]\(([^)\s]+)\)',doc.read_text()):
-            if not url.startswith(('https://','http://','#')):assert (doc.parent/url.partition('#')[0]).exists(),(doc.name,url)
+            if not url.startswith(('https://','http://','#')):assert (doc.parent/urlsplit(url).path).exists(),(doc.name,url)
     if check_only:
         print('Terrain release inputs verified.')
         return

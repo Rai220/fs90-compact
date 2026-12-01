@@ -85,6 +85,7 @@ export class View {
  draw(run,effort,showLoads=true){
   const d=run.data;const pose=(o,id)=>{o.position.fromArray(d.xpos,id*3);let k=id*4;o.quaternion.set(d.xquat[k+1],d.xquat[k+2],d.xquat[k+3],d.xquat[k]);};
   for(const [n,o] of this.bodies)pose(o,run.index[n]);
+  this.shoulderMotion?.update();
   for(const [n,o] of this.loose)pose(o,run.index[n]);
   for(let j=0;j<12;j++){const dot=this.dots[j];dot.visible=showLoads&&!!effort;
    dot.position.fromArray(d.xpos,3*run.index[['fl','fr','rl','rr'][Math.floor(j/3)]+'_'+['roll','hip','knee'][j%3]]);
