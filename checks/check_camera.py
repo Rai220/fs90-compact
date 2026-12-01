@@ -117,7 +117,12 @@ def make_trace(page, base, case):
     frames = list({row['time'] - origin: row for row in samples if row['time'] > origin}.items())
     assert len(frames) == 372, f'{case}: expected 372 consecutive 16 ms renders, got {len(frames)}'
     assert all(right[0]-left[0] == 16 for left,right in zip(frames,frames[1:])), 'Irregular RAF sampling'
-    return frames
+    # The button can be clicked between animation frames. Compare the first
+    # rendered physics step to the first in the other run, regardless of that
+    # initial sub-frame delay on a network-loaded page.
+    first_tick = frames[0][0]
+    assert 0 < first_tick <= 16, (case, first_tick)
+    return [(ms - first_tick + 16, row) for ms, row in frames]
 
 
 def metrics(trace):
