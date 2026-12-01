@@ -4,6 +4,7 @@ import {profiles,smoothTable} from './school-drives.mjs';
 import {setupLoads,drawStatic,showLoads} from './load-panel.mjs';
 import {setupMotion} from './controls.mjs';
 import {View} from './view.mjs';
+import {getLaunchCourse,updateCourseLinks} from '../course-links.mjs';
 const $=id=>document.getElementById(id);
 const fmt=(n,d=1)=>n.toLocaleString('ru-RU',{minimumFractionDigits:d,maximumFractionDigits:d});
 async function unpack(id){
@@ -39,11 +40,12 @@ function restart(){
  run?.dispose();run=next;playing=false;finished=false;debt=0;dirty=true;
  view.updateCourse(run.shapes,mode);indicators();
 }
-function terrain(name){
+function terrain(name,height=MODES[name].level){
+ updateCourseLinks(name);
  mode=name;$('trialLong').hidden=!['home','yard'].includes(mode);syncWalkShape();$('brainWrap').hidden=name!=='step';$('stepStatus').hidden=!['step','home'].includes(name);$('seedwrap').hidden=!['rocks','yard'].includes(name);const opt=MODES[name];$('levelwrap').hidden=name==='flat';
- $('level').min=name==='ramp'?2:1;$('level').max=name==='ramp'?20:26;$('level').value=opt.level;
+ $('level').min=name==='ramp'?2:1;$('level').max=name==='ramp'?20:26;$('level').value=height;
  $('levelLabel').textContent={step:'Высота уступа',ramp:'Угол подъёма',rocks:'Высота камней',home:'Высота порога',yard:'Высота камней'}[name]||'';
- $('levelOut').textContent=opt.level+' '+opt.unit;
+ $('levelOut').textContent=height+' '+opt.unit;
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
  restart();
 }
@@ -134,12 +136,17 @@ async function start(){
  try{
   const [wasm,model]=await Promise.all([unpack('wasmBlob'),unpack('cadBlob')]);
   view=new View($('stage'));await view.load(model);mj=await load({wasmBinary:new Uint8Array(wasm)});
-  if(location.hash==='#school'||location.hash==='#school-front'){
+  const course=getLaunchCourse();
+  if(location.hash==='#school'||location.hash==='#school-front'||(!location.hash&&course)){
    const front=location.hash==='#school-front';
-   $('drive').value=front?'front':'school';chooseDrive();$('brain').value=front?'feedback':'off';terrain(front?'step':'flat');
+   $('drive').value=front?'front':'school';chooseDrive();$('brain').value=front?'feedback':'off';terrain(course?.name??(front?'step':'flat'),course?.height);
   }else if(location.hash==='#feedback'){
-   $('drive').value='baseline';chooseDrive();$('brain').value='off';$('walkShape').value='smooth';applyWalkShape();terrain('flat');
-  }else if(location.hash==='#step'){$('brain').value='on';terrain('step');$('level').value=4;$('level').oninput();restart();}else terrain(mode);$('play').disabled=false;requestAnimationFrame(frame);
+   $('drive').value='baseline';chooseDrive();$('brain').value='off';$('walkShape').value='smooth';applyWalkShape();terrain(course?.name??'flat',course?.height);
+  }else{
+   if(location.hash==='#step')$('brain').value='on';
+   terrain(course?.name??(location.hash==='#step'?'step':mode),course?.height);
+  }
+  $('play').disabled=false;requestAnimationFrame(frame);
  }catch(e){$('error').textContent='Не удалось запустить полигон. Откройте файл в современном Chrome, Edge или Firefox с WebGL 2. '+(e.message||e);console.error(e);}
 }
 start();

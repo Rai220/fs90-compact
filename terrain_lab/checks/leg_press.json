@@ -100,8 +100,8 @@
   ],
   "usb": {
     "samples": 201,
-    "heartbeats": 36,
-    "maximum_gap_s": 0.153,
+    "heartbeats": 37,
+    "maximum_gap_s": 0.121,
     "transport": "pseudo-terminal"
   },
   "sha256": {
@@ -116,7 +116,7 @@
     "lab/src/vertical-reaction.mjs": "002b07753f8a79ab666f2715fd1337ce7cc56e27afde97bc039ccdedacb1d807",
     "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
     "checks/press_route.json": "cc00601907a2d1ba57bc745ab9ef9204c9d28ff39b8e8580d0a64e932847e6ae",
-    "Terrain_Lab.html": "8b5d6f85b41224663debcce7ebcbbeaeff7d0ecf0e86b3b5e016046964dc675b",
+    "Terrain_Lab.html": "dc02cb8d6f33f2cca52a1b28ee271ddfdc07fa2232cf06e0202314145869c272",
     "checks/check_leg_press.py": "a3c9378bb7b79bbd122dccda8d61efac39cf0b2097df3cd0da7ca364529bd79d"
   }
 }

@@ -459,12 +459,23 @@ def verify_video():
 def validate(check_only=False):
     verify_video()
     html=(ROOT/'Terrain_Lab.html').read_text()
-    shared = ['simulator/FS90_Lab.html', 'simulator/model-switch.mjs', 'checks/check_model_switch.py']
+    shared = [
+        'index.html', 'media/fs90-terrain-preview.webp', 'media/st3215-terrain-preview.webp',
+        'simulator/FS90_Lab.html', 'simulator/model-switch.mjs', 'simulator/course-links.mjs',
+        'checks/check_model_switch.py', 'checks/check_courses.py', 'checks/walk_loads.json',
+    ]
     shared.extend('simulator/src/'+n for n in ['physics.mjs', 'loads.mjs', 'threshold.mjs', 'gait.json'])
     for name in shared:
         assert (ROOT.parent/name).is_file(), name
     assert 'href="../simulator/FS90_Lab.html#school"' in html
-    assert 'href="../terrain_lab/Terrain_Lab.html"' in (ROOT.parent/shared[0]).read_text()
+    compact = (ROOT.parent/'simulator/FS90_Lab.html').read_text()
+    assert 'href="../terrain_lab/Terrain_Lab.html"' in compact
+    assert 'href="../index.html?model=terrain"' in html and 'href="../index.html?model=compact"' in compact
+    launcher = (ROOT.parent/'index.html').read_text()
+    assert 'http-equiv="refresh"' not in launcher.lower()
+    assert set(re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', launcher)) == {
+        'media/fs90-terrain-preview.webp', 'media/st3215-terrain-preview.webp',
+    }
     for tag,file in [('mj','lab/node_modules/@mujoco/mujoco/mujoco.wasm'),('policy','lab/policy.wasm'),('bankStance','lab/bank-stance.wasm'),('bankStop','lab/bank-stop.wasm'),('armStartWasm','lab/arm-start.wasm'),('swingWasm','lab/swing-clearance.wasm'),('edgeWasm','lab/edge-swing.wasm'),('crawlWasm','lab/crawl.wasm'),('autoWasm','lab/terrain-auto.wasm'),('traverseWasm','lab/traverse.wasm'),('descentWasm','lab/descent.wasm'),('strideWasm','lab/bank-stride.wasm'),('radioWasm','lab/radio.wasm'),('legPolicy','lab/leg-test.wasm'),('before','checks/fixtures/before_clearance.wasm'),('rangeOld','checks/fixtures/before_range_reference.wasm'),('stepOld','checks/fixtures/before_support_step.wasm'),('balanceOld','checks/fixtures/before_support_balance.wasm'),('cad','mechanics/assembly.glb'),('shoulderCad','mechanics/shoulder_fixture.glb')]:
         s=re.search(f'id="{tag}">([^<]+)</script>',html).group(1)
         assert gzip.decompress(base64.b64decode(s))==(ROOT/file).read_bytes(),tag

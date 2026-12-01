@@ -7,9 +7,9 @@
   "demo": "Удержание курса · 229 мм сноса · нагруженная стопа вышла за боковую кромку. Шаг вверх · 131 мм сноса · маршрут пройден. Исходная походка впервые вынесла нагруженную стопу за край на 35,58 с.",
   "hashes": {
     "lab/src/pad-slip.mjs": "d376307f5c0c059eb97aa7aa5f829c0116cfa82f759b801fb48b7db3c8131bc7",
-    "lab/src/app.mjs": "6ba246ac12c8fb7dfb236292a4e83a0137be7a47fa1af1e1e7da35ad7eb0e321",
+    "lab/src/app.mjs": "94a18b2f038c06ce217bdad7a8ec48bfd7450f485d03084d0e90ce8a0454e895",
     "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
-    "Terrain_Lab.html": "8b5d6f85b41224663debcce7ebcbbeaeff7d0ecf0e86b3b5e016046964dc675b",
+    "Terrain_Lab.html": "dc02cb8d6f33f2cca52a1b28ee271ddfdc07fa2232cf06e0202314145869c272",
     "checks/check_stride_browser.py": "2bb1e38caebc702a033d2ed96e5d92b7ed0d6512cc2f36f78aa79ca71f1bf90e",
     "checks/check_pad_slip.mjs": "1aee870a3d678e095c7473371f4532a1f2467c3be7e237f5479379569af21ca9",
     "checks/stride_example.json": "00e9557bf820ddfdbc5aff05ecb0dd9a28bc0beccabcb0b0343501991b19793e"

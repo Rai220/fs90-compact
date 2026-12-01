@@ -3,10 +3,161 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=simulator/FS90_Lab.html#school">
-  <title>3D-полигон робособак на ESP32</title>
+  <meta name="theme-color" content="#f6f6f0">
+  <title>3D-полигон робособак</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1a2921;
+      --muted: #526359;
+      --rule: #c8cfc4;
+      --green: #18523c;
+      --surface: #f6f6f0;
+      font: 16px/1.45 Inter, system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--surface);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    .shell { max-width: 1080px; padding: 0 clamp(16px, 4vw, 56px); margin: auto; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--rule);
+      font-size: .83rem;
+    }
+    header strong { font-weight: 670; }
+    header a { white-space: nowrap; color: var(--green); text-underline-offset: 4px; }
+    main { padding: clamp(18px, 3.3vw, 38px) 0 32px; }
+    h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.9rem); line-height: 1.03; font-weight: 680; letter-spacing: -.055em; }
+    .intro { margin: 9px 0 21px; color: var(--muted); max-width: 65ch; }
+    form { margin: 0; }
+    fieldset { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; }
+    legend { padding: 0; margin-bottom: 8px; font-size: 1.05rem; font-weight: 680; }
+    .choices { display: grid; gap: 12px; }
+    .models { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .courses { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+    label { position: relative; display: block; min-width: 0; cursor: pointer; }
+    label input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+    .card {
+      display: flex; height: 100%; border: 1px solid var(--rule); border-radius: 10px;
+      overflow: hidden; background: #fffefa; transition: border-color .14s, background .14s;
+    }
+    label:hover .card { border-color: #748a78; }
+    label input:checked + .card { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); background: #edf3e9; }
+    label input:focus-visible + .card, a:focus-visible { outline: 3px solid #117899; outline-offset: 3px; }
+    .model { flex-direction: column; }
+    .model img { width: 100%; height: auto; aspect-ratio: 2.05; object-fit: cover; display: block; background: #cdd4cb; }
+    .model-copy { display: grid; padding: 12px 15px 13px; }
+    .headline { display: flex; align-items: center; gap: 9px; font-size: 1.18rem; line-height: 1.25; }
+    .headline b { font-weight: 700; }
+    .radio { flex: 0 0 auto; width: 15px; height: 15px; margin-left: auto; border-radius: 100%; border: 1px solid #788b7e; background: #fffefa; }
+    input:checked + .card .radio { border: 4.5px solid var(--green); }
+    .model-detail, .detail { margin-top: 3px; color: var(--muted); font-size: .86rem; }
+    .course { flex-direction: column; padding: 11px 12px; }
+    .course .headline { font-size: 1rem; }
+    .course .radio { width: 13px; height: 13px; }
+    input:checked + .course .radio { border-width: 4px; }
+    .run { display: flex; gap: 16px; align-items: center; justify-content: space-between; padding-top: 5px; }
+    #hint { font-size: .9rem; color: var(--muted); margin: 0; max-width: 55ch; }
+    #launch {
+      display: inline-flex; align-items: center; justify-content: center; gap: 12px; flex-shrink: 0;
+      border-radius: 7px; background: var(--green); color: white; padding: 12px 18px;
+      font-weight: 640; text-decoration: none;
+    }
+    #launch:hover { background: #0c3f2b; }
+    @media (max-width: 650px) {
+      .courses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .choices { gap: 7px; }
+      .model-copy { padding: 9px; }
+      .headline { font-size: 1rem; }
+      .model-detail, .detail { font-size: .79rem; }
+      .run { align-items: start; }
+    }
+    @media (max-width: 470px) {
+      header { padding: 11px 0; }
+      .intro { margin: 9px 0 17px; font-size: .94rem; }
+      .models { grid-template-columns: minmax(0, 1fr); }
+      .model { flex-direction: row; align-items: stretch; }
+      .model img { width: 31%; height: 71px; }
+      .model-copy { flex: 1; align-content: center; }
+      .course { padding: 10px; }
+      .run { flex-direction: column; gap: 10px; }
+      #launch { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+  </style>
 </head>
 <body>
-  <p><a href="simulator/FS90_Lab.html#school">Бюджетная · 8 × FS90</a> · <a href="terrain_lab/Terrain_Lab.html">Мощная · 12 × ST3215</a></p>
+  <div class="shell">
+    <header><strong>Робособаки на ESP32</strong><a href="https://github.com/Rai220/fs90-compact">Проект на GitHub ↗</a></header>
+    <main>
+      <h1>3D-полигон робособак</h1>
+      <p class="intro">Выберите собаку и трассу. В симуляции можно управлять ходьбой, поворачивать и смотреть нагрузку на каждый сустав.</p>
+      <form>
+        <fieldset>
+          <legend>Модель</legend>
+          <div class="choices models">
+            <label><input type="radio" name="model" value="compact" checked>
+              <span class="card model"><img src="media/fs90-terrain-preview.webp" alt="Компактная робособака в симуляторе">
+                <span class="model-copy"><span class="headline"><b>FS90 Compact</b><span class="radio" aria-hidden="true"></span></span>
+                <span class="model-detail">Бюджетная · 8 серв · 188 г</span></span>
+              </span>
+            </label>
+            <label><input type="radio" name="model" value="terrain">
+              <span class="card model"><img src="media/st3215-terrain-preview.webp" alt="Робособака на двенадцати приводах в симуляторе">
+                <span class="model-copy"><span class="headline"><b>Terrain ST3215</b><span class="radio" aria-hidden="true"></span></span>
+                <span class="model-detail">Мощная · 12 серв · 1,35 кг</span></span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Окружение</legend>
+          <div class="choices courses">
+            <label><input type="radio" name="course" value="flat" checked><span class="card course">
+              <span class="headline"><b>Ровный пол</b><span class="radio" aria-hidden="true"></span></span>
+              <span class="detail">Без препятствий</span></span></label>
+            <label><input type="radio" name="course" value="home"><span class="card course">
+              <span class="headline"><b>Квартира</b><span class="radio" aria-hidden="true"></span></span>
+              <span class="detail" id="home-detail">Порог 15 мм</span></span></label>
+            <label><input type="radio" name="course" value="yard"><span class="card course">
+              <span class="headline"><b>Двор</b><span class="radio" aria-hidden="true"></span></span>
+              <span class="detail" id="yard-detail">Камни 5 мм</span></span></label>
+            <label><input type="radio" name="course" value="step"><span class="card course">
+              <span class="headline"><b>Порог</b><span class="radio" aria-hidden="true"></span></span>
+              <span class="detail">Высота 18 мм</span></span></label>
+          </div>
+        </fieldset>
+        <div class="run">
+          <p id="hint" aria-live="polite">В полигоне нажмите «Начать заезд».</p>
+          <a id="launch" href="simulator/FS90_Lab.html?course=flat#school">Открыть полигон <span aria-hidden="true">→</span></a>
+        </div>
+      </form>
+    </main>
+  </div>
+  <script>
+    const form = document.querySelector('form');
+    const params = new URLSearchParams(location.search);
+    for (const name of ['model', 'course']) {
+      const choice = [...form.elements[name]].find(input => input.value === params.get(name));
+      if (choice) choice.checked = true;
+    }
+    function updateSelection() {
+      const compact = form.elements.model.value === 'compact';
+      const course = form.elements.course.value;
+      document.querySelector('#home-detail').textContent = compact ? 'Порог 15 мм' : 'Порог 20 мм';
+      document.querySelector('#yard-detail').textContent = compact ? 'Камни 5 мм' : 'Камни 16 мм';
+      const launch = compact
+        ? 'simulator/FS90_Lab.html?course=' + course + '#school'
+        : 'terrain_lab/Terrain_Lab.html?course=' + course;
+      document.querySelector('#launch').href = launch;
+      const start = compact ? 'Нажмите «Начать заезд».' : 'Нажмите «Старт».';
+      const obstacle = compact ? 'У FS90 уступ с площадкой наверху.' : 'У Terrain порожек шириной 110 мм.';
+      document.querySelector('#hint').textContent = course === 'step' ? obstacle + ' ' + start : start;
+    }
+    form.addEventListener('change', updateSelection);
+    window.addEventListener('pageshow', updateSelection);
+    updateSelection();
+  </script>
 </body>
 </html>

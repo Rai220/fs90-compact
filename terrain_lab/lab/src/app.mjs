@@ -23,6 +23,7 @@ import {newPolicy,drivePolicy,defaultCommand,defaultConfig,states,reasons} from 
 import {terrains,nominalMass} from './world.mjs';
 import {brakeTrial,scoreStop} from './brake.mjs';
 import {View} from './view.mjs';
+import {getLaunchCourse,updateCourseLinks} from '../../../simulator/course-links.mjs';
 import {sampleSupport,supportGeometry,validSupport} from './support.mjs';
 const $=id=>document.getElementById(id);
 const legs=['Передняя Л','Передняя П','Задняя Л','Задняя П'],axes=['отведение','бедро','колено'];
@@ -119,6 +120,7 @@ function useRecordedTiming(key){
 $('useTypical').onclick=()=>useRecordedTiming('median');
 $('useSlow').onclick=()=>useRecordedTiming('p95');
 function modeChange(height){const m=$('mode').value,bank=['incline','crossing'].includes(m);$('trial').textContent=m==='crossing'?'Заезд 80 с':['home','yard'].includes(m)?'Заезд 36 с':'Заезд 18 с';$('levelWrap').hidden=['flat','slick'].includes(m);
+ updateCourseLinks(m);
  $('bankStartWrap').hidden=m!=='incline';
  $('variationWrap').hidden=!['home','yard','incline','crossing'].includes(m);
  $('levelName').textContent=bank?'Уклон, °':['gravel','yard'].includes(m)?'Камни, мм':'Порог, мм';
@@ -947,5 +949,8 @@ try{const [m,w,g,old,prior,oldBalance,oldStep,bankBytes,parkBytes,shoulderBytes,
  swingPolicy=await WebAssembly.compile(await unpack('swingWasm'));
  view=new View($('stage'));await view.load(g);await view.loadShoulders(shoulderBytes);const legModule=await WebAssembly.compile(await unpack('legPolicy'));
  swingView=swingPanel(fixturePolicy(legModule),(record,index)=>{beginReplay(record.frames,record.config,'simulation');replayAt(index);});
- attachLegPanel(mj,legModule,g,shoulderBytes,()=>{playing=false;});modeChange();$('compareShoulders').disabled=false;$('play').disabled=false;requestAnimationFrame(animate);}
+ attachLegPanel(mj,legModule,g,shoulderBytes,()=>{playing=false;});
+ const course=getLaunchCourse();
+ if(course)$('mode').value=course.name;
+ modeChange(course?.height);$('compareShoulders').disabled=false;$('play').disabled=false;requestAnimationFrame(animate);}
 catch(e){$('status').textContent='Ошибка запуска · '+e.message;console.error(e);}
