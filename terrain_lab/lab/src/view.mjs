@@ -2,20 +2,24 @@ import {crossingMesh} from './crossing.mjs';
 import * as T from 'three';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+import {CameraFollow} from '../../../simulator/camera-follow.mjs';
 export class View {
  constructor(host){
   this.renderer=new T.WebGLRenderer({antialias:true,powerPreference:'low-power'});
   const r=this.renderer;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.setPixelRatio(Math.min(devicePixelRatio,1.65));host.append(r.domElement);
   this.scene=new T.Scene();this.scene.background=new T.Color(0xd5daca);this.scene.fog=new T.FogExp2(0xd5daca,.20);
   this.camera=new T.PerspectiveCamera(35,1,.01,15);this.controls=new OrbitControls(this.camera,r.domElement);
-  Object.assign(this.controls,{enablePan:false,minDistance:.29,maxDistance:2.7,maxPolarAngle:1.53,enableDamping:true});
+  Object.assign(this.controls,{minDistance:.29,maxDistance:2.7,maxPolarAngle:1.53,enableDamping:true});
   this.controls.target.set(0,.115,0);this.camera.position.set(.51,.35,.57);
+  this.follow=new CameraFollow();
+  this.followEnabled=true;
   this.scene.add(new T.HemisphereLight(0xfff9e2,0x68716a,2.0));
   const sun=this.sun=new T.DirectionalLight(0xffebd0,2.7);sun.position.set(2,4,1.3);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-.65,right:.65,top:.65,bottom:-.65,near:.05,far:6});sun.shadow.normalBias=.0007;this.scene.add(sun,sun.target);
   this.world=new T.Group();this.world.rotation.x=-Math.PI/2;this.scene.add(this.world);
   const floor=new T.Mesh(new T.PlaneGeometry(12,6),new T.MeshStandardMaterial({color:0xb7bdab}));floor.receiveShadow=true;floor.position.z=-.001;this.world.add(floor);
   const grid=new T.GridHelper(6,90,0x8a9185,0x9fa796);grid.material.transparent=true;grid.material.opacity=.45;this.scene.add(grid);
-  this.bodies=new Map();this.course=new T.Group();this.world.add(this.course);this.focus=new T.Vector3();
+  this.bodies=new Map();this.course=new T.Group();this.world.add(this.course);
+  this.sun.target.position.copy(this.controls.target);
   this.dots=Array.from({length:12},()=>{const o=new T.Mesh(new T.SphereGeometry(.008,12,8),new T.MeshBasicMaterial());this.world.add(o);return o;});
   new ResizeObserver(()=>{const w=host.clientWidth,h=host.clientHeight;r.setSize(w,h,false);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();}).observe(host);
  }
@@ -44,6 +48,17 @@ export class View {
   }
   this.activeShoulder=kind;
  }
+ setCameraFollowing(enabled){
+  if(enabled===this.followEnabled)return;
+  this.followEnabled=enabled;
+  if(enabled){
+   // The light has continued tracking the robot while the observer was stationary.
+   const center=this.sun.target.position;
+   this.camera.position.add(center.clone().sub(this.controls.target));
+   this.controls.target.copy(center);
+   this.controls.update();
+  }
+ }
  frameVisibleBodies(direction){
   this.world.updateWorldMatrix(true,true);
   const points=[],box=new T.Box3();
@@ -66,6 +81,11 @@ export class View {
    distance=Math.max(distance,offset.dot(dir)+1.14*projection+.015);
   }
   this.controls.target.copy(center);this.camera.position.copy(center).addScaledVector(dir,distance);
+  const body=this.bodies.get('chassis');
+  if(body?.visible){
+   const p=body.position;
+   this.follow.reset(p.x,p.z,-p.y,performance.now()*.001);
+  }
   this.sun.target.position.copy(center);this.controls.update();
  }
  setCourse(shapes){
@@ -90,8 +110,11 @@ export class View {
   for(let j=0;j<12;j++){const dot=this.dots[j];dot.visible=showLoads&&!!effort;
    dot.position.fromArray(d.xpos,3*run.index[['fl','fr','rl','rr'][Math.floor(j/3)]+'_'+['roll','hip','knee'][j%3]]);
    const v=Math.abs(effort?.[j]||0)/run.cap;dot.material.color.setHex(v>=.95?0xef6349:v>=.60?0xffb526:0x318e74);}
-  const next=new T.Vector3(d.qpos[0],d.qpos[2]-.07,-d.qpos[1]),delta=next.clone().sub(this.controls.target).multiplyScalar(.16);
-  this.sun.position.set(next.x+1.1,next.y+2.3,next.z+1.3);this.sun.target.position.copy(next);this.controls.target.add(delta);this.camera.position.add(delta);this.controls.update();this.renderer.render(this.scene,this.camera);
+  const delta=this.follow.update(d.qpos[0],d.qpos[2],-d.qpos[1],performance.now()*.001);
+  if(this.followEnabled){this.controls.target.add(delta);this.camera.position.add(delta);}
+  const shadowCenter=this.sun.target.position.add(delta);
+  this.sun.position.set(shadowCenter.x+1.1,shadowCenter.y+2.3,shadowCenter.z+1.3);
+  this.controls.update();this.renderer.render(this.scene,this.camera);
  }
 }
 

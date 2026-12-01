@@ -1,18 +1,22 @@
 import * as T from 'three';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+import {CameraFollow} from '../camera-follow.mjs';
 import {loadColor} from './loads.mjs';
 import {HOME,RAD} from './physics.mjs';
 const map=(x,y,z)=>new T.Vector3(x,z,-y);
 const material=(c)=>new T.MeshStandardMaterial({color:c,roughness:.91});
+const standingBodyHeight=.065071;
+const cameraAimHeight=.043;
+const verticalFov=36;
 export class View{
  constructor(host){
   this.host=host;this.renderer=new T.WebGLRenderer({antialias:true,alpha:false,powerPreference:'low-power'});
   const r=this.renderer;r.setPixelRatio(Math.min(devicePixelRatio,2));r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
   r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.03;host.prepend(r.domElement);
   const scene=this.scene=new T.Scene();scene.background=new T.Color(0xc1c3ad);scene.fog=new T.FogExp2(0xc1c3ad,.48);
-  const cam=this.cam=new T.PerspectiveCamera(36,1,.004,14);
-  this.controls=new OrbitControls(cam,r.domElement);Object.assign(this.controls,{enableDamping:true,enablePan:false,minDistance:.21,maxDistance:1.45,minPolarAngle:.08,maxPolarAngle:Math.PI*.485});
+  const cam=this.cam=new T.PerspectiveCamera(verticalFov,1,.004,14);
+  this.controls=new OrbitControls(cam,r.domElement);Object.assign(this.controls,{enableDamping:true,minDistance:.21,maxDistance:1.45,minPolarAngle:.08,maxPolarAngle:Math.PI*.485});
   scene.add(new T.HemisphereLight(0xfff5d8,0x586258,1.62));
   this.sun=new T.DirectionalLight(0xffefd1,2.35);this.sun.castShadow=true;this.sun.shadow.mapSize.set(2048,2048);
   Object.assign(this.sun.shadow.camera,{left:-.43,right:.43,top:.40,bottom:-.40,near:.1,far:2.1});this.sun.shadow.normalBias=.00026;scene.add(this.sun,this.sun.target);
@@ -27,18 +31,36 @@ export class View{
   this.root=new T.Group();scene.add(this.root);this.hips=[];this.knees=[];
   this.mark=new T.Group();scene.add(this.mark);
   this.points=Array.from({length:4},()=>{const o=new T.Mesh(new T.RingGeometry(.008,.0096,34),new T.MeshBasicMaterial({color:0xc4ff71,side:T.DoubleSide,depthTest:false,transparent:true,opacity:.9}));o.rotation.x=-Math.PI/2;o.renderOrder=5;this.mark.add(o);return o;});
-  this.follow=new T.Vector3();this.camera('orbit');
+  this.follow=new T.Vector3();
+  this.cameraFollow=new CameraFollow({radius:.018,heightBand:.008,snapDistance:.25});
+  this.followCameraInput=host.ownerDocument.getElementById('followCamera');
+  this.followCameraInput.addEventListener('change',()=>{
+   if(this.followCameraInput.checked)this.centerCamera();
+  });
+  this.camera('orbit');
   new ResizeObserver(()=>this.resize()).observe(host);this.resize();
  }
- resize(){const w=this.host.clientWidth,h=this.host.clientHeight;if(w&&h){this.renderer.setSize(w,h,false);this.cam.aspect=w/h;this.cam.updateProjectionMatrix();}}
+ resize(){
+  const w=this.host.clientWidth,h=this.host.clientHeight;
+  if(!w||!h)return;
+  this.renderer.setSize(w,h,false);
+  this.cam.aspect=w/h;
+  // Preserve enough horizontal field of view on narrow stages without moving the camera or changing its orbit distance.
+  const fieldScale=Math.max(1,1.25/this.cam.aspect);
+  this.cam.fov=T.MathUtils.radToDeg(2*Math.atan(fieldScale*Math.tan(T.MathUtils.degToRad(verticalFov/2))));
+  this.cam.updateProjectionMatrix();
+ }
  camera(mode){
-  const look=this.follow.clone();look.y+=.061;
-  const d=mode==='side'?new T.Vector3(.006,.075,.35):mode==='top'?new T.Vector3(.01,.44,.012):new T.Vector3(.166,.134,.235);
-  this.cam.position.copy(look).add(d);this.controls.target.copy(look);this.controls.update();
+  const offset=mode==='side'?new T.Vector3(.006,.075,.35):mode==='top'?new T.Vector3(.01,.44,.012):new T.Vector3(.186,.15,.264);
+  this.centerCamera(offset);
+ }
+ centerCamera(offset=this.cam.position.clone().sub(this.controls.target)){
+  this.controls.target.copy(this.follow);this.controls.target.y+=cameraAimHeight;
+  this.cam.position.copy(this.controls.target).add(offset);this.controls.update();
  }
  async load(buffer){
   const gltf=await new GLTFLoader().parseAsync(buffer,'');
-  const bodyH=.065071,positions=new Map();
+  const bodyH=standingBodyHeight,positions=new Map();
   const makeGroup=(parent,p)=>{const g=new T.Group();g.position.copy(p);parent.add(g);return g;};
   const zero=map(0,0,bodyH);
   for(let i=0;i<4;i++){
@@ -114,9 +136,18 @@ export class View{
     attr.array[v]=pivot.x+x*Math.cos(a)-y*Math.sin(a);attr.array[v+1]=pivot.y+x*Math.sin(a)+y*Math.cos(a);
    }attr.needsUpdate=true;
   }
-  const next=this.root.position.clone();next.y-=.065071;
-  const delta=next.sub(this.follow).multiplyScalar(.17);
-  this.follow.add(delta);this.cam.position.add(delta);this.controls.target.add(delta);
+  const {x,y,z}=this.root.position;
+  const groundY=y-standingBodyHeight,now=performance.now()/1000;
+  let delta;
+  if(run!==this.trackedRun){
+   this.trackedRun=run;
+   this.cameraFollow.reset(x,groundY,z,now);
+   delta=new T.Vector3(x,groundY,z).sub(this.follow);
+  }else{
+   delta=this.cameraFollow.update(x,groundY,z,now);
+  }
+  this.follow.add(delta);
+  if(this.followCameraInput.checked){this.cam.position.add(delta);this.controls.target.add(delta);}
   this.sun.position.set(this.follow.x+.35,.80+this.follow.y,this.follow.z+.32);this.sun.target.position.copy(this.follow);
   this.controls.update();this.renderer.render(this.scene,this.cam);
  }

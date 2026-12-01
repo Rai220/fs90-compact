@@ -463,7 +463,8 @@ def validate(check_only=False):
     shared = [
         'index.html', 'BUDGET_RU.md', 'media/fs90-terrain-preview.webp', 'media/st3215-terrain-preview.webp',
         'simulator/FS90_Lab.html', 'simulator/model-switch.mjs', 'simulator/course-links.mjs', 'simulator/project.css',
-        'checks/check_model_switch.py', 'checks/check_courses.py', 'checks/walk_loads.json',
+        'simulator/camera-follow.mjs',
+        'checks/check_model_switch.py', 'checks/check_courses.py', 'checks/check_camera.py', 'checks/walk_loads.json',
     ]
     shared.extend('simulator/src/'+n for n in ['physics.mjs', 'loads.mjs', 'threshold.mjs', 'gait.json'])
     for name in shared:

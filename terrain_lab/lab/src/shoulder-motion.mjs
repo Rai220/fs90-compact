@@ -9,6 +9,7 @@ const degrees = 180 / Math.PI;
 const signed = angle => (angle > 0 ? '+' : '') + angle.toFixed(1).replace('.', ',') + '°';
 const relative = new T.Quaternion();
 const xAxis = new T.Vector3(1, 0, 0);
+const chassisYaw = ({x,y,z,w}) => Math.atan2(2*(w*z+x*y),1-2*(y*y+z*z));
 
 // All visible CAD groups are siblings expressed in MuJoCo's world coordinates.
 // Remove the chassis pose to read a shaft turn, including the mirrored right axes.
@@ -56,25 +57,24 @@ export function attachShoulderMotion(view, startTurn) {
     `<span class="shoulder-reading"><b>${name}</b> <output data-leg="${key}">—</output></span>`).join('');
   panel.innerHTML = `<div class="tools"><button type="button" id="turnShoulders" title="Новый заезд на ровной плите: поворот влево в течение 6 секунд">Проверить поворот</button>
     <button type="button" id="frontShoulders">Вид на плечи</button>
-    <label><input type="checkbox" id="showShoulderAngles"> Углы плеч в 3D</label></div>
+    <label><input type="checkbox" id="showShoulderAngles"> Углы плеч в 3D</label>
+    <label><input type="checkbox" id="followCamera" checked> Следить за собакой</label></div>
     <div class="shoulder-readings" aria-label="Отведение плеч относительно корпуса">${rows}
     <span class="shoulder-reading"><b>Курс корпуса</b> <output id="shoulderHeading">—</output></span></div>
     <small>Цветная стрелка показывает угол плеча относительно корпуса. Деление 5°.</small>`;
   document.querySelector('.stagebox .bar').after(panel);
   const visible = panel.querySelector('#showShoulderAngles');
+  panel.querySelector('#followCamera').onchange = event => view.setCameraFollowing(event.target.checked);
   const guides = legs.map((_,i) => gauge(i));
   for (const g of guides) {g.group.visible = false; view.world.add(g.group);}
   const outputs = [...panel.querySelectorAll('[data-leg]')];
   const heading = panel.querySelector('#shoulderHeading');
-  const up = new T.Vector3(0,1,0);
-  let followHeading=false, previousYaw=null;
   function front() {
     visible.checked = true;
-    // Face the robot even if the current heading differs from its starting pose.
-    const worldOrientation = view.bodies.get('chassis').getWorldQuaternion(new T.Quaternion());
-    const direction = new T.Vector3(1,-.62,.41).applyQuaternion(worldOrientation);
+    // Pick the shoulder view once, relative to the robot's current bearing.
+    const yaw=chassisYaw(view.bodies.get('chassis').quaternion);
+    const direction=new T.Vector3(1,.41,.62).applyAxisAngle(view.camera.up,yaw);
     view.frameVisibleBodies(direction.toArray());
-    followHeading=true;previousYaw=null;
   }
   panel.querySelector('#frontShoulders').onclick = front;
   panel.querySelector('#turnShoulders').onclick = () => { if(startTurn()) front(); };
@@ -91,14 +91,7 @@ export function attachShoulderMotion(view, startTurn) {
         const value = signed(angle);
         if(outputs[i].value !== value) outputs[i].value = value;
       }
-      const {x,y,z,w} = body.quaternion;
-      const yaw = Math.atan2(2*(w*z+x*y),1-2*(y*y+z*z));
-      if(!visible.checked) followHeading=false;
-      if(followHeading && previousYaw!==null) {
-        view.camera.position.sub(view.controls.target).applyAxisAngle(up,yaw-previousYaw).add(view.controls.target);
-      }
-      previousYaw=yaw;
-      const bearing = this.hardware ? '—' : signed(yaw*degrees);
+      const bearing = this.hardware ? '—' : signed(chassisYaw(body.quaternion)*degrees);
       if(heading.value !== bearing) heading.value = bearing;
     }
   };

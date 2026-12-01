@@ -8,11 +8,11 @@
     "lab/src/leg-panel.mjs": "c9a14cd16a27cac49cd764275f00a5a6eb5de956cf46086a11c2f8636977348d",
     "lab/src/leg-fixture.mjs": "88ca2f7abfefe9751f5a3214df24f16f3a5c18eacd32532aaa8677d878ffbd2d",
     "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
-    "lab/src/view.mjs": "1dac81aa6e774d51e7568b975b6d55c65e0408945c728831e3d025e1cabb57ae",
+    "lab/src/view.mjs": "4290e66198d96a4775cbfa33b62b9e44834b92c19bf3529582d65fe1ed598b11",
     "lab/src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
     "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
     "checks/teach_example.json": "6b12d3a6d1f87f38e2ed4990a7752a893b40b4a4b80dae28e9ffbcf11997e9e4",
-    "Terrain_Lab.html": "11311dbece31553efb63627bf2e344a25d24225d63764ab562723138db59ce3e",
+    "Terrain_Lab.html": "f8d21c24f5ddfc5337f7d08258c2f43d54530d076be8f1a896dc20a960650fc2",
     "checks/check_teach_browser.py": "8752fdd53559fefb38b80583a609cdd87ac557f0babb50059530144c3f4c9b7e"
   }
 }

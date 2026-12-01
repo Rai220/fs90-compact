@@ -56,6 +56,9 @@ def verify_run(page, model, course, references):
     canvas = page.locator('#stage canvas')
     expect(canvas).to_be_visible()
     assert canvas.evaluate('c => c.width > 0 && c.height > 0')
+    follow = page.get_by_role('checkbox', name='Следить за собакой', exact=True)
+    expect(follow).to_be_checked()
+    follow.uncheck()
 
     compact = model == 'compact'
     height = HEIGHTS[model].get(course)
@@ -81,6 +84,8 @@ def verify_run(page, model, course, references):
     page.locator(step).click()
     expect(page.locator(clock)).not_to_have_text(before)
     assert float(page.locator(clock).inner_text().split()[0].replace(',', '.')) > 0
+    expect(follow).not_to_be_checked()
+    follow.check()
 
     if compact:
         # Compare the actual body's travel to the existing deterministic solver runs.

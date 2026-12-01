@@ -553,7 +553,7 @@
     "lab/leg-test.wasm": "616e9fdc861a14f00d3487bc5fa1264d166c65782e00b52c5d82a010ee9e221e",
     "lab/src/leg-fixture.mjs": "88ca2f7abfefe9751f5a3214df24f16f3a5c18eacd32532aaa8677d878ffbd2d",
     "lab/src/leg-panel.mjs": "c9a14cd16a27cac49cd764275f00a5a6eb5de956cf46086a11c2f8636977348d",
-    "lab/src/view.mjs": "1dac81aa6e774d51e7568b975b6d55c65e0408945c728831e3d025e1cabb57ae",
+    "lab/src/view.mjs": "4290e66198d96a4775cbfa33b62b9e44834b92c19bf3529582d65fe1ed598b11",
     "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
     "lab/src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
     "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
