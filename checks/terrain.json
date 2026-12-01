@@ -1,0 +1,4329 @@
+{
+  "engine": "4.0.1",
+  "mass_g": 220,
+  "speed_curve": true,
+  "hz": 1.15,
+  "seed": 42,
+  "runs": [
+    {
+      "drive": "baseline",
+      "mode": "flat",
+      "level": 0,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 486.6,
+      "yaw_deg": -1.1,
+      "max_tilt_deg": 3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01311,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02944,
+          "limited_pct": 19.03
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01301,
+          "limited_pct": 0.34
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02908,
+          "limited_pct": 18.47
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01333,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02305,
+          "limited_pct": 10.96
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01342,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02355,
+          "limited_pct": 11.5
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "flat",
+      "level": 0,
+      "forward": -1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": -491.2,
+      "yaw_deg": 0.8,
+      "max_tilt_deg": 3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01362,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02324,
+          "limited_pct": 11.07
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01372,
+          "limited_pct": 0.68
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0239,
+          "limited_pct": 11.84
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01304,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02958,
+          "limited_pct": 19.14
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01295,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02912,
+          "limited_pct": 18.48
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "flat",
+      "level": 0,
+      "forward": 0,
+      "side": 1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 1.7,
+      "yaw_deg": 326.3,
+      "max_tilt_deg": 2.3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01992,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02438,
+          "limited_pct": 12.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01446,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02879,
+          "limited_pct": 15.75
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0145,
+          "limited_pct": 0.28
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.03077,
+          "limited_pct": 19
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01945,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02593,
+          "limited_pct": 14.71
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "flat",
+      "level": 0,
+      "forward": 0,
+      "side": -1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": -1.6,
+      "yaw_deg": -326.1,
+      "max_tilt_deg": 2.3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01425,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.029,
+          "limited_pct": 16.18
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01992,
+          "limited_pct": 0.67
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02425,
+          "limited_pct": 12.56
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01943,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02547,
+          "limited_pct": 14.21
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01444,
+          "limited_pct": 0.31
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.03094,
+          "limited_pct": 19.34
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "flat",
+      "level": 0,
+      "forward": 1,
+      "side": 1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 154.9,
+      "yaw_deg": 112.3,
+      "max_tilt_deg": 3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.05354,
+          "rms_Nm": 0.01347,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02683,
+          "limited_pct": 16.14
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01297,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02884,
+          "limited_pct": 17.22
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01058,
+          "limited_pct": 0.06
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02564,
+          "limited_pct": 13.16
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01549,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02207,
+          "limited_pct": 10.15
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "flat",
+      "level": 0,
+      "forward": 1,
+      "side": -1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 152.5,
+      "yaw_deg": -113.3,
+      "max_tilt_deg": 2.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01311,
+          "limited_pct": 0.38
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02968,
+          "limited_pct": 18.52
+        },
+        {
+          "peak_Nm": 0.05351,
+          "rms_Nm": 0.01361,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02631,
+          "limited_pct": 15.46
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01549,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02148,
+          "limited_pct": 9.54
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01062,
+          "limited_pct": 0.02
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02593,
+          "limited_pct": 13.62
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "flat",
+      "level": 0,
+      "forward": 0,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 0,
+      "yaw_deg": 0,
+      "max_tilt_deg": 0,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.00133,
+          "rms_Nm": 0.00125,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00455,
+          "rms_Nm": 0.00455,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00133,
+          "rms_Nm": 0.00125,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00455,
+          "rms_Nm": 0.00455,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00123,
+          "rms_Nm": 0.00115,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00438,
+          "rms_Nm": 0.00437,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00123,
+          "rms_Nm": 0.00115,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00438,
+          "rms_Nm": 0.00437,
+          "limited_pct": 0
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 2,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 474.2,
+      "yaw_deg": -3.1,
+      "max_tilt_deg": 4.7,
+      "fallen": false,
+      "cross_s": 7.68,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01312,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02944,
+          "limited_pct": 18.96
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01307,
+          "limited_pct": 0.33
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0291,
+          "limited_pct": 18.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01359,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02311,
+          "limited_pct": 11.07
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01363,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02414,
+          "limited_pct": 12.18
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 2,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 474.2,
+      "yaw_deg": -3.1,
+      "max_tilt_deg": 4.7,
+      "fallen": false,
+      "cross_s": 7.68,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01312,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02944,
+          "limited_pct": 18.96
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01307,
+          "limited_pct": 0.33
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0291,
+          "limited_pct": 18.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01359,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02311,
+          "limited_pct": 11.07
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01363,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02414,
+          "limited_pct": 12.18
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 2,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 474.2,
+      "yaw_deg": -3.1,
+      "max_tilt_deg": 4.7,
+      "fallen": false,
+      "cross_s": 7.68,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01312,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02944,
+          "limited_pct": 18.96
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01307,
+          "limited_pct": 0.33
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0291,
+          "limited_pct": 18.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01359,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02311,
+          "limited_pct": 11.07
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01363,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02414,
+          "limited_pct": 12.18
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 4,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 446.3,
+      "yaw_deg": -5,
+      "max_tilt_deg": 6.1,
+      "fallen": false,
+      "cross_s": 8.540000000000001,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01333,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02952,
+          "limited_pct": 18.94
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01321,
+          "limited_pct": 0.34
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02904,
+          "limited_pct": 18.13
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01423,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02241,
+          "limited_pct": 10.18
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01432,
+          "limited_pct": 0.7
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0239,
+          "limited_pct": 11.83
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 4,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 446.3,
+      "yaw_deg": -5,
+      "max_tilt_deg": 6.1,
+      "fallen": false,
+      "cross_s": 8.540000000000001,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01333,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02952,
+          "limited_pct": 18.94
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01321,
+          "limited_pct": 0.34
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02904,
+          "limited_pct": 18.13
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01423,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02241,
+          "limited_pct": 10.18
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01432,
+          "limited_pct": 0.7
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0239,
+          "limited_pct": 11.83
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 4,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 536,
+      "yaw_deg": -1,
+      "max_tilt_deg": 11.1,
+      "fallen": false,
+      "cross_s": 6.88,
+      "detection": true,
+      "trigger": "range",
+      "state": "level",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01465,
+          "limited_pct": 0.85
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02886,
+          "limited_pct": 17.9
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01424,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02846,
+          "limited_pct": 17.25
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01574,
+          "limited_pct": 1.51
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02532,
+          "limited_pct": 13.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01553,
+          "limited_pct": 1.74
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0239,
+          "limited_pct": 11.47
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 170.7,
+      "yaw_deg": 60.3,
+      "max_tilt_deg": 6.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01503,
+          "limited_pct": 0.45
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02827,
+          "limited_pct": 15.32
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0123,
+          "limited_pct": 0.34
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0319,
+          "limited_pct": 22.53
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01932,
+          "limited_pct": 0.72
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02127,
+          "limited_pct": 8.08
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01919,
+          "limited_pct": 0.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01922,
+          "limited_pct": 6.41
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 170.7,
+      "yaw_deg": 60.3,
+      "max_tilt_deg": 6.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01503,
+          "limited_pct": 0.45
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02827,
+          "limited_pct": 15.32
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0123,
+          "limited_pct": 0.34
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0319,
+          "limited_pct": 22.53
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01932,
+          "limited_pct": 0.72
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02127,
+          "limited_pct": 8.08
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01919,
+          "limited_pct": 0.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01922,
+          "limited_pct": 6.41
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 517.9,
+      "yaw_deg": -0.9,
+      "max_tilt_deg": 12,
+      "fallen": false,
+      "cross_s": 7.58,
+      "detection": true,
+      "trigger": "range",
+      "state": "level",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01468,
+          "limited_pct": 1.04
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02867,
+          "limited_pct": 17.52
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01442,
+          "limited_pct": 0.7
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02873,
+          "limited_pct": 17.44
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01625,
+          "limited_pct": 1.71
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02512,
+          "limited_pct": 13.14
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0158,
+          "limited_pct": 1.56
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02454,
+          "limited_pct": 12.19
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 6,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 135.1,
+      "yaw_deg": -3.3,
+      "max_tilt_deg": 7.7,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01563,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.03359,
+          "limited_pct": 23.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01567,
+          "limited_pct": 0.41
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.03256,
+          "limited_pct": 21.56
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02246,
+          "limited_pct": 0.93
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02063,
+          "limited_pct": 6.99
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02222,
+          "limited_pct": 0.82
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02019,
+          "limited_pct": 6.59
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 6,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 135.1,
+      "yaw_deg": -3.3,
+      "max_tilt_deg": 7.7,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01563,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.03359,
+          "limited_pct": 23.37
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01567,
+          "limited_pct": 0.41
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.03256,
+          "limited_pct": 21.56
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02246,
+          "limited_pct": 0.93
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02063,
+          "limited_pct": 6.99
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02222,
+          "limited_pct": 0.82
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02019,
+          "limited_pct": 6.59
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 6,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 58.7,
+      "yaw_deg": 0.8,
+      "max_tilt_deg": 10.2,
+      "fallen": false,
+      "cross_s": null,
+      "detection": true,
+      "trigger": "range",
+      "state": "level",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0135,
+          "limited_pct": 1.08
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.027,
+          "limited_pct": 15.38
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01343,
+          "limited_pct": 1.19
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02591,
+          "limited_pct": 14.04
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01961,
+          "limited_pct": 1.15
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02188,
+          "limited_pct": 9.36
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01952,
+          "limited_pct": 1.19
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02185,
+          "limited_pct": 9.36
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 7,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.9,
+      "yaw_deg": 0,
+      "max_tilt_deg": 5.1,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01328,
+          "limited_pct": 0.57
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02489,
+          "limited_pct": 12.83
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01288,
+          "limited_pct": 0.55
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02464,
+          "limited_pct": 12.61
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0194,
+          "limited_pct": 0.73
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02117,
+          "limited_pct": 8.68
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01946,
+          "limited_pct": 0.77
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02103,
+          "limited_pct": 8.44
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 7,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.9,
+      "yaw_deg": 0,
+      "max_tilt_deg": 5.1,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01328,
+          "limited_pct": 0.57
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02489,
+          "limited_pct": 12.83
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01288,
+          "limited_pct": 0.55
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02464,
+          "limited_pct": 12.61
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0194,
+          "limited_pct": 0.73
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02117,
+          "limited_pct": 8.68
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01946,
+          "limited_pct": 0.77
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02103,
+          "limited_pct": 8.44
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 7,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.9,
+      "yaw_deg": 0,
+      "max_tilt_deg": 5.1,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01328,
+          "limited_pct": 0.57
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02489,
+          "limited_pct": 12.83
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01288,
+          "limited_pct": 0.55
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02464,
+          "limited_pct": 12.61
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0194,
+          "limited_pct": 0.73
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02117,
+          "limited_pct": 8.68
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01946,
+          "limited_pct": 0.77
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02103,
+          "limited_pct": 8.44
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.9,
+      "yaw_deg": 1.2,
+      "max_tilt_deg": 5.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01435,
+          "limited_pct": 0.6
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02408,
+          "limited_pct": 11.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0149,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0243,
+          "limited_pct": 11.99
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0197,
+          "limited_pct": 0.74
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02189,
+          "limited_pct": 9.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02037,
+          "limited_pct": 0.82
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02223,
+          "limited_pct": 9.78
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.9,
+      "yaw_deg": 1.2,
+      "max_tilt_deg": 5.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01435,
+          "limited_pct": 0.6
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02408,
+          "limited_pct": 11.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0149,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0243,
+          "limited_pct": 11.99
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0197,
+          "limited_pct": 0.74
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02189,
+          "limited_pct": 9.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02037,
+          "limited_pct": 0.82
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02223,
+          "limited_pct": 9.78
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.9,
+      "yaw_deg": 1.2,
+      "max_tilt_deg": 5.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01435,
+          "limited_pct": 0.6
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02408,
+          "limited_pct": 11.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0149,
+          "limited_pct": 0.69
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0243,
+          "limited_pct": 11.99
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0197,
+          "limited_pct": 0.74
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02189,
+          "limited_pct": 9.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02037,
+          "limited_pct": 0.82
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02223,
+          "limited_pct": 9.78
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 10,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 51.8,
+      "yaw_deg": -1.7,
+      "max_tilt_deg": 6,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01577,
+          "limited_pct": 0.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02352,
+          "limited_pct": 10.84
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01669,
+          "limited_pct": 1.03
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02397,
+          "limited_pct": 11.19
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01929,
+          "limited_pct": 0.83
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02316,
+          "limited_pct": 10.93
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02132,
+          "limited_pct": 1.14
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02167,
+          "limited_pct": 8.97
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 10,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 51.8,
+      "yaw_deg": -1.7,
+      "max_tilt_deg": 6,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01577,
+          "limited_pct": 0.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02352,
+          "limited_pct": 10.84
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01669,
+          "limited_pct": 1.03
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02397,
+          "limited_pct": 11.19
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01929,
+          "limited_pct": 0.83
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02316,
+          "limited_pct": 10.93
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02132,
+          "limited_pct": 1.14
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02167,
+          "limited_pct": 8.97
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 10,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 51.8,
+      "yaw_deg": -1.7,
+      "max_tilt_deg": 6,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01577,
+          "limited_pct": 0.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02352,
+          "limited_pct": 10.84
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01669,
+          "limited_pct": 1.03
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02397,
+          "limited_pct": 11.19
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01929,
+          "limited_pct": 0.83
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02316,
+          "limited_pct": 10.93
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02132,
+          "limited_pct": 1.14
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02167,
+          "limited_pct": 8.97
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 12,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.6,
+      "yaw_deg": 0.5,
+      "max_tilt_deg": 4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01464,
+          "limited_pct": 0.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02673,
+          "limited_pct": 15.22
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01454,
+          "limited_pct": 0.54
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02724,
+          "limited_pct": 15.88
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01789,
+          "limited_pct": 1.08
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02123,
+          "limited_pct": 8.62
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01806,
+          "limited_pct": 1.17
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02156,
+          "limited_pct": 8.88
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 12,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.6,
+      "yaw_deg": 0.5,
+      "max_tilt_deg": 4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01464,
+          "limited_pct": 0.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02673,
+          "limited_pct": 15.22
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01454,
+          "limited_pct": 0.54
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02724,
+          "limited_pct": 15.88
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01789,
+          "limited_pct": 1.08
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02123,
+          "limited_pct": 8.62
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01806,
+          "limited_pct": 1.17
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02156,
+          "limited_pct": 8.88
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 12,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.6,
+      "yaw_deg": 0.5,
+      "max_tilt_deg": 4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01464,
+          "limited_pct": 0.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02673,
+          "limited_pct": 15.22
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01454,
+          "limited_pct": 0.54
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02724,
+          "limited_pct": 15.88
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01789,
+          "limited_pct": 1.08
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02123,
+          "limited_pct": 8.62
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01806,
+          "limited_pct": 1.17
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02156,
+          "limited_pct": 8.88
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 16,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 58.6,
+      "yaw_deg": 1.6,
+      "max_tilt_deg": 3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02209,
+          "limited_pct": 1.98
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02464,
+          "limited_pct": 9.5
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02171,
+          "limited_pct": 2.07
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0239,
+          "limited_pct": 8.55
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02099,
+          "limited_pct": 0.75
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02169,
+          "limited_pct": 9.3
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02089,
+          "limited_pct": 0.77
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02221,
+          "limited_pct": 9.89
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 16,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.2,
+      "yaw_deg": -0.6,
+      "max_tilt_deg": 15.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": true,
+      "trigger": "hip tracking",
+      "state": "halt",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0129,
+          "limited_pct": 2.01
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01618,
+          "limited_pct": 5.14
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01166,
+          "limited_pct": 1.31
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01597,
+          "limited_pct": 4.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01137,
+          "limited_pct": 0.58
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01465,
+          "limited_pct": 4.03
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0119,
+          "limited_pct": 1.07
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0151,
+          "limited_pct": 4.46
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "step",
+      "level": 16,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 49.2,
+      "yaw_deg": 8.6,
+      "max_tilt_deg": 15.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": true,
+      "trigger": "hip tracking",
+      "state": "halt",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0199,
+          "limited_pct": 5.72
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0227,
+          "limited_pct": 10.26
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01832,
+          "limited_pct": 3.95
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0226,
+          "limited_pct": 9.94
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01743,
+          "limited_pct": 2.01
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02162,
+          "limited_pct": 9.23
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01789,
+          "limited_pct": 2.7
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02228,
+          "limited_pct": 10.01
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "rocks",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 392.3,
+      "yaw_deg": 4.1,
+      "max_tilt_deg": 6.5,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01309,
+          "limited_pct": 0.41
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02906,
+          "limited_pct": 18.13
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01299,
+          "limited_pct": 0.41
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02902,
+          "limited_pct": 18.08
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01364,
+          "limited_pct": 0.64
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02326,
+          "limited_pct": 11.05
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01407,
+          "limited_pct": 0.66
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02303,
+          "limited_pct": 10.7
+        }
+      ]
+    },
+    {
+      "drive": "baseline",
+      "mode": "ramp",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 309.8,
+      "yaw_deg": 2.4,
+      "max_tilt_deg": 11,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.0126,
+          "limited_pct": 0.34
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02944,
+          "limited_pct": 18.71
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01277,
+          "limited_pct": 0.39
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02928,
+          "limited_pct": 18.49
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01731,
+          "limited_pct": 0.59
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02025,
+          "limited_pct": 7.79
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.01716,
+          "limited_pct": 0.58
+        },
+        {
+          "peak_Nm": 0.06374,
+          "rms_Nm": 0.02007,
+          "limited_pct": 7.69
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "flat",
+      "level": 0,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 483.9,
+      "yaw_deg": -0.3,
+      "max_tilt_deg": 3.1,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06899,
+          "rms_Nm": 0.01265,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03007,
+          "limited_pct": 9.41
+        },
+        {
+          "peak_Nm": 0.06899,
+          "rms_Nm": 0.01256,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02973,
+          "limited_pct": 9.18
+        },
+        {
+          "peak_Nm": 0.07579,
+          "rms_Nm": 0.01304,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02628,
+          "limited_pct": 6.83
+        },
+        {
+          "peak_Nm": 0.07579,
+          "rms_Nm": 0.01315,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02686,
+          "limited_pct": 7.15
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "flat",
+      "level": 0,
+      "forward": -1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": -479,
+      "yaw_deg": 2.7,
+      "max_tilt_deg": 3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.07573,
+          "rms_Nm": 0.01322,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02712,
+          "limited_pct": 7.24
+        },
+        {
+          "peak_Nm": 0.07614,
+          "rms_Nm": 0.01327,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02908,
+          "limited_pct": 8.5
+        },
+        {
+          "peak_Nm": 0.06906,
+          "rms_Nm": 0.01252,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0291,
+          "limited_pct": 8.61
+        },
+        {
+          "peak_Nm": 0.06906,
+          "rms_Nm": 0.01248,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02984,
+          "limited_pct": 9.3
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "flat",
+      "level": 0,
+      "forward": 0,
+      "side": 1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 0.6,
+      "yaw_deg": 328.1,
+      "max_tilt_deg": 2.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.07628,
+          "rms_Nm": 0.01875,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02832,
+          "limited_pct": 8.59
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01477,
+          "limited_pct": 0.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02662,
+          "limited_pct": 5.62
+        },
+        {
+          "peak_Nm": 0.06954,
+          "rms_Nm": 0.01437,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03151,
+          "limited_pct": 9.46
+        },
+        {
+          "peak_Nm": 0.07641,
+          "rms_Nm": 0.01869,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03007,
+          "limited_pct": 10.12
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "flat",
+      "level": 0,
+      "forward": 0,
+      "side": -1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 4.4,
+      "yaw_deg": -329.3,
+      "max_tilt_deg": 2.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01483,
+          "limited_pct": 0.07
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02684,
+          "limited_pct": 5.76
+        },
+        {
+          "peak_Nm": 0.0763,
+          "rms_Nm": 0.01878,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02791,
+          "limited_pct": 8.32
+        },
+        {
+          "peak_Nm": 0.07639,
+          "rms_Nm": 0.0188,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0296,
+          "limited_pct": 9.78
+        },
+        {
+          "peak_Nm": 0.06792,
+          "rms_Nm": 0.01426,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03162,
+          "limited_pct": 9.49
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "flat",
+      "level": 0,
+      "forward": 1,
+      "side": 1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 126.8,
+      "yaw_deg": 114.8,
+      "max_tilt_deg": 3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.05032,
+          "rms_Nm": 0.01322,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02435,
+          "limited_pct": 5.63
+        },
+        {
+          "peak_Nm": 0.0651,
+          "rms_Nm": 0.01171,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02735,
+          "limited_pct": 6.94
+        },
+        {
+          "peak_Nm": 0.06497,
+          "rms_Nm": 0.00972,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02556,
+          "limited_pct": 5.85
+        },
+        {
+          "peak_Nm": 0.07604,
+          "rms_Nm": 0.01564,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02785,
+          "limited_pct": 8.07
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "flat",
+      "level": 0,
+      "forward": 1,
+      "side": -1,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 130.8,
+      "yaw_deg": -117.2,
+      "max_tilt_deg": 3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06624,
+          "rms_Nm": 0.01173,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02782,
+          "limited_pct": 7.25
+        },
+        {
+          "peak_Nm": 0.05033,
+          "rms_Nm": 0.01329,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02387,
+          "limited_pct": 5.38
+        },
+        {
+          "peak_Nm": 0.07602,
+          "rms_Nm": 0.01553,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02614,
+          "limited_pct": 6.92
+        },
+        {
+          "peak_Nm": 0.06669,
+          "rms_Nm": 0.00981,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02571,
+          "limited_pct": 5.91
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "flat",
+      "level": 0,
+      "forward": 0,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 0,
+      "yaw_deg": 0,
+      "max_tilt_deg": 0,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.00133,
+          "rms_Nm": 0.00125,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00455,
+          "rms_Nm": 0.00455,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00133,
+          "rms_Nm": 0.00125,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00455,
+          "rms_Nm": 0.00455,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00123,
+          "rms_Nm": 0.00115,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00438,
+          "rms_Nm": 0.00437,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00123,
+          "rms_Nm": 0.00115,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.00438,
+          "rms_Nm": 0.00437,
+          "limited_pct": 0
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 2,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 479.3,
+      "yaw_deg": 0.7,
+      "max_tilt_deg": 4.7,
+      "fallen": false,
+      "cross_s": 7.24,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06894,
+          "rms_Nm": 0.01256,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03036,
+          "limited_pct": 9.64
+        },
+        {
+          "peak_Nm": 0.07067,
+          "rms_Nm": 0.01249,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02948,
+          "limited_pct": 8.99
+        },
+        {
+          "peak_Nm": 0.0758,
+          "rms_Nm": 0.0131,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02594,
+          "limited_pct": 6.55
+        },
+        {
+          "peak_Nm": 0.07596,
+          "rms_Nm": 0.01316,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02666,
+          "limited_pct": 7.02
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 2,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 479.3,
+      "yaw_deg": 0.7,
+      "max_tilt_deg": 4.7,
+      "fallen": false,
+      "cross_s": 7.24,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06894,
+          "rms_Nm": 0.01256,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03036,
+          "limited_pct": 9.64
+        },
+        {
+          "peak_Nm": 0.07067,
+          "rms_Nm": 0.01249,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02948,
+          "limited_pct": 8.99
+        },
+        {
+          "peak_Nm": 0.0758,
+          "rms_Nm": 0.0131,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02594,
+          "limited_pct": 6.55
+        },
+        {
+          "peak_Nm": 0.07596,
+          "rms_Nm": 0.01316,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02666,
+          "limited_pct": 7.02
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 2,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 479.3,
+      "yaw_deg": 0.7,
+      "max_tilt_deg": 4.7,
+      "fallen": false,
+      "cross_s": 7.24,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06894,
+          "rms_Nm": 0.01256,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03036,
+          "limited_pct": 9.64
+        },
+        {
+          "peak_Nm": 0.07067,
+          "rms_Nm": 0.01249,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02948,
+          "limited_pct": 8.99
+        },
+        {
+          "peak_Nm": 0.0758,
+          "rms_Nm": 0.0131,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02594,
+          "limited_pct": 6.55
+        },
+        {
+          "peak_Nm": 0.07596,
+          "rms_Nm": 0.01316,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02666,
+          "limited_pct": 7.02
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 4,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 385.9,
+      "yaw_deg": -5.7,
+      "max_tilt_deg": 6.1,
+      "fallen": false,
+      "cross_s": 11.14,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08275,
+          "rms_Nm": 0.01308,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02956,
+          "limited_pct": 8.78
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01283,
+          "limited_pct": 0.01
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02992,
+          "limited_pct": 9.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0156,
+          "limited_pct": 0.01
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0262,
+          "limited_pct": 6.5
+        },
+        {
+          "peak_Nm": 0.08804,
+          "rms_Nm": 0.01533,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0272,
+          "limited_pct": 7.16
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 4,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 385.9,
+      "yaw_deg": -5.7,
+      "max_tilt_deg": 6.1,
+      "fallen": false,
+      "cross_s": 11.14,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08275,
+          "rms_Nm": 0.01308,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02956,
+          "limited_pct": 8.78
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01283,
+          "limited_pct": 0.01
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02992,
+          "limited_pct": 9.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0156,
+          "limited_pct": 0.01
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0262,
+          "limited_pct": 6.5
+        },
+        {
+          "peak_Nm": 0.08804,
+          "rms_Nm": 0.01533,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0272,
+          "limited_pct": 7.16
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 4,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 494.5,
+      "yaw_deg": -2.2,
+      "max_tilt_deg": 11.4,
+      "fallen": false,
+      "cross_s": 8.2,
+      "detection": true,
+      "trigger": "range",
+      "state": "level",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01527,
+          "limited_pct": 0.36
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03305,
+          "limited_pct": 12.28
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01577,
+          "limited_pct": 0.47
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03273,
+          "limited_pct": 12.01
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0175,
+          "limited_pct": 0.67
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0311,
+          "limited_pct": 10.65
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01722,
+          "limited_pct": 0.72
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03151,
+          "limited_pct": 10.89
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 135.7,
+      "yaw_deg": -3,
+      "max_tilt_deg": 6.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08159,
+          "rms_Nm": 0.01477,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03189,
+          "limited_pct": 9.79
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01454,
+          "limited_pct": 0.01
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03392,
+          "limited_pct": 11.51
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02201,
+          "limited_pct": 0.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02371,
+          "limited_pct": 4.52
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02183,
+          "limited_pct": 0.09
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02389,
+          "limited_pct": 4.51
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 135.7,
+      "yaw_deg": -3,
+      "max_tilt_deg": 6.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08159,
+          "rms_Nm": 0.01477,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03189,
+          "limited_pct": 9.79
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01454,
+          "limited_pct": 0.01
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03392,
+          "limited_pct": 11.51
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02201,
+          "limited_pct": 0.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02371,
+          "limited_pct": 4.52
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02183,
+          "limited_pct": 0.09
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02389,
+          "limited_pct": 4.51
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 470.7,
+      "yaw_deg": 7.4,
+      "max_tilt_deg": 12.1,
+      "fallen": false,
+      "cross_s": 9.3,
+      "detection": true,
+      "trigger": "range",
+      "state": "level",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0164,
+          "limited_pct": 0.4
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03382,
+          "limited_pct": 12.93
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01629,
+          "limited_pct": 0.56
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03261,
+          "limited_pct": 11.88
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01904,
+          "limited_pct": 1.23
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03158,
+          "limited_pct": 11.24
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01876,
+          "limited_pct": 1.03
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03174,
+          "limited_pct": 11.31
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 6,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 58.7,
+      "yaw_deg": 0.1,
+      "max_tilt_deg": 7.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01319,
+          "limited_pct": 0.15
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02578,
+          "limited_pct": 6.14
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01314,
+          "limited_pct": 0.17
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02546,
+          "limited_pct": 5.89
+        },
+        {
+          "peak_Nm": 0.08556,
+          "rms_Nm": 0.019,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02495,
+          "limited_pct": 5.7
+        },
+        {
+          "peak_Nm": 0.07601,
+          "rms_Nm": 0.01882,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02492,
+          "limited_pct": 5.76
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 6,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 124.4,
+      "yaw_deg": -7.4,
+      "max_tilt_deg": 12.3,
+      "fallen": false,
+      "cross_s": null,
+      "detection": true,
+      "trigger": "hip tracking",
+      "state": "halt",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01438,
+          "limited_pct": 0.25
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02727,
+          "limited_pct": 7.45
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01409,
+          "limited_pct": 0.25
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02838,
+          "limited_pct": 8.12
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01931,
+          "limited_pct": 0.32
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02688,
+          "limited_pct": 7.18
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01936,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02671,
+          "limited_pct": 7.18
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 6,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 75.5,
+      "yaw_deg": 33.8,
+      "max_tilt_deg": 11.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": true,
+      "trigger": "range",
+      "state": "halt",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0101,
+          "limited_pct": 0.65
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01615,
+          "limited_pct": 2.93
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.00862,
+          "limited_pct": 0.08
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01875,
+          "limited_pct": 3.03
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01316,
+          "limited_pct": 0.13
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01651,
+          "limited_pct": 2.69
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.00926,
+          "limited_pct": 0.17
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01793,
+          "limited_pct": 3.67
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 7,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 56.1,
+      "yaw_deg": 0,
+      "max_tilt_deg": 5.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01486,
+          "limited_pct": 0.17
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02559,
+          "limited_pct": 6.08
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01467,
+          "limited_pct": 0.16
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02513,
+          "limited_pct": 5.79
+        },
+        {
+          "peak_Nm": 0.07641,
+          "rms_Nm": 0.01835,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02192,
+          "limited_pct": 3.83
+        },
+        {
+          "peak_Nm": 0.07615,
+          "rms_Nm": 0.01885,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02374,
+          "limited_pct": 4.98
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 7,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 56.1,
+      "yaw_deg": 0,
+      "max_tilt_deg": 5.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01486,
+          "limited_pct": 0.17
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02559,
+          "limited_pct": 6.08
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01467,
+          "limited_pct": 0.16
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02513,
+          "limited_pct": 5.79
+        },
+        {
+          "peak_Nm": 0.07641,
+          "rms_Nm": 0.01835,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02192,
+          "limited_pct": 3.83
+        },
+        {
+          "peak_Nm": 0.07615,
+          "rms_Nm": 0.01885,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02374,
+          "limited_pct": 4.98
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 7,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 56.1,
+      "yaw_deg": 0,
+      "max_tilt_deg": 5.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01486,
+          "limited_pct": 0.17
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02559,
+          "limited_pct": 6.08
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01467,
+          "limited_pct": 0.16
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02513,
+          "limited_pct": 5.79
+        },
+        {
+          "peak_Nm": 0.07641,
+          "rms_Nm": 0.01835,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02192,
+          "limited_pct": 3.83
+        },
+        {
+          "peak_Nm": 0.07615,
+          "rms_Nm": 0.01885,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02374,
+          "limited_pct": 4.98
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 56.2,
+      "yaw_deg": 0.1,
+      "max_tilt_deg": 3.5,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01417,
+          "limited_pct": 0.14
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02554,
+          "limited_pct": 6.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01429,
+          "limited_pct": 0.15
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02521,
+          "limited_pct": 5.87
+        },
+        {
+          "peak_Nm": 0.07582,
+          "rms_Nm": 0.01671,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02422,
+          "limited_pct": 5.39
+        },
+        {
+          "peak_Nm": 0.07599,
+          "rms_Nm": 0.01756,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02525,
+          "limited_pct": 6
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 56.2,
+      "yaw_deg": 0.1,
+      "max_tilt_deg": 3.5,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01417,
+          "limited_pct": 0.14
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02554,
+          "limited_pct": 6.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01429,
+          "limited_pct": 0.15
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02521,
+          "limited_pct": 5.87
+        },
+        {
+          "peak_Nm": 0.07582,
+          "rms_Nm": 0.01671,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02422,
+          "limited_pct": 5.39
+        },
+        {
+          "peak_Nm": 0.07599,
+          "rms_Nm": 0.01756,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02525,
+          "limited_pct": 6
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 56.2,
+      "yaw_deg": 0.1,
+      "max_tilt_deg": 3.5,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01417,
+          "limited_pct": 0.14
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02554,
+          "limited_pct": 6.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01429,
+          "limited_pct": 0.15
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02521,
+          "limited_pct": 5.87
+        },
+        {
+          "peak_Nm": 0.07582,
+          "rms_Nm": 0.01671,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02422,
+          "limited_pct": 5.39
+        },
+        {
+          "peak_Nm": 0.07599,
+          "rms_Nm": 0.01756,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02525,
+          "limited_pct": 6
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 10,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.2,
+      "yaw_deg": 1.5,
+      "max_tilt_deg": 3.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01366,
+          "limited_pct": 0.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02535,
+          "limited_pct": 6.16
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01361,
+          "limited_pct": 0.11
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02564,
+          "limited_pct": 6.42
+        },
+        {
+          "peak_Nm": 0.08207,
+          "rms_Nm": 0.01676,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02416,
+          "limited_pct": 5.36
+        },
+        {
+          "peak_Nm": 0.08077,
+          "rms_Nm": 0.01713,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02515,
+          "limited_pct": 5.99
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 10,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.2,
+      "yaw_deg": 1.5,
+      "max_tilt_deg": 3.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01366,
+          "limited_pct": 0.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02535,
+          "limited_pct": 6.16
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01361,
+          "limited_pct": 0.11
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02564,
+          "limited_pct": 6.42
+        },
+        {
+          "peak_Nm": 0.08207,
+          "rms_Nm": 0.01676,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02416,
+          "limited_pct": 5.36
+        },
+        {
+          "peak_Nm": 0.08077,
+          "rms_Nm": 0.01713,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02515,
+          "limited_pct": 5.99
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 10,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.2,
+      "yaw_deg": 1.5,
+      "max_tilt_deg": 3.4,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01366,
+          "limited_pct": 0.1
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02535,
+          "limited_pct": 6.16
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01361,
+          "limited_pct": 0.11
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02564,
+          "limited_pct": 6.42
+        },
+        {
+          "peak_Nm": 0.08207,
+          "rms_Nm": 0.01676,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02416,
+          "limited_pct": 5.36
+        },
+        {
+          "peak_Nm": 0.08077,
+          "rms_Nm": 0.01713,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02515,
+          "limited_pct": 5.99
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 12,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.7,
+      "yaw_deg": 1.9,
+      "max_tilt_deg": 3.7,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01482,
+          "limited_pct": 0.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0273,
+          "limited_pct": 7.26
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01435,
+          "limited_pct": 0.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0267,
+          "limited_pct": 6.94
+        },
+        {
+          "peak_Nm": 0.08254,
+          "rms_Nm": 0.01808,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02439,
+          "limited_pct": 5.53
+        },
+        {
+          "peak_Nm": 0.08782,
+          "rms_Nm": 0.01844,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02496,
+          "limited_pct": 5.78
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 12,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.7,
+      "yaw_deg": 1.9,
+      "max_tilt_deg": 3.7,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01482,
+          "limited_pct": 0.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0273,
+          "limited_pct": 7.26
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01435,
+          "limited_pct": 0.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0267,
+          "limited_pct": 6.94
+        },
+        {
+          "peak_Nm": 0.08254,
+          "rms_Nm": 0.01808,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02439,
+          "limited_pct": 5.53
+        },
+        {
+          "peak_Nm": 0.08782,
+          "rms_Nm": 0.01844,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02496,
+          "limited_pct": 5.78
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 12,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 55.7,
+      "yaw_deg": 1.9,
+      "max_tilt_deg": 3.7,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01482,
+          "limited_pct": 0.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0273,
+          "limited_pct": 7.26
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01435,
+          "limited_pct": 0.05
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.0267,
+          "limited_pct": 6.94
+        },
+        {
+          "peak_Nm": 0.08254,
+          "rms_Nm": 0.01808,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02439,
+          "limited_pct": 5.53
+        },
+        {
+          "peak_Nm": 0.08782,
+          "rms_Nm": 0.01844,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02496,
+          "limited_pct": 5.78
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 16,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 56.8,
+      "yaw_deg": 0.1,
+      "max_tilt_deg": 3.1,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02105,
+          "limited_pct": 0.41
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02699,
+          "limited_pct": 6.02
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02124,
+          "limited_pct": 0.37
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02649,
+          "limited_pct": 5.7
+        },
+        {
+          "peak_Nm": 0.07583,
+          "rms_Nm": 0.01917,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02522,
+          "limited_pct": 6.12
+        },
+        {
+          "peak_Nm": 0.07582,
+          "rms_Nm": 0.01971,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02674,
+          "limited_pct": 7.08
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 16,
+      "forward": 1,
+      "side": 0,
+      "auto": "feedback",
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 49.4,
+      "yaw_deg": 7.4,
+      "max_tilt_deg": 6,
+      "fallen": false,
+      "cross_s": null,
+      "detection": true,
+      "trigger": "hip tracking",
+      "state": "halt",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01597,
+          "limited_pct": 1.04
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02146,
+          "limited_pct": 4.81
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01577,
+          "limited_pct": 0.78
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02066,
+          "limited_pct": 4.46
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01342,
+          "limited_pct": 0.09
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02137,
+          "limited_pct": 4.91
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01366,
+          "limited_pct": 0.08
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02235,
+          "limited_pct": 5.43
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "step",
+      "level": 16,
+      "forward": 1,
+      "side": 0,
+      "auto": true,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 40.7,
+      "yaw_deg": 7.1,
+      "max_tilt_deg": 14.9,
+      "fallen": false,
+      "cross_s": null,
+      "detection": true,
+      "trigger": "hip tracking",
+      "state": "halt",
+      "joints": [
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02249,
+          "limited_pct": 2.67
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03059,
+          "limited_pct": 10.97
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02308,
+          "limited_pct": 2.44
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03014,
+          "limited_pct": 10.69
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01991,
+          "limited_pct": 0.62
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03256,
+          "limited_pct": 12.48
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01921,
+          "limited_pct": 0.27
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03222,
+          "limited_pct": 12.28
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "rocks",
+      "level": 5,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 398.8,
+      "yaw_deg": -0.1,
+      "max_tilt_deg": 6.5,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.08788,
+          "rms_Nm": 0.01241,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02891,
+          "limited_pct": 8.29
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01255,
+          "limited_pct": 0.03
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02868,
+          "limited_pct": 8.16
+        },
+        {
+          "peak_Nm": 0.0789,
+          "rms_Nm": 0.01305,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02777,
+          "limited_pct": 7.7
+        },
+        {
+          "peak_Nm": 0.07625,
+          "rms_Nm": 0.01361,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02523,
+          "limited_pct": 5.76
+        }
+      ]
+    },
+    {
+      "drive": "reserve",
+      "mode": "ramp",
+      "level": 8,
+      "forward": 1,
+      "side": 0,
+      "auto": false,
+      "mu": 0.65,
+      "time_s": 20,
+      "x_mm": 263.1,
+      "yaw_deg": 0.2,
+      "max_tilt_deg": 11.1,
+      "fallen": false,
+      "cross_s": null,
+      "detection": false,
+      "trigger": null,
+      "state": "approach",
+      "joints": [
+        {
+          "peak_Nm": 0.06657,
+          "rms_Nm": 0.01226,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.03101,
+          "limited_pct": 9.77
+        },
+        {
+          "peak_Nm": 0.0756,
+          "rms_Nm": 0.01209,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.02844,
+          "limited_pct": 7.85
+        },
+        {
+          "peak_Nm": 0.07589,
+          "rms_Nm": 0.0167,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01986,
+          "limited_pct": 2.47
+        },
+        {
+          "peak_Nm": 0.07605,
+          "rms_Nm": 0.01667,
+          "limited_pct": 0
+        },
+        {
+          "peak_Nm": 0.08924,
+          "rms_Nm": 0.01981,
+          "limited_pct": 2.37
+        }
+      ]
+    }
+  ]
+}

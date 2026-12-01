@@ -1,0 +1,18 @@
+{
+  "browser": "Chromium headless, file URL and offline",
+  "flat_mm": "487",
+  "feedback_step4": "Поиск кромки · Все лапы наверху к 8,54 с",
+  "optical_step4": "Возврат к ходьбе · Все лапы наверху к 6,88 с",
+  "usb_mock": [
+    "CENTER 0",
+    "JOG 0 5",
+    "MARK 0 0 -20",
+    "STOP",
+    "ARM",
+    "TURN 1.15 4 0 1",
+    "AUTO 16",
+    "STOP",
+    "STREAM 0"
+  ],
+  "js_errors": []
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 510" width="940" height="510">
+<style>text{font:16px system-ui,sans-serif;fill:#293832}.h{font-size:25px;font-weight:650}.sub{font-size:19px;font-weight:630}.small{font-size:14px}path,line{stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="100%" height="100%" fill="#f6f5ee"/><text x="28" y="42" class="h">FS90 Compact · узлы крепления</text>
+<rect x="22" y="67" width="438" height="253" rx="10" fill="#fff"/><text x="38" y="99" class="sub">Ушко сервы · разрез по саморезу</text>
+<path d="M56 190h282v71H56z" fill="#e5aa64"/><path d="M56 160h82v30H56z M138 157h164v33H138z" fill="#537897"/><rect x="56" y="129" width="80" height="85" rx="3" fill="#537897"/>
+<path d="M216 152q0-15 14-15h23q15 0 15 15v6h-52z" fill="#6b7975"/><path d="M231 157h22v84l-11 9-11-9z" fill="#84908c"/>
+<path d="M231 198l22 6m-22 4 22 6m-22 4 22 6m-22 4 22 6" fill="none" stroke="#55635d" stroke-width="2"/>
+<text x="299" y="183" class="small">ушко 2,4</text><text x="279" y="226" class="small">резьба 3,6</text>
+<text x="61" y="284">2,0 × 6 мм · головка до Ø3,7 мм</text><text x="61" y="305" class="small">Под концом остаётся 1,2 мм пластика.</text>
+<rect x="477" y="67" width="440" height="253" rx="10" fill="white"/><text x="493" y="99" class="sub">Рычаг на валу · вид со стороны сервы</text>
+<path d="M567 137q-9-20-31-15-18 2-21 20v115h59z" fill="#e5aa64"/><path d="M555 147q0-10-11-10-12 0-12 10l5 85h13z" fill="#e9e5ce" stroke="#8c8b79"/><circle cx="544" cy="148" r="7" fill="#85918c"/>
+<path d="M520 178h50m-49 26h48" stroke="#3b4b45" stroke-width="7"/>
+<text x="596" y="150">Центральный винт из комплекта</text><text x="596" y="185">2 стяжки шириной 2,5 мм</text><text x="596" y="213">Расстояния от оси 7 и 12 мм</text><text x="495" y="277" class="small">Качалка входит в карман. Замки стяжек снаружи,</text><text x="495" y="298" class="small">на противоположной от редуктора стороне рычага.</text>
+<rect x="22" y="334" width="895" height="153" rx="10" fill="white"/><text x="38" y="367" class="sub">Питание и обратная связь</text>
+<text x="40" y="395">2S → разъём XT30 → выключатель → преобразователь 5 В → общая шина восьми серв.</text>
+<text x="40" y="422">Зелёный провод → 10 кОм → вход АЦП. От входа к общей земле идут 10 кОм и 10 нФ.</text>
+<text x="40" y="449">Плюс 2S после выключателя → 33 кОм → GPIO4. От GPIO4 к земле идут 12 кОм и 100 нФ.</text>
+<text x="40" y="475" class="small">Усиленные шины +5 В и GND на макетной плате. Земля аккумулятора, регулятора и ESP32 общая.</text>
+</svg>

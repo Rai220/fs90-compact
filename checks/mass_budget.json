@@ -1,0 +1,61 @@
+{
+  "grams_per_part": {
+    "shin_08.stl": 2.6442200234601287,
+    "thigh_04.stl": 2.9351714578597696,
+    "body_01.stl": 19.294098176490174,
+    "thigh_02.stl": 2.942078774131405,
+    "thigh_03.stl": 2.942078774131405,
+    "shin_07.stl": 2.663469248970244,
+    "thigh_05.stl": 2.9351714578597696,
+    "shin_06.stl": 2.6442200234601287,
+    "shin_09.stl": 2.6442200234601287
+  },
+  "mass_budget_g": {
+    "printed_PLA": [
+      41.64472795982315,
+      41.64472795982315
+    ],
+    "FS90_FB_eight_with_original_leads": [
+      104,
+      104
+    ],
+    "BETAFPV_2S_300": [
+      18.4,
+      18.4
+    ],
+    "Pololu_D24V50F5": [
+      3,
+      3
+    ],
+    "ESP32_DevKitC_estimate": [
+      8,
+      12
+    ],
+    "perfboard_estimate": [
+      8,
+      11
+    ],
+    "sockets_dividers_bus_capacitors_estimate": [
+      4,
+      8
+    ],
+    "screws_horns_ties_straps_foam_estimate": [
+      8,
+      14
+    ],
+    "extra_wiring_XT30_switch_estimate": [
+      4,
+      10
+    ],
+    "optional_ToF_IMU_estimate": [
+      0,
+      4
+    ]
+  },
+  "total_range_g": [
+    199.04472795982315,
+    226.04472795982315
+  ],
+  "nominal_simulation_g": 220,
+  "physically_weighed": false
+}

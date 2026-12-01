@@ -1,0 +1,6 @@
+{
+  "host_command_tests": "passed",
+  "compared_angles": 12000,
+  "maximum_error_deg": 0.00012218672693364852,
+  "hardware_executed": false
+}

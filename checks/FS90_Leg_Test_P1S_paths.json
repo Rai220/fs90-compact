@@ -1,0 +1,1294 @@
+{
+ "project_sha256": "72de8ae65c905962d40b43f218da06f49b6c54d1120f483064e4873ef26bd7a0",
+ "sliced_sha256": "a0714a2e073d6eace4bed94d354708cbcaae8f5fd142bde8c2f0cb4fb81409ce",
+ "layout": [
+  {
+   "object": "corner_01.stl",
+   "actual_bounds_mm": [
+    [
+     124.725,
+     140.05,
+     0.0
+    ],
+    [
+     157.725,
+     156.05,
+     20.0
+    ]
+   ]
+  },
+  {
+   "object": "thigh_02.stl",
+   "actual_bounds_mm": [
+    [
+     98.275,
+     117.75,
+     0.0
+    ],
+    [
+     157.725,
+     138.05,
+     4.8
+    ]
+   ]
+  },
+  {
+   "object": "shin_03.stl",
+   "actual_bounds_mm": [
+    [
+     104.65,
+     99.95,
+     0.0
+    ],
+    [
+     151.35,
+     115.75,
+     7.6
+    ]
+   ]
+  }
+ ],
+ "probe_count": 124,
+ "measurements": [
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -49.95,
+    20.2
+   ],
+   "z": 10.8,
+   "bead_edge_clearance_mm": 0.699
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -49.95,
+    20.2
+   ],
+   "z": 11.0,
+   "bead_edge_clearance_mm": 0.768
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -49.95,
+    20.2
+   ],
+   "z": 11.2,
+   "bead_edge_clearance_mm": 0.768
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "pilot roof",
+   "local_xy": [
+    -49.95,
+    20.2
+   ],
+   "z": 12.2,
+   "bead_edge_clearance_mm": -0.216
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -22.95,
+    20.2
+   ],
+   "z": 10.8,
+   "bead_edge_clearance_mm": 0.699
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -22.95,
+    20.2
+   ],
+   "z": 11.0,
+   "bead_edge_clearance_mm": 0.769
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -22.95,
+    20.2
+   ],
+   "z": 11.2,
+   "bead_edge_clearance_mm": 0.769
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "pilot roof",
+   "local_xy": [
+    -22.95,
+    20.2
+   ],
+   "z": 12.2,
+   "bead_edge_clearance_mm": -0.216
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -44.45,
+    20.2
+   ],
+   "z": 6.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -44.45,
+    20.2
+   ],
+   "z": 12.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -44.45,
+    20.2
+   ],
+   "z": 18.4,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -36.45,
+    20.2
+   ],
+   "z": 6.0,
+   "bead_edge_clearance_mm": 12.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -36.45,
+    20.2
+   ],
+   "z": 12.0,
+   "bead_edge_clearance_mm": 12.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -36.45,
+    20.2
+   ],
+   "z": 18.4,
+   "bead_edge_clearance_mm": 12.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -28.45,
+    20.2
+   ],
+   "z": 6.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -28.45,
+    20.2
+   ],
+   "z": 12.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -28.45,
+    20.2
+   ],
+   "z": 18.4,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -49.95,
+    22.6
+   ],
+   "z": 10.8,
+   "bead_edge_clearance_mm": 0.699
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -49.95,
+    22.6
+   ],
+   "z": 11.0,
+   "bead_edge_clearance_mm": 0.768
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -49.95,
+    22.6
+   ],
+   "z": 11.2,
+   "bead_edge_clearance_mm": 0.768
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "pilot roof",
+   "local_xy": [
+    -49.95,
+    22.6
+   ],
+   "z": 12.2,
+   "bead_edge_clearance_mm": -0.209
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -22.95,
+    22.6
+   ],
+   "z": 10.8,
+   "bead_edge_clearance_mm": 0.699
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -22.95,
+    22.6
+   ],
+   "z": 11.0,
+   "bead_edge_clearance_mm": 0.769
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip horizontal pilot",
+   "local_xy": [
+    -22.95,
+    22.6
+   ],
+   "z": 11.2,
+   "bead_edge_clearance_mm": 0.769
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "pilot roof",
+   "local_xy": [
+    -22.95,
+    22.6
+   ],
+   "z": 12.2,
+   "bead_edge_clearance_mm": -0.259
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -44.45,
+    22.6
+   ],
+   "z": 6.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -44.45,
+    22.6
+   ],
+   "z": 12.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -44.45,
+    22.6
+   ],
+   "z": 18.4,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -36.45,
+    22.6
+   ],
+   "z": 6.0,
+   "bead_edge_clearance_mm": 12.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -36.45,
+    22.6
+   ],
+   "z": 12.0,
+   "bead_edge_clearance_mm": 12.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -36.45,
+    22.6
+   ],
+   "z": 18.4,
+   "bead_edge_clearance_mm": 12.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -28.45,
+    22.6
+   ],
+   "z": 6.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -28.45,
+    22.6
+   ],
+   "z": 12.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "corner_01.stl",
+   "feature": "hip case bay",
+   "local_xy": [
+    -28.45,
+    22.6
+   ],
+   "z": 18.4,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    7.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    7.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    7.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    7.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    7.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    7.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    12.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    12.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    12.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    12.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    12.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    12.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "driver hole",
+   "local_xy": [
+    0,
+    0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 3.093
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "driver hole",
+   "local_xy": [
+    0,
+    0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 2.943
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "driver hole",
+   "local_xy": [
+    0,
+    0
+   ],
+   "z": 3.0,
+   "bead_edge_clearance_mm": 2.943
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    4.5
+   ],
+   "z": 3.4,
+   "bead_edge_clearance_mm": 3.854
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    4.5
+   ],
+   "z": 4.2,
+   "bead_edge_clearance_mm": 3.854
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    4.5
+   ],
+   "z": 4.8,
+   "bead_edge_clearance_mm": 3.854
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 3.4,
+   "bead_edge_clearance_mm": 3.304
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 4.2,
+   "bead_edge_clearance_mm": 3.304
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 4.8,
+   "bead_edge_clearance_mm": 3.304
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    14
+   ],
+   "z": 3.4,
+   "bead_edge_clearance_mm": 2.809
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    14
+   ],
+   "z": 4.2,
+   "bead_edge_clearance_mm": 2.809
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    14
+   ],
+   "z": 4.8,
+   "bead_edge_clearance_mm": 2.809
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket bottom",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": -0.097
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "horn pocket bottom",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 3.0,
+   "bead_edge_clearance_mm": -0.085
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    47.95
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 0.767
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    47.95
+   ],
+   "z": 1.2,
+   "bead_edge_clearance_mm": 0.764
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    47.95
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.763
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    47.95
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 0.767
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    20.95
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 0.764
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    20.95
+   ],
+   "z": 1.2,
+   "bead_edge_clearance_mm": 0.766
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    20.95
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.763
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "knee screw pilot",
+   "local_xy": [
+    0,
+    20.95
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 0.768
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    26.450000000000003
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 4.183
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    26.450000000000003
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    26.450000000000003
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    34.45
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 4.85
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    34.45
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 4.7
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    34.45
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 4.7
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    42.45
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 4.183
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    42.45
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    -2,
+    42.45
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    26.450000000000003
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 4.2
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    26.450000000000003
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    26.450000000000003
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    34.45
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 9.433
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    34.45
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 9.283
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    34.45
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 9.282
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    42.45
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 4.196
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    42.45
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    4,
+    42.45
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    26.450000000000003
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 4.2
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    26.450000000000003
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    26.450000000000003
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 4.05
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    34.45
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 6.19
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    34.45
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 6.04
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    34.45
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 6.04
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    42.45
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 3.625
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    42.45
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 3.474
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "servo side entry",
+   "local_xy": [
+    8,
+    42.45
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 3.474
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "4-wire lead tie",
+   "local_xy": [
+    -0.3,
+    18.5
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 0.802
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "4-wire lead tie",
+   "local_xy": [
+    -0.3,
+    18.5
+   ],
+   "z": 2.0,
+   "bead_edge_clearance_mm": 0.8
+  },
+  {
+   "object": "thigh_02.stl",
+   "feature": "4-wire lead tie",
+   "local_xy": [
+    -0.3,
+    18.5
+   ],
+   "z": 4.6,
+   "bead_edge_clearance_mm": 0.8
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    7.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    7.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    7.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    7.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    7.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    7.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    12.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    12.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    -4.55,
+    12.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    12.0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 1.0
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    12.0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn tie slot",
+   "local_xy": [
+    4.55,
+    12.0
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": 0.85
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "driver hole",
+   "local_xy": [
+    0,
+    0
+   ],
+   "z": 0.2,
+   "bead_edge_clearance_mm": 3.093
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "driver hole",
+   "local_xy": [
+    0,
+    0
+   ],
+   "z": 1.4,
+   "bead_edge_clearance_mm": 2.943
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "driver hole",
+   "local_xy": [
+    0,
+    0
+   ],
+   "z": 3.0,
+   "bead_edge_clearance_mm": 2.943
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    4.5
+   ],
+   "z": 3.4,
+   "bead_edge_clearance_mm": 3.854
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    4.5
+   ],
+   "z": 4.2,
+   "bead_edge_clearance_mm": 3.854
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    4.5
+   ],
+   "z": 4.8,
+   "bead_edge_clearance_mm": 3.854
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 3.4,
+   "bead_edge_clearance_mm": 3.304
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 4.2,
+   "bead_edge_clearance_mm": 3.304
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 4.8,
+   "bead_edge_clearance_mm": 3.304
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    14
+   ],
+   "z": 3.4,
+   "bead_edge_clearance_mm": 2.81
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    14
+   ],
+   "z": 4.2,
+   "bead_edge_clearance_mm": 2.81
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket",
+   "local_xy": [
+    0,
+    14
+   ],
+   "z": 4.8,
+   "bead_edge_clearance_mm": 2.81
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket bottom",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 2.8,
+   "bead_edge_clearance_mm": -0.158
+  },
+  {
+   "object": "shin_03.stl",
+   "feature": "horn pocket bottom",
+   "local_xy": [
+    0,
+    9.5
+   ],
+   "z": 3.0,
+   "bead_edge_clearance_mm": -0.128
+  }
+ ]
+}

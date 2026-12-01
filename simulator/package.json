@@ -1,0 +1,17 @@
+{
+  "name": "robodog-terrain-lab",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node check.mjs",
+    "build": "node build.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@mujoco/mujoco": "4.0.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "private": true
+}

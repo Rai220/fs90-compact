@@ -1,0 +1,13 @@
+{
+  "size_mm": [
+    106.0,
+    57.2,
+    21.0
+  ],
+  "solid_cm3": 17.304591986919316,
+  "triangles": 7064,
+  "shells": 1,
+  "watertight": true,
+  "consistent_normals": true,
+  "min_z_mm": 0.0
+}

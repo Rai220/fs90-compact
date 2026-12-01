@@ -1,0 +1,42 @@
+{
+  "hip_front_deg": [
+    -32,
+    8
+  ],
+  "knee_front_relative_deg": [
+    24,
+    64
+  ],
+  "rear_angles": "reverse signs",
+  "grid_step_deg": 0.5,
+  "physical_assembly": false,
+  "excluded_from_rigid_motion": "flexible leads; central screw shanks engage servo output gear",
+  "insertion_sample_count": 528,
+  "driver_access_checks": 24,
+  "rigid_gap_hip_sample_mm": 0.5,
+  "rigid_gap_knee_sample_mm": 0.5,
+  "between_samples_bound_mm": 0.271,
+  "fixed_to_distal_lateral_gap_mm": 17.9,
+  "front_rear_lower_clearance_bound_mm": 14.47,
+  "front_rear_upper_clearance_bound_mm": 4.77,
+  "spline_engagement_envelope_mm": 2.9,
+  "screw_engagement_mm": 3.6,
+  "tip_recess_mm": 1.2,
+  "knee_spine_mm": 4.2,
+  "standing_size_mm": [
+    106.0,
+    126.3,
+    103.17
+  ],
+  "standing_deck_height_mm": 65.07,
+  "standing_belly_height_mm": 61.52,
+  "battery_extraction_test_mm": [
+    53,
+    17.5,
+    12.5
+  ],
+  "battery_extraction_axis": "+Y; lift 1.8 mm from the pad",
+  "board_vertical_install": true,
+  "pcb_screw_driver_radius_mm": 1.9,
+  "servo_pilot_edge_to_bay_mm": 0.675
+}

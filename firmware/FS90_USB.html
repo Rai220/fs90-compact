@@ -1,0 +1,55 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FS90 Compact · USB-пульт</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:980px;padding:24px 18px;color:#24332d;background:#f5f4ed;font:16px system-ui,sans-serif}h1{font-size:clamp(27px,5vw,44px);margin:0 0 6px}h2{font-size:19px;margin:0 0 12px}section{background:#fffefa;border:1px solid #dadcd0;border-radius:11px;padding:16px 20px;margin:12px 0}button,input,select{font:inherit;padding:6px 9px;border-radius:5px;border:1px solid #afb8ac;background:white}button{cursor:pointer}button:disabled{opacity:.43;cursor:default}#open{background:#285742;color:white}#off{border-color:#ba5c46;color:#933b2c}p{line-height:1.5;margin:6px 0 12px}label{display:inline-flex;align-items:center;gap:6px}input[type=number]{width:76px}.row{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:9px 0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:5px 8px;text-align:right;border-bottom:1px solid #e6e7de}th:first-child,td:first-child{text-align:left}#history{max-height:9em;overflow:auto;white-space:pre-wrap;background:#f5f4ed;padding:10px}#state{font-weight:650}
+</style><h1>FS90 Compact</h1><p>USB-пульт ESP32 · 8 суставов</p>
+<section><div class="row"><button id="open">Подключить ESP32</button><button id="close" disabled>Отключить</button><strong id="state">Нет связи</strong></div>
+<p>Для стенда подайте питание серв от аккумулятора через преобразователь. Снимите перемычку питания ESP32 от преобразователя перед подключением обычного USB.</p></section>
+<section><h2>Обратная связь суставов</h2><div class="row"><label>Провода положения <select id="sense"><option value="ALL">Все 8 суставов</option><option value="FRONT">Два передних бедра</option><option value="NONE">Трёхпроводные FS90 · без датчиков</option></select></label><button id="applySense" data-action="sense" data-armed="off">Применить</button></div><p id="senseStatus"></p></section>
+<section><h2>Движение</h2><label>Походка <select id="pattern"><option value="classic">Исходный шаг</option><option value="smooth">Плавный шаг · 0,95 Гц</option></select></label><div class="row"><button data-armed="off" data-cmd="ARM">Включить стойку</button><button data-cmd="STAND" data-armed="yes">Стойка</button><button id="off" data-cmd="STOP">Снять PWM</button></div>
+<div class="row"><button data-cmd="WALK 1.15 4 1" data-armed="yes">↑ Вперёд</button><button data-cmd="WALK 1.15 4 -1" data-armed="yes">↓ Назад</button><button data-cmd="TURN 1.15 4 0 1" data-armed="yes">↶ Налево</button><button data-cmd="TURN 1.15 4 0 -1" data-armed="yes">↷ Направо</button><button data-cmd="CLIMB 3" data-armed="yes">Высокий шаг</button></div><div class="row"><button data-cmd="LEARN 8" data-armed="yes">Запомнить ходьбу по ровному</button><button data-cmd="AUTO 16" data-armed="yes">Попробовать порожек</button></div></section>
+<section><h2>Углы суставов</h2><table><thead><tr><th>Канал</th><th>Задание, °</th><th>Измерено, °</th><th>АЦП, мВ</th></tr></thead><tbody id="rows"></tbody></table><p id="gait"></p></section>
+<section><h2>Калибровка одной сервы</h2><div class="row"><label>Сустав <select id="joint"></select></label><button data-action="center">В центр</button><button data-action="minus">−5°</button><button data-action="plus">+5°</button></div>
+<div class="row"><label>Центр, мкс <input id="pulse" type="number" min="1150" max="1850" value="1500"></label><label>Знак <select id="sign"><option>1</option><option>−1</option></select></label><label>мкс/° <input id="scale" type="number" min="5" max="13.5" step=".1" value="10"></label><button data-armed="off" data-action="cal">Задать PWM</button></div>
+<div class="row"><label>Измеренный угол, ° <input id="angle" type="number" min="-64" max="64" step=".1" value="-20"></label><button data-action="mark0">Запомнить точку A</button><button data-action="mark1">Запомнить точку B</button><button data-cmd="SAVE" data-armed="off">Сохранить на ESP32</button></div>
+<p>Для точек A и B измерьте углы транспортиром. Между точками нужно минимум 10°. PWM настраивается для всех восьми каналов. Точки A и B нужны только для суставов с проводом положения. После настройки снимите PWM и сохраните выбранный режим и калибровку.</p></section>
+<section><h2>Ответы контроллера</h2><pre id="history"></pre></section>
+<script>
+const $=id=>document.getElementById(id),legs=['Передняя левая','Передняя правая','Задняя левая','Задняя правая'];
+const rows=Array.from({length:8},(_,j)=>{const n=j+' · '+legs[j>>1]+' · '+(j%2?'колено':'бедро');$('joint').add(new Option(n,j));const row=$('rows').insertRow();[n,'—','—','—'].forEach(v=>row.insertCell().textContent=v);return row});
+const senseNames={ALL:'Проверяются углы всех восьми суставов.',FRONT:'Проверяются передние бёдра, каналы 0 и 2.',NONE:'Углы недоступны. Высокий шаг включается вручную.'};
+let activeSense=null;
+let port,reader,writer,reading,mode='',latch='',ready=false,chain=Promise.resolve(),closing=false;
+function buttons(){
+ $('sense').disabled=!writer||mode!=='OFF'||closing||!activeSense;
+ $('open').disabled=!!port;$('close').disabled=!writer||closing;
+ for(const b of document.querySelectorAll('[data-cmd],[data-action]')){
+ const group=b.dataset.armed;b.disabled=!writer||closing||(group==='yes'&&mode!=='ARMED')||(group==='off'&&mode!=='OFF')||
+ (b.dataset.action==='sense'&&!activeSense)||
+ (activeSense==='NONE'&&/^(LEARN|AUTO)/.test(b.dataset.cmd||''))||
+ (b.dataset.action?.startsWith('mark')&&(activeSense==='NONE'||(activeSense==='FRONT'&&![0,2].includes(+$('joint').value))))||
+ (b.dataset.cmd==='ARM'&&latch==='FAULT')||(b.dataset.cmd?.startsWith('AUTO')&&!ready)||
+ (['minus','plus'].includes(b.dataset.action)&&mode!=='SINGLE')||(!group&&b.dataset.action&&mode==='ARMED');}
+}
+function log(s){$('history').textContent=($('history').textContent+'\n'+s).trim().split('\n').slice(-25).join('\n');$('history').scrollTop=$('history').scrollHeight;}
+function consume(line){let [kind,a,b,c,...d]=line.split(' ');if(kind==='J'&&/^\d$/.test(a)&&rows[a]){
+ [d[0],c,b].forEach((v,i)=>rows[a].cells[i+1].textContent=v==='?'||v==='-'?'—':v);
+ }else if(kind==='STATE'){mode=a;latch=b;$('state').textContent=a+' · '+b+' · '+c+' В';buttons();}
+ else if(kind==='SENSE'&&Object.hasOwn(senseNames,a)){
+   if(activeSense!==a){$('sense').value=a;$('pattern').value=a==='NONE'?'smooth':'classic';}activeSense=a;$('senseStatus').textContent=senseNames[a];buttons();}
+ else if(kind==='GAIT'){ready=b==='READY';$('gait').textContent='Походка '+({SMOOTH:'плавная',NORMAL:'обычная',LEARN:'обучение',AUTO:'поиск препятствия',HIGH:'высокий шаг'}[a]||a);buttons();}
+ else if(line&&line!=='OK')log(line);}
+async function listen(r){let pending='';const dec=new TextDecoder();try{for(;;){const {value,done}=await r.read();if(done)break;pending+=dec.decode(value,{stream:true});const a=pending.split('\n');pending=a.pop();a.forEach(s=>consume(s.trim()));}}catch(e){log(String(e));}finally{r.releaseLock();if(!closing)setTimeout(disconnect,0);}}
+function send(s){const w=writer;if(!w)return Promise.resolve();chain=chain.catch(()=>{}).then(()=>w.write(new TextEncoder().encode(s+'\n')));return chain;}
+async function disconnect(){if(closing)return;closing=true;buttons();try{if(writer){await send('STOP').catch(()=>{});await send('STREAM 0').catch(()=>{});writer.releaseLock();}await reader?.cancel().catch(()=>{});await reading;await port?.close().catch(()=>{});}finally{port=writer=reader=reading=null;ready=false;activeSense=null;$('senseStatus').textContent='';mode=latch='';$('state').textContent='Нет связи';$('gait').textContent='';for(const r of rows)for(let k=1;k<4;k++)r.cells[k].textContent='—';closing=false;buttons();}}
+$('open').onclick=async()=>{try{if(!navigator.serial)throw Error('Откройте в настольном Chrome или Edge');port=await navigator.serial.requestPort();await port.open({baudRate:115200});reader=port.readable.getReader();writer=port.writable.getWriter();reading=listen(reader);buttons();await new Promise(r=>setTimeout(r,1500));await send('STREAM 1');await send('READ');}catch(e){log(String(e));await disconnect();}};
+$('close').onclick=disconnect;
+for(const b of document.querySelectorAll('[data-cmd],[data-action]'))b.onclick=()=>{let j=$('joint').value,n=$('angle').value;
+const cmds={sense:'SENSE '+$('sense').value,center:'CENTER '+j,minus:'JOG '+j+' -5',plus:'JOG '+j+' 5',cal:'CAL '+j+' '+$('pulse').value+' '+($('sign').selectedIndex?-1:1)+' '+$('scale').value,mark0:'MARK '+j+' 0 '+n,mark1:'MARK '+j+' 1 '+n};let cmd=b.dataset.cmd||cmds[b.dataset.action];
+if($('pattern').value==='smooth'&&/^(WALK|TURN) /.test(cmd)){
+ const [motion,,cycles,forward,turn]=cmd.split(' ');cmd=['SMOOTH',cycles,forward,motion==='TURN'?turn:'0'].join(' ');
+}
+send(cmd).catch(e=>log(String(e)));};
+$('joint').onchange=buttons;
+buttons();
+</script></html>
