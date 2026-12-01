@@ -14,8 +14,8 @@
   },
   "demo": "Синтетическое видео заезда MuJoCo. Общее время 8,40 с · камера 7,56 с · камера и оптика 5,98 с · непрерывных участков 3. Синхронизация по указанному общему событию · время ESP32 минус время видео 0,00 с. Наибольшее расхождение поперёк трассы 4,5 мм.",
   "hashes": {
-    "Terrain_Lab.html": "966240edc8785ebf1d29f2eeb25a5b04bdd5fb0c50b0b7945371b7c31b8dbbdb",
-    "lab/src/app.mjs": "3616d4e7ae56f922ca27f7ba8affeaba8a004e2c4fabecf757dcfa9cb9a9b199",
+    "Terrain_Lab.html": "11311dbece31553efb63627bf2e344a25d24225d63764ab562723138db59ce3e",
+    "lab/src/app.mjs": "ba937dc808022aa7667f9d5ede73392fdb1f8d9edc9336873c060d845ac520d5",
     "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
     "lab/src/video-panel.mjs": "34c80ec7c532541ba861d1d845a33f68dd2744ff5f4c1a6abac4350dc51ec12a",
     "controller/include/Estimator.h": "673ebc0d91fc0b861b1863c49cf3c634b2e5b8e3271e353d23d61aca1950306d",

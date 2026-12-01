@@ -49,7 +49,8 @@ with sync_playwright() as p:
  # Match a fresh varied run with non-default mass, bus voltage, sill height and laser offsets.
  fresh=json.loads((root/'checks/terrain_validation.json').read_text())['runs'][7]
  conf=fresh['settings']
- pg.locator('aside summary').click()
+ settings_panel = pg.locator('aside').get_by_text('Масса, питание и дальномеры', exact=True)
+ settings_panel.click()
  for id in ['mass','voltage','downBias','frontBias']:
   pg.locator('#'+id).select_option(str(conf[id]))
  for id,key in [('seed','seed'),('level','height')]:
@@ -92,7 +93,7 @@ with sync_playwright() as p:
   status=pg.locator('#message').inner_text()
   assert ('Маршрут пройден.' in status)==report['passed'] and f"{report['max_lateral_mm']} мм" in status,status
   if key=='before':
-   assert report['cutout']['joint']==5 and 'Передняя П · колено' in pg.locator('#status').inner_text()
+   assert report['cutout']['joint']==5 and 'Передняя правая · колено' in pg.locator('#status').inner_text()
    assert pg.locator('#step').is_disabled() and pg.locator('#play').is_disabled()
    with pg.expect_download() as saved:pg.locator('#save').click()
    with open(saved.value.path()) as f: trace=json.load(f)
@@ -164,7 +165,7 @@ with sync_playwright() as p:
   pg.wait_for_function("document.querySelector('#message').textContent.includes('до первого кадра')")
   assert 'id=7' in pg.locator('#message').inner_text()
  assert pg.locator('#modelBudget').is_visible() and not pg.locator('#cycleInfo').is_visible()
- if not pg.locator('#loadedBank').is_visible():pg.locator('aside summary').click()
+ if not pg.locator('#loadedBank').is_visible():settings_panel.click()
  loaded=json.loads((root/'checks/support_step.json').read_text())['pairs']
  for button,mode in [('loadedBank','incline'),('loadedYard','yard')]:
   expected=next(p for p in loaded if p['series']=='diagnosis' and p['config']['seed']==14177 and p['config']['mode']==mode and p['before']['cutout'])
@@ -207,7 +208,7 @@ with sync_playwright() as p:
   pg.wait_for_function("document.querySelector('#message').textContent.includes('Пересчитано')")
   assert '0,0000°' in pg.locator('#message').inner_text()
   pg.locator('#back').click()
- pg.reload();pg.wait_for_selector('#play:enabled');pg.locator('aside summary').click()
+ pg.reload();pg.wait_for_selector('#play:enabled');settings_panel.click()
  pg.locator('#packGrams').evaluate("e=>{e.value='';e.dispatchEvent(new Event('change'))}")  # Archived dynamics.
  pg.locator('#armStart').select_option('')  # Archived route condition.
  pg.locator('#benchExample').click()

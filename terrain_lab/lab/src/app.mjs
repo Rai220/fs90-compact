@@ -23,11 +23,11 @@ import {newPolicy,drivePolicy,defaultCommand,defaultConfig,states,reasons} from 
 import {terrains,nominalMass} from './world.mjs';
 import {brakeTrial,scoreStop} from './brake.mjs';
 import {View} from './view.mjs';
-import {attachShoulderMotion} from './shoulder-motion.mjs';
+import {attachShoulderMotion,legNames as legs} from './shoulder-motion.mjs';
 import {getLaunchCourse,updateCourseLinks} from '../../../simulator/course-links.mjs';
 import {sampleSupport,supportGeometry,validSupport} from './support.mjs';
 const $=id=>document.getElementById(id);
-const legs=['Передняя Л','Передняя П','Задняя Л','Задняя П'],axes=['отведение','бедро','колено'];
+const axes=['отведение','бедро','колено'];
 const commands=[['KeyQ','↶ Влево',0,0,1],['KeyW','↑ Вперёд',1,0,0],['KeyE','↷ Вправо',0,0,-1],['KeyA','← Вбок',0,1,0],['Space','Стойка',0,0,0],['KeyD','Вбок →',0,-1,0],['KeyS','↓ Назад',-1,0,0]];
 let swingView,phoneLab;
 const phoneButtons={3:4,4:1,5:6,6:3,7:5,8:0,9:2};
@@ -640,16 +640,14 @@ function drawSupport(rows){
   g.strokeStyle='#42765c';g.lineWidth=2;g.stroke();
  }
  g.font='12px sans-serif';
- rows.forEach((p,i)=>{
+ rows.forEach(p=>{
   g.beginPath();g.arc(x(p),y(p),5,0,Math.PI*2);g.fillStyle=p[2]>.15?'#256548':'#fff';g.fill();g.strokeStyle='#53695b';g.lineWidth=1.5;g.stroke();
-  g.fillStyle='#263c30';g.textAlign=i%2?'left':'right';
-  g.fillText(['ПЛ','ПП','ЗЛ','ЗП'][i],x(p)+(i%2?9:-9),y(p)+4);
  });
  g.strokeStyle='#983a16';g.lineWidth=2.5;g.beginPath();
  g.moveTo(w/2-6,h/2);g.lineTo(w/2+6,h/2);g.moveTo(w/2,h/2-6);g.lineTo(w/2,h/2+6);g.stroke();
  g.fillStyle='#536259';g.textAlign='center';g.fillText('Нос ↑',w/2,12);
  const offset=margin===null?'':(' · центр масс '+(margin>=0?'внутри на ':'снаружи на ')+number(Math.abs(margin))+' мм');
- $('supportStats').textContent='В опоре '+count+' из 4'+offset+'. Силы по нормали (Н) · '+rows.map((p,i)=>['ПЛ','ПП','ЗЛ','ЗП'][i]+' '+number(p[2],1)).join(' · ');
+ $('supportStats').textContent='В опоре '+count+' из 4'+offset+'. Силы по нормали (Н) · '+rows.map((p,i)=>legs[i]+' '+number(p[2],1)).join(' · ');
 }
 $('beforeStop').onclick=()=>{
  const list=frames||live.history,stop=list.at(-1)?.cutout;

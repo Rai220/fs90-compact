@@ -1,9 +1,10 @@
 import * as T from 'three';
 
 const legs = [
-  ['fl','ЛП','Левая передняя', 0x168bc1], ['fr','ПП','Правая передняя', 0xb85421],
-  ['rl','ЛЗ','Левая задняя', 0x7856bb], ['rr','ПЗ','Правая задняя', 0x18816a],
+  ['fl','Передняя левая', 0x168bc1], ['fr','Передняя правая', 0xb85421],
+  ['rl','Задняя левая', 0x7856bb], ['rr','Задняя правая', 0x18816a],
 ];
+export const legNames = legs.map(([,name]) => name);
 const degrees = 180 / Math.PI;
 const signed = angle => (angle > 0 ? '+' : '') + angle.toFixed(1).replace('.', ',') + '°';
 const relative = new T.Quaternion();
@@ -22,23 +23,8 @@ function line(points, color) {
   return new T.Line(geometry, new T.LineBasicMaterial({color, depthTest:false, depthWrite:false}));
 }
 
-function legLabel(text, color) {
-  const canvas = document.createElement('canvas');
-  canvas.width = 100; canvas.height = 52;
-  const ctx = canvas.getContext('2d');
-  ctx.fillStyle = '#' + color.toString(16).padStart(6,'0');
-  ctx.fillRect(0, 0, 100, 52);
-  ctx.fillStyle = '#ffffff'; ctx.font = 'bold 37px system-ui'; ctx.textAlign = 'center';
-  ctx.fillText(text, 50, 39);
-  const map = new T.CanvasTexture(canvas);
-  map.colorSpace = T.SRGBColorSpace;
-  const sprite = new T.Sprite(new T.SpriteMaterial({map, depthTest:false, depthWrite:false}));
-  sprite.scale.set(.043, .022, 1); sprite.renderOrder = 6;
-  return sprite;
-}
-
 function gauge(i) {
-  const [,abbr,,color] = legs[i], side = i % 2 ? -1 : 1;
+  const [,,color] = legs[i], side = i % 2 ? -1 : 1;
   const group = new T.Group();
   // The dial sits beyond the end of the real longitudinal shaft. The thin line
   // connects its centre to the pivot. Positions and needle angles are unscaled.
@@ -60,22 +46,20 @@ function gauge(i) {
   rod.position.copy(tip).multiplyScalar(.5);
   rod.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),tip.clone().normalize());
   rod.renderOrder = 5; needle.add(rod); group.add(needle);
-  const label = legLabel(abbr,color);
-  label.position.copy(point(0,.073)); group.add(label);
   return {group,needle,side};
 }
 
 export function attachShoulderMotion(view, startTurn) {
   const panel = document.createElement('div');
   panel.id = 'shoulderMotion';
-  const rows = legs.map(([key,abbr,title]) =>
-    `<span class="shoulder-reading"><b title="${title}">${abbr}</b> <output data-leg="${key}">—</output></span>`).join('');
+  const rows = legs.map(([key,name]) =>
+    `<span class="shoulder-reading"><b>${name}</b> <output data-leg="${key}">—</output></span>`).join('');
   panel.innerHTML = `<div class="tools"><button type="button" id="turnShoulders" title="Новый заезд на ровной плите: поворот влево в течение 6 секунд">Проверить поворот</button>
     <button type="button" id="frontShoulders">Вид на плечи</button>
     <label><input type="checkbox" id="showShoulderAngles"> Углы плеч в 3D</label></div>
     <div class="shoulder-readings" aria-label="Отведение плеч относительно корпуса">${rows}
     <span class="shoulder-reading"><b>Курс корпуса</b> <output id="shoulderHeading">—</output></span></div>
-    <small>ЛП и ПП — передние плечи, ЛЗ и ПЗ — задние. Цветная стрелка показывает угол плеча относительно корпуса. Деление 5°.</small>`;
+    <small>Цветная стрелка показывает угол плеча относительно корпуса. Деление 5°.</small>`;
   document.querySelector('.stagebox .bar').after(panel);
   const visible = panel.querySelector('#showShoulderAngles');
   const guides = legs.map((_,i) => gauge(i));

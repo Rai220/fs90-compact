@@ -6,7 +6,7 @@
     "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
     "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
     "src/arm-start.mjs": "bdbc4add61afca27a75cae96f6c48f07dbc636e6cbdad7b2e415cc975aa5433d",
-    "src/app.mjs": "3616d4e7ae56f922ca27f7ba8affeaba8a004e2c4fabecf757dcfa9cb9a9b199",
+    "src/app.mjs": "ba937dc808022aa7667f9d5ede73392fdb1f8d9edc9336873c060d845ac520d5",
     "src/grip.mjs": "8725ce5f622d4d6306c9cb1b300be010bef18f8aab0308b6e97519bb3ee4f26e",
     "arm-start.wasm": "2dc7b4fb3028252843c6cc82c5b815e96b961251b641ef27af246b45c84c2fda",
     "../controller/include/ArmImu.h": "08f79a8aa68f89d0caca718256949568ee5a419173f0955a043bd488bc8dc5bc",

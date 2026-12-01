@@ -7,7 +7,7 @@
     "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
     "src/grip.mjs": "8725ce5f622d4d6306c9cb1b300be010bef18f8aab0308b6e97519bb3ee4f26e",
     "src/grip-panel.mjs": "83103f56af6880df9285ec8892c35953423d3fc15a91f086a53d543f7f7068be",
-    "src/app.mjs": "3616d4e7ae56f922ca27f7ba8affeaba8a004e2c4fabecf757dcfa9cb9a9b199",
+    "src/app.mjs": "ba937dc808022aa7667f9d5ede73392fdb1f8d9edc9336873c060d845ac520d5",
     "src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
     "bank-stop.wasm": "f7ded04b73c8e56d8363fe6745b93bd5eef83c7a84ccd172f8e9c62142d5c80b",
     "src/shoulder-inertia.json": "52f3ac3d136d436ef26fd675f2c6a8f1a630856ac11a7b3628277dd315a5b57c",

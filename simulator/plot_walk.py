@@ -17,7 +17,7 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'axes.spines
                      'axes.titlelocation': 'left', 'axes.titlesize': 12, 'svg.fonttype': 'none'})
 fig, (bar, trace, feet) = plt.subplots(3, 1, figsize=(9.2, 7.6), height_ratios=[2.2, 1.65, 1],
                                        gridspec_kw={'hspace': .62})
-fig.subplots_adjust(left=.12, right=.975, top=.86, bottom=.085)
+fig.subplots_adjust(left=.18, right=.975, top=.86, bottom=.085)
 fig.text(.055, .951, 'Нагрузка восьми серв при ходьбе', size=20, weight='bold', color='#193833')
 fig.text(.055, .913, '8 FEETECH FS90  ·  188 г с батареей  ·  ровная плита  ·  20 секунд в MuJoCo',
          size=10.5, color='#52625b')
@@ -26,7 +26,14 @@ for idx, (style, color, label) in enumerate([('original',old,'Исходный �
     bar.bar(slots+(idx-.5)*.34, [j['rms_mNm'] for j in flat[style]['joints']], .33, color=color, label=label)
 bar.set_title('Среднеквадратичный момент за весь заезд', pad=8)
 bar.set_ylabel('мН·м')
-bar.set_xticks(slots, ['ПЛ\nбедро','ПЛ\nколено','ПП\nбедро','ПП\nколено','ЗЛ\nбедро','ЗЛ\nколено','ЗП\nбедро','ЗП\nколено'])
+legs = ['Передняя левая', 'Передняя правая', 'Задняя левая', 'Задняя правая']
+bar.set_xticks(slots, ['Бедро', 'Колено'] * len(legs))
+for i, leg in enumerate(legs):
+    first = 2 * i
+    bar.plot([first - .35, first + 1.35], [-.16, -.16], transform=bar.get_xaxis_transform(),
+             color='#a8ada9', lw=.7, clip_on=False)
+    bar.text(first + .5, -.19, leg + ' лапа', transform=bar.get_xaxis_transform(),
+             ha='center', va='top', fontsize=9, weight='semibold')
 bar.set_ylim(0,35)
 bar.legend(loc='upper right', frameon=False, ncol=2, fontsize=9)
 for axis in (bar,trace):
@@ -47,8 +54,8 @@ for i in range(4):
     intervals = [(t[start,0], (stop-start)*.002) for start,stop in zip(np.where(edges==1)[0],np.where(edges==-1)[0])]
     feet.broken_barh(intervals, (3-i-.29,.58), facecolors=new if i in (0,3) else '#5490aa')
 feet.set_title('Когда лапа касается плиты при плавном шаге',pad=7)
-feet.set(xlim=(4,6.4), ylim=(-.6,3.6), yticks=[3,2,1,0], yticklabels=['ПЛ','ПП','ЗЛ','ЗП'], xlabel='Время от старта, с')
+feet.set(xlim=(4,6.4), ylim=(-.6,3.6), yticks=[3,2,1,0], yticklabels=legs, xlabel='Время от старта, с')
 feet.xaxis.set_major_locator(MultipleLocator(.4))
-fig.text(.12,.015,'ПЛ / ПП — передняя левая / правая. ЗЛ / ЗП — задняя левая / правая. Пунктир — предел ±63,7 мН·м.',
+fig.text(.18,.015,'Пунктир на графике колена — предел момента ±63,7 мН·м.',
          color='#53645d',size=8.8)
 fig.savefig(root/'checks/walk_loads.png',dpi=155)

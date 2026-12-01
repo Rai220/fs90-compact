@@ -30,7 +30,7 @@ def main():
         assert 'Расхождений темпа и сработавших коленей 0.' in upload(capture)
         assert ui('kneeMark').locator('option').count()>=3
         ui('kneeMark').select_option(str(first));assert ui('timeline').input_value()==str(first)
-        assert 'Отставание колена: Передняя Л' in ui('sensor').inner_text()
+        assert 'Отставание колена: Передняя левая' in ui('sensor').inner_text()
         ui('back').click()
         capture['frames'][first]['kneeCadence']['legs']=2
         assert 'Расхождений темпа и сработавших коленей 1.' in upload(capture)
