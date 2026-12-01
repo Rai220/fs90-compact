@@ -1,0 +1,17 @@
+{
+  "trace_sha256": "5122764217ec69528fad71ca8840fa47d165784421ae1067b8f0344ca2964994",
+  "frames": 451,
+  "interval_ms": 40,
+  "pair_tests": 685520,
+  "exact_mesh_pairs": 9910,
+  "clearance_lower_bound_capped_mm": 1.0,
+  "closest": [
+    0,
+    0,
+    0,
+    "roll screws",
+    0
+  ],
+  "intersections_mm3": {},
+  "coverage": "printed centre frame, both caps, frame screws/nuts, fixed mounts and payload vs moving CAD, knee heads and tread on this run; thigh carrier and its PA screws included; shoulder mounting screws, flexible leads and inter-leg collisions excluded"
+}

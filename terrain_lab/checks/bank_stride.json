@@ -1,0 +1,7649 @@
+{
+  "physical_tests": 0,
+  "engine": "4.0.1",
+  "hashes": {
+    "bank-stride-trials.mjs": "6d40ad84b9658384fe1b6f8a117603f048304011e57c0c5d07493c36e8ed738a",
+    "src/pad-slip.mjs": "d376307f5c0c059eb97aa7aa5f829c0116cfa82f759b801fb48b7db3c8131bc7",
+    "src/battery.mjs": "06e087de664091dc1d105911aba33ba0573915a77c2425be2dffaf9e22bc3678",
+    "src/arm-start.mjs": "bdbc4add61afca27a75cae96f6c48f07dbc636e6cbdad7b2e415cc975aa5433d",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "src/crossing.mjs": "08f5cd7ad0a750d47d106ec234b7aa053eadc07ca847a69f4b6db6a73c2f9f1b",
+    "traverse.wasm": "7f0192cd2b76ffec6135c9add0193fbbbdcf73cf5deaca05e4e57397186a533f",
+    "bank-stride.wasm": "5a2945d58094dddbf48ab90739298fd1c292c28bf0225ecbb21ec3bf2fcb7000",
+    "../controller/include/TerrainController.h": "052243be5d4e0a735c014aae311f71c2ce3ec3eff8fd401d8b2b11e60691a529",
+    "../controller/include/AutoGait.h": "72a4d6c1bd8567df1259e460f986c2848a94781ebe2d1b6e6fc91947298dfe8b",
+    "../controller/include/BankStride.h": "0628a0c9acf7763b728996b3d421c31072688981f6037dfc711caf435e847902",
+    "../controller/policy.cpp": "0468cf197e39f597ea5f64aecccd8acaae8151e6894fa95fab190553e7d24fbf"
+  },
+  "rows": [
+    {
+      "series": "development",
+      "config": {
+        "seed": 248510,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "a1319a988102db90e057df23a0d71e809d4a56f8c880bc10b712ac1ff80016b8",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "first_foot_off_edge_s": 41.522,
+          "edge_window": [
+            {
+              "t": 41.480000000000004,
+              "xy_mm": [
+                1149,
+                186
+              ],
+              "pad_slip": [
+                [
+                  6.79,
+                  135.62,
+                  64.01
+                ],
+                [
+                  2.2,
+                  106.34,
+                  51.47
+                ],
+                [
+                  3.59,
+                  57.75,
+                  30.1
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 7.569363594055176
+            },
+            {
+              "t": 41.5,
+              "xy_mm": [
+                1149,
+                186
+              ],
+              "pad_slip": [
+                [
+                  6.45,
+                  92.36,
+                  41.11
+                ],
+                [
+                  2.19,
+                  84.25,
+                  24.81
+                ],
+                [
+                  4.05,
+                  129.15,
+                  70.53
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 7.6492156982421875
+            },
+            {
+              "t": 41.52,
+              "xy_mm": [
+                1148,
+                186
+              ],
+              "pad_slip": [
+                [
+                  6.58,
+                  78.59,
+                  -2.28
+                ],
+                [
+                  3.21,
+                  9.77,
+                  5.93
+                ],
+                [
+                  6.72,
+                  112.1,
+                  40.31
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 4.8919830322265625
+            },
+            {
+              "t": 41.54,
+              "xy_mm": [
+                1146,
+                187
+              ],
+              "pad_slip": [
+                null,
+                null,
+                [
+                  4.47,
+                  66.2,
+                  -6.63
+                ],
+                [
+                  5.43,
+                  11.87,
+                  -6.6
+                ]
+              ],
+              "largest_tracking_error_deg": 2.4625167846679688
+            },
+            {
+              "t": 41.56,
+              "xy_mm": [
+                1145,
+                188
+              ],
+              "pad_slip": [
+                [
+                  1.28,
+                  68.18,
+                  -42.51
+                ],
+                [
+                  1.91,
+                  95.15,
+                  82.59
+                ],
+                null,
+                [
+                  7.31,
+                  31.89,
+                  19.44
+                ]
+              ],
+              "largest_tracking_error_deg": 1.6208972930908203
+            }
+          ],
+          "forward_mm": 2912,
+          "max_lateral_mm": 230,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.6,
+            6.24,
+            0,
+            0.81,
+            5.51,
+            0,
+            1.14,
+            1.94,
+            0.01,
+            0.9,
+            1.94
+          ],
+          "exit_s": 66.802,
+          "frames": 4000,
+          "peak_lag_deg": 21.12244415283203,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2807,
+          "weighted_slip_mm_s": 32.689992827556445,
+          "weighted_side_slip_mm_s": 8.964108882735006
+        },
+        "bank-stride-v1": {
+          "start": "a1319a988102db90e057df23a0d71e809d4a56f8c880bc10b712ac1ff80016b8",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3247,
+          "max_lateral_mm": 146,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.09,
+            1.17,
+            8.07,
+            0,
+            0.91,
+            7.32,
+            0,
+            0.82,
+            2.52,
+            0,
+            1.3,
+            2.4
+          ],
+          "exit_s": 58.402,
+          "frames": 4000,
+          "peak_lag_deg": 20.10924530029297,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2418,
+          "weighted_slip_mm_s": 41.93465948411119,
+          "weighted_side_slip_mm_s": 12.205183318395116
+        }
+      }
+    },
+    {
+      "series": "development",
+      "config": {
+        "seed": 248510,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "7c735a3092582815868a786f29245da51e4c8c5851171cf7270ba91704a3b1a7",
+          "passed": false,
+          "issues": [
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "first_foot_off_edge_s": 35.582,
+          "edge_window": [
+            {
+              "t": 35.54,
+              "xy_mm": [
+                885,
+                -186
+              ],
+              "pad_slip": [
+                [
+                  2.33,
+                  29.67,
+                  -14.87
+                ],
+                [
+                  10.18,
+                  117.38,
+                  46.67
+                ],
+                null,
+                [
+                  5.9,
+                  68.81,
+                  -4.85
+                ]
+              ],
+              "largest_tracking_error_deg": 7.202179908752441
+            },
+            {
+              "t": 35.56,
+              "xy_mm": [
+                885,
+                -186
+              ],
+              "pad_slip": [
+                [
+                  1.32,
+                  51.52,
+                  -8.96
+                ],
+                [
+                  6.61,
+                  21.87,
+                  -1.38
+                ],
+                null,
+                [
+                  1.9,
+                  256.9,
+                  10.57
+                ]
+              ],
+              "largest_tracking_error_deg": 8.713943481445312
+            },
+            {
+              "t": 35.58,
+              "xy_mm": [
+                884,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  4.78,
+                  8.11,
+                  -3.92
+                ],
+                null,
+                null,
+                [
+                  4.71,
+                  158.54,
+                  -56.18
+                ]
+              ],
+              "largest_tracking_error_deg": 5.9216156005859375
+            },
+            {
+              "t": 35.6,
+              "xy_mm": [
+                882,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  2.83,
+                  18.88,
+                  -17.37
+                ],
+                [
+                  5.31,
+                  107.67,
+                  -37.71
+                ],
+                null,
+                [
+                  5.89,
+                  75.57,
+                  -35.31
+                ]
+              ],
+              "largest_tracking_error_deg": 3.2838363647460938
+            },
+            {
+              "t": 35.62,
+              "xy_mm": [
+                879,
+                -188
+              ],
+              "pad_slip": [
+                [
+                  4.62,
+                  19.46,
+                  -16.87
+                ],
+                [
+                  0.67,
+                  168.85,
+                  82.98
+                ],
+                null,
+                [
+                  7.63,
+                  34.42,
+                  -3.37
+                ]
+              ],
+              "largest_tracking_error_deg": 1.1426773071289062
+            }
+          ],
+          "forward_mm": 2875,
+          "max_lateral_mm": 229,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0,
+            0.81,
+            5.64,
+            0.12,
+            0.72,
+            6.81,
+            0.01,
+            0.97,
+            1.92,
+            0.06,
+            1.08,
+            2
+          ],
+          "exit_s": 67.762,
+          "frames": 4000,
+          "peak_lag_deg": 19.341114044189453,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2857,
+          "weighted_slip_mm_s": 32.549764488116615,
+          "weighted_side_slip_mm_s": -8.236892974016746
+        },
+        "bank-stride-v1": {
+          "start": "7c735a3092582815868a786f29245da51e4c8c5851171cf7270ba91704a3b1a7",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3170,
+          "max_lateral_mm": 131,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0,
+            0.78,
+            6.76,
+            0.07,
+            1.66,
+            8.81,
+            0,
+            1.09,
+            1.6,
+            0,
+            0.69,
+            1.74
+          ],
+          "exit_s": 61.002,
+          "frames": 4000,
+          "peak_lag_deg": 24.835792541503906,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2526,
+          "weighted_slip_mm_s": 39.10849267708907,
+          "weighted_side_slip_mm_s": -11.874212897437848
+        }
+      }
+    },
+    {
+      "series": "development",
+      "config": {
+        "seed": 248005,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "14487ff4a39a0abacfcfe81cc1833c92509caea5234eec6ea82a9c005392ad74",
+          "passed": false,
+          "issues": [
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "first_foot_off_edge_s": 37.762,
+          "edge_window": [
+            {
+              "t": 37.72,
+              "xy_mm": [
+                865,
+                202
+              ],
+              "pad_slip": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "largest_tracking_error_deg": 6.040342092514038
+            },
+            {
+              "t": 37.74,
+              "xy_mm": [
+                866,
+                203
+              ],
+              "pad_slip": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "largest_tracking_error_deg": 5.636826515197754
+            },
+            {
+              "t": 37.76,
+              "xy_mm": [
+                866,
+                203
+              ],
+              "pad_slip": [
+                [
+                  5.78,
+                  270.75,
+                  251.82
+                ],
+                null,
+                [
+                  8.9,
+                  69.15,
+                  62.18
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 6.551670074462891
+            },
+            {
+              "t": 37.78,
+              "xy_mm": [
+                866,
+                202
+              ],
+              "pad_slip": [
+                [
+                  2.3,
+                  193.32,
+                  169.82
+                ],
+                [
+                  7.71,
+                  24.9,
+                  -9.83
+                ],
+                [
+                  2.03,
+                  153.36,
+                  -119.86
+                ],
+                [
+                  1.84,
+                  15.66,
+                  5.29
+                ]
+              ],
+              "largest_tracking_error_deg": 3.894134521484375
+            },
+            {
+              "t": 37.800000000000004,
+              "xy_mm": [
+                866,
+                201
+              ],
+              "pad_slip": [
+                null,
+                [
+                  5.19,
+                  24.16,
+                  18.21
+                ],
+                [
+                  3.79,
+                  35.18,
+                  -22.42
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 2.0432472229003906
+            }
+          ],
+          "forward_mm": 2795,
+          "max_lateral_mm": 227,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.34,
+            6.34,
+            0,
+            0.55,
+            6.41,
+            0,
+            0.54,
+            4.01,
+            0,
+            0.57,
+            5.5
+          ],
+          "exit_s": 70.182,
+          "frames": 4000,
+          "peak_lag_deg": 31.64672088623047,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2995,
+          "weighted_slip_mm_s": 33.96281707626267,
+          "weighted_side_slip_mm_s": 8.918660184718071
+        },
+        "bank-stride-v1": {
+          "start": "14487ff4a39a0abacfcfe81cc1833c92509caea5234eec6ea82a9c005392ad74",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2845,
+          "max_lateral_mm": 146,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.83,
+            7.81,
+            0.01,
+            0.7,
+            8.2,
+            0,
+            0.33,
+            3.79,
+            0,
+            0.73,
+            6.48
+          ],
+          "exit_s": 68.962,
+          "frames": 4000,
+          "peak_lag_deg": 18.367100715637207,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2957,
+          "weighted_slip_mm_s": 44.22478592968161,
+          "weighted_side_slip_mm_s": 15.524137508676487
+        }
+      }
+    },
+    {
+      "series": "development",
+      "config": {
+        "seed": 248005,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "0dde4f1334817befd776d3de136e17d767ff9f4da382b58f6883e98e186d6ddb",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": 38.862,
+          "edge_window": [
+            {
+              "t": 38.82,
+              "xy_mm": [
+                878,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  2.58,
+                  23.8,
+                  -14.07
+                ],
+                [
+                  6.35,
+                  242.82,
+                  112.01
+                ],
+                null,
+                [
+                  6.04,
+                  59.44,
+                  27.13
+                ]
+              ],
+              "largest_tracking_error_deg": 6.570985794067383
+            },
+            {
+              "t": 38.84,
+              "xy_mm": [
+                878,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  2.41,
+                  72.4,
+                  -45.12
+                ],
+                [
+                  6.56,
+                  117.95,
+                  -47.21
+                ],
+                null,
+                [
+                  1.36,
+                  282.93,
+                  33.46
+                ]
+              ],
+              "largest_tracking_error_deg": 5.898200988769531
+            },
+            {
+              "t": 38.86,
+              "xy_mm": [
+                877,
+                -188
+              ],
+              "pad_slip": [
+                [
+                  2.91,
+                  31.15,
+                  -11.76
+                ],
+                [
+                  5.9,
+                  88.2,
+                  -3.75
+                ],
+                null,
+                [
+                  2.45,
+                  237.74,
+                  -20.76
+                ]
+              ],
+              "largest_tracking_error_deg": 3.903106689453125
+            },
+            {
+              "t": 38.88,
+              "xy_mm": [
+                876,
+                -189
+              ],
+              "pad_slip": [
+                [
+                  4.51,
+                  26.93,
+                  -20.14
+                ],
+                [
+                  1.74,
+                  132.3,
+                  81.42
+                ],
+                null,
+                [
+                  7.64,
+                  63.54,
+                  -51.92
+                ]
+              ],
+              "largest_tracking_error_deg": 1.5786895751953125
+            },
+            {
+              "t": 38.9,
+              "xy_mm": [
+                874,
+                -190
+              ],
+              "pad_slip": [
+                [
+                  3.47,
+                  86.65,
+                  -74.05
+                ],
+                [
+                  0.61,
+                  29.5,
+                  18.85
+                ],
+                [
+                  8.23,
+                  13.76,
+                  -8.35
+                ],
+                [
+                  4.07,
+                  15.76,
+                  -14.98
+                ]
+              ],
+              "largest_tracking_error_deg": 1.1444778442382812
+            }
+          ],
+          "forward_mm": 1893,
+          "max_lateral_mm": 271,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 67.808,
+            "error_deg": 48.390010833740234
+          },
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.03,
+            0.7,
+            5.43,
+            0,
+            0.69,
+            8.41,
+            0,
+            0.61,
+            6.83,
+            0.01,
+            0.87,
+            3.89
+          ],
+          "exit_s": null,
+          "frames": 3391,
+          "peak_lag_deg": 50.40442657470703,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3067,
+          "weighted_slip_mm_s": 33.54404040699556,
+          "weighted_side_slip_mm_s": -0.5395235244635682
+        },
+        "bank-stride-v1": {
+          "start": "0dde4f1334817befd776d3de136e17d767ff9f4da382b58f6883e98e186d6ddb",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2817,
+          "max_lateral_mm": 207,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.96,
+            1.1,
+            7.8,
+            0.16,
+            2.31,
+            9.54,
+            0.04,
+            1.28,
+            6.34,
+            0.16,
+            0.47,
+            3.52
+          ],
+          "exit_s": 69.562,
+          "frames": 4000,
+          "peak_lag_deg": 26.142892837524414,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3005,
+          "weighted_slip_mm_s": 42.415154350561515,
+          "weighted_side_slip_mm_s": -2.537474284887598
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323111,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "a034f8b1c600c4646f8fa32e05c54c18516d7cd819278e459a54fb0b353688e1",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "first_foot_off_edge_s": 40.342,
+          "edge_window": [
+            {
+              "t": 40.300000000000004,
+              "xy_mm": [
+                844,
+                198
+              ],
+              "pad_slip": [
+                null,
+                null,
+                [
+                  7.87,
+                  311.94,
+                  294.05
+                ],
+                [
+                  2.5,
+                  111.07,
+                  101.09
+                ]
+              ],
+              "largest_tracking_error_deg": 5.574030637741089
+            },
+            {
+              "t": 40.32,
+              "xy_mm": [
+                844,
+                198
+              ],
+              "pad_slip": [
+                null,
+                null,
+                null,
+                [
+                  2.98,
+                  191.79,
+                  184.14
+                ]
+              ],
+              "largest_tracking_error_deg": 5.785749435424805
+            },
+            {
+              "t": 40.34,
+              "xy_mm": [
+                845,
+                198
+              ],
+              "pad_slip": [
+                [
+                  6.59,
+                  173.47,
+                  150.54
+                ],
+                null,
+                [
+                  7.03,
+                  199.8,
+                  -30.55
+                ],
+                [
+                  6.94,
+                  22.52,
+                  17.78
+                ]
+              ],
+              "largest_tracking_error_deg": 5.470124244689941
+            },
+            {
+              "t": 40.36,
+              "xy_mm": [
+                845,
+                197
+              ],
+              "pad_slip": [
+                null,
+                [
+                  5.81,
+                  104.99,
+                  94.4
+                ],
+                [
+                  2.56,
+                  133.11,
+                  102.32
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 5.594554901123047
+            },
+            {
+              "t": 40.38,
+              "xy_mm": [
+                845,
+                196
+              ],
+              "pad_slip": [
+                [
+                  2.85,
+                  87.83,
+                  83.3
+                ],
+                [
+                  6.03,
+                  16.95,
+                  12.44
+                ],
+                [
+                  5.01,
+                  138.01,
+                  -87.36
+                ],
+                [
+                  2.19,
+                  11.8,
+                  4.75
+                ]
+              ],
+              "largest_tracking_error_deg": 2.3549423217773438
+            }
+          ],
+          "forward_mm": 2652,
+          "max_lateral_mm": 232,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.02,
+            0.64,
+            6.07,
+            0,
+            0.82,
+            5.4,
+            0.01,
+            0.78,
+            2.94,
+            0,
+            0.82,
+            3.04
+          ],
+          "exit_s": 72.262,
+          "frames": 4000,
+          "peak_lag_deg": 16.52541732788086,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3135,
+          "weighted_slip_mm_s": 32.79537024328576,
+          "weighted_side_slip_mm_s": 8.045592256568808
+        },
+        "bank-stride-v1": {
+          "start": "a034f8b1c600c4646f8fa32e05c54c18516d7cd819278e459a54fb0b353688e1",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2985,
+          "max_lateral_mm": 116,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            1.33,
+            7.49,
+            0,
+            0.88,
+            7.07,
+            0,
+            0.57,
+            2.78,
+            0,
+            1.13,
+            3.49
+          ],
+          "exit_s": 65.622,
+          "frames": 4000,
+          "peak_lag_deg": 20.862472534179688,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2823,
+          "weighted_slip_mm_s": 42.32466046427273,
+          "weighted_side_slip_mm_s": 13.026113076587468
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323111,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "8344848199df9244f0aa1a390a7be3a20c0f1437dcd27dd85fea757c53fc302a",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "не все четыре стопы опирались на косогор",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": 37.722,
+          "edge_window": [
+            {
+              "t": 37.68,
+              "xy_mm": [
+                839,
+                -196
+              ],
+              "pad_slip": [
+                null,
+                [
+                  1.41,
+                  56.91,
+                  -53.31
+                ],
+                null,
+                [
+                  10.49,
+                  227.12,
+                  -182.43
+                ]
+              ],
+              "largest_tracking_error_deg": 6.2464213371276855
+            },
+            {
+              "t": 37.7,
+              "xy_mm": [
+                839,
+                -198
+              ],
+              "pad_slip": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "largest_tracking_error_deg": 5.227671384811401
+            },
+            {
+              "t": 37.72,
+              "xy_mm": [
+                839,
+                -199
+              ],
+              "pad_slip": [
+                null,
+                null,
+                [
+                  2.77,
+                  135.09,
+                  -129.99
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 5.790952682495117
+            },
+            {
+              "t": 37.74,
+              "xy_mm": [
+                839,
+                -199
+              ],
+              "pad_slip": [
+                null,
+                null,
+                [
+                  3.29,
+                  164.78,
+                  -154.66
+                ],
+                [
+                  3.53,
+                  152.73,
+                  -78.47
+                ]
+              ],
+              "largest_tracking_error_deg": 5.826889991760254
+            },
+            {
+              "t": 37.76,
+              "xy_mm": [
+                839,
+                -199
+              ],
+              "pad_slip": [
+                [
+                  8.13,
+                  161.04,
+                  -122.78
+                ],
+                null,
+                [
+                  3.46,
+                  87.76,
+                  -82.61
+                ],
+                [
+                  0.84,
+                  122.54,
+                  -6.7
+                ]
+              ],
+              "largest_tracking_error_deg": 5.862827301025391
+            }
+          ],
+          "forward_mm": 2056,
+          "max_lateral_mm": 285,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 73.768,
+            "error_deg": 40.302101135253906
+          },
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            1.83,
+            1.03,
+            7.39,
+            0.51,
+            0.52,
+            6.22,
+            0.01,
+            0.9,
+            3.75,
+            0.23,
+            0.89,
+            3.33
+          ],
+          "exit_s": null,
+          "frames": 3689,
+          "peak_lag_deg": 40.80128479003906,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3374,
+          "weighted_slip_mm_s": 27.194600442800997,
+          "weighted_side_slip_mm_s": 0.3787525799389773
+        },
+        "bank-stride-v1": {
+          "start": "8344848199df9244f0aa1a390a7be3a20c0f1437dcd27dd85fea757c53fc302a",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3045,
+          "max_lateral_mm": 121,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.88,
+            7.44,
+            0,
+            1.57,
+            8.73,
+            0.01,
+            0.97,
+            3.52,
+            0,
+            0.65,
+            3.14
+          ],
+          "exit_s": 65.622,
+          "frames": 4000,
+          "peak_lag_deg": 23.386062622070312,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2763,
+          "weighted_slip_mm_s": 50.71180028837975,
+          "weighted_side_slip_mm_s": -10.255158553110839
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323111,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -10
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "d0042140b94f494c9779e309a8be6515da3c53bec67caf25de74cd4a4e28b9d8",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3696,
+          "max_lateral_mm": 146,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.32,
+            7.47,
+            0,
+            0.2,
+            3.93,
+            0,
+            0.29,
+            1.77,
+            0,
+            0.27,
+            1.79
+          ],
+          "exit_s": 50.102000000000004,
+          "frames": 4000,
+          "peak_lag_deg": 19.417633056640625,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2046,
+          "weighted_slip_mm_s": 25.7797717482028,
+          "weighted_side_slip_mm_s": 4.520389354384235
+        },
+        "bank-stride-v1": {
+          "start": "d0042140b94f494c9779e309a8be6515da3c53bec67caf25de74cd4a4e28b9d8",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3760,
+          "max_lateral_mm": 118,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.36,
+            6.69,
+            0,
+            0.28,
+            4.87,
+            0,
+            0.34,
+            1.9,
+            0,
+            0.29,
+            2.02
+          ],
+          "exit_s": 48.162,
+          "frames": 4000,
+          "peak_lag_deg": 17.349815368652344,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 1943,
+          "weighted_slip_mm_s": 29.090995698093252,
+          "weighted_side_slip_mm_s": 4.780307904498896
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323111,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 10
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "e302bef4e9efdbbbd9f092866ce90e1abb18fdfc62bc00c1833ca5d93bade463",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3703,
+          "max_lateral_mm": 117,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.3,
+            4.79,
+            0,
+            0.45,
+            7.59,
+            0,
+            0.29,
+            2.46,
+            0,
+            0.31,
+            2.44
+          ],
+          "exit_s": 51.502,
+          "frames": 4000,
+          "peak_lag_deg": 21.29314422607422,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2090,
+          "weighted_slip_mm_s": 26.861351830329586,
+          "weighted_side_slip_mm_s": -5.734947026238039
+        },
+        "bank-stride-v1": {
+          "start": "e302bef4e9efdbbbd9f092866ce90e1abb18fdfc62bc00c1833ca5d93bade463",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3853,
+          "max_lateral_mm": 106,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.34,
+            5.19,
+            0,
+            0.41,
+            7.58,
+            0,
+            0.33,
+            2.54,
+            0,
+            0.35,
+            2.5
+          ],
+          "exit_s": 47.422000000000004,
+          "frames": 4000,
+          "peak_lag_deg": 23.192413330078125,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 1921,
+          "weighted_slip_mm_s": 29.09201485802217,
+          "weighted_side_slip_mm_s": -4.68701105547231
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323111,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "fc76228d490e3f9025327ac93f800e0e12f27eb8c054aed8852082c01f52ae1d",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1602,
+          "max_lateral_mm": 61,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.09,
+            2.55,
+            0.01,
+            0.33,
+            3.44,
+            0.01,
+            0.03,
+            1.43,
+            0.01,
+            0.04,
+            1.5
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 18.782270431518555,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "fc76228d490e3f9025327ac93f800e0e12f27eb8c054aed8852082c01f52ae1d",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1602,
+          "max_lateral_mm": 61,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.09,
+            2.55,
+            0.01,
+            0.33,
+            3.44,
+            0.01,
+            0.03,
+            1.43,
+            0.01,
+            0.04,
+            1.5
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 18.782270431518555,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323111,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "c974b0f3db945fd73675fb54bbd7be5bc34180c319bf5b822703ef104057ccd9",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1544,
+          "max_lateral_mm": 40,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.25,
+            0.18,
+            3.77,
+            0.01,
+            1.33,
+            4.46,
+            0.01,
+            0.13,
+            1.28,
+            0.01,
+            0.19,
+            1.23
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 16.34039306640625,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "c974b0f3db945fd73675fb54bbd7be5bc34180c319bf5b822703ef104057ccd9",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1544,
+          "max_lateral_mm": 40,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.25,
+            0.18,
+            3.77,
+            0.01,
+            1.33,
+            4.46,
+            0.01,
+            0.13,
+            1.28,
+            0.01,
+            0.19,
+            1.23
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 16.34039306640625,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323224,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "e6287d3dda6ce3b5d14510450c3a1fd5be165031ea145c326ae77a9687d1c287",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2102,
+          "max_lateral_mm": 136,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 56.828,
+            "error_deg": 23.480865478515625
+          },
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.3,
+            1.69,
+            9.06,
+            0.01,
+            0.95,
+            7.44,
+            0,
+            1.05,
+            2.39,
+            0,
+            0.97,
+            2.85
+          ],
+          "exit_s": null,
+          "frames": 2842,
+          "peak_lag_deg": 30.511398315429688,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2505,
+          "weighted_slip_mm_s": 36.39122248389171,
+          "weighted_side_slip_mm_s": 9.3584044653864
+        },
+        "bank-stride-v1": {
+          "start": "e6287d3dda6ce3b5d14510450c3a1fd5be165031ea145c326ae77a9687d1c287",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3084,
+          "max_lateral_mm": 129,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.04,
+            1.1,
+            7.2,
+            0,
+            0.73,
+            6.83,
+            0,
+            0.6,
+            2.87,
+            0,
+            1,
+            3.29
+          ],
+          "exit_s": 62.422000000000004,
+          "frames": 4000,
+          "peak_lag_deg": 20.035724639892578,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2576,
+          "weighted_slip_mm_s": 44.14802490837373,
+          "weighted_side_slip_mm_s": 13.554177172734816
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323224,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "5d3e9b479833f3d66852dba3c5933d517a98d7f3b29bd9c361df396e5484464a",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": 37.462,
+          "edge_window": [
+            {
+              "t": 37.42,
+              "xy_mm": [
+                1136,
+                -202
+              ],
+              "pad_slip": [
+                null,
+                [
+                  2.98,
+                  11.13,
+                  -5.45
+                ],
+                null,
+                [
+                  15.6,
+                  140.04,
+                  -103.25
+                ]
+              ],
+              "largest_tracking_error_deg": 6.825744152069092
+            },
+            {
+              "t": 37.44,
+              "xy_mm": [
+                1137,
+                -204
+              ],
+              "pad_slip": [
+                null,
+                null,
+                null,
+                [
+                  6.03,
+                  435.75,
+                  -410.95
+                ]
+              ],
+              "largest_tracking_error_deg": 5.719103574752808
+            },
+            {
+              "t": 37.46,
+              "xy_mm": [
+                1138,
+                -206
+              ],
+              "pad_slip": [
+                null,
+                [
+                  5.74,
+                  332.57,
+                  -315.79
+                ],
+                null,
+                [
+                  11.56,
+                  255.73,
+                  -232.24
+                ]
+              ],
+              "largest_tracking_error_deg": 5.579259872436523
+            },
+            {
+              "t": 37.480000000000004,
+              "xy_mm": [
+                1138,
+                -207
+              ],
+              "pad_slip": [
+                null,
+                [
+                  7.45,
+                  337.73,
+                  -313.07
+                ],
+                null,
+                null
+              ],
+              "largest_tracking_error_deg": 5.26363468170166
+            },
+            {
+              "t": 37.5,
+              "xy_mm": [
+                1139,
+                -206
+              ],
+              "pad_slip": [
+                null,
+                null,
+                null,
+                [
+                  6.48,
+                  50.74,
+                  -50.73
+                ]
+              ],
+              "largest_tracking_error_deg": 5.739025115966797
+            }
+          ],
+          "forward_mm": 2050,
+          "max_lateral_mm": 232,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 57.528,
+            "error_deg": 39.959251403808594
+          },
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.95,
+            6.36,
+            0,
+            0.66,
+            6.98,
+            0,
+            1.01,
+            3.68,
+            0,
+            1.16,
+            3.45
+          ],
+          "exit_s": null,
+          "frames": 2877,
+          "peak_lag_deg": 40.932960510253906,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2539,
+          "weighted_slip_mm_s": 32.86691794433503,
+          "weighted_side_slip_mm_s": -8.954313449622177
+        },
+        "bank-stride-v1": {
+          "start": "5d3e9b479833f3d66852dba3c5933d517a98d7f3b29bd9c361df396e5484464a",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3162,
+          "max_lateral_mm": 119,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.74,
+            6.93,
+            0.09,
+            1.02,
+            7.45,
+            0,
+            1.03,
+            3.2,
+            0,
+            0.61,
+            2.91
+          ],
+          "exit_s": 60.062000000000005,
+          "frames": 4000,
+          "peak_lag_deg": 20.612945556640625,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2500,
+          "weighted_slip_mm_s": 41.63210518976679,
+          "weighted_side_slip_mm_s": -12.19737082570059
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323224,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -12
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "fda28eb324beacedaa880e33673cf7cdc757db0a855253bba3f69e10163c3d44",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3646,
+          "max_lateral_mm": 103,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.35,
+            7.47,
+            0,
+            0.29,
+            4.22,
+            0,
+            0.37,
+            1.53,
+            0,
+            0.33,
+            1.61
+          ],
+          "exit_s": 49.882,
+          "frames": 4000,
+          "peak_lag_deg": 20.15374755859375,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 1998,
+          "weighted_slip_mm_s": 29.251716774885207,
+          "weighted_side_slip_mm_s": 5.868926676303295
+        },
+        "bank-stride-v1": {
+          "start": "fda28eb324beacedaa880e33673cf7cdc757db0a855253bba3f69e10163c3d44",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3657,
+          "max_lateral_mm": 121,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.57,
+            7.55,
+            0,
+            0.36,
+            4.71,
+            0,
+            0.35,
+            1.93,
+            0,
+            0.38,
+            2.12
+          ],
+          "exit_s": 46.762,
+          "frames": 4000,
+          "peak_lag_deg": 23.804954528808594,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 1835,
+          "weighted_slip_mm_s": 31.899217486503723,
+          "weighted_side_slip_mm_s": 6.955235867482714
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323224,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 12
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "2c0bca489b07375ff858c89848a9c71af5c01e8bae338e95b4f7e581ef7ca45c",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3622,
+          "max_lateral_mm": 131,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.27,
+            3.9,
+            0,
+            0.39,
+            8.14,
+            0,
+            0.36,
+            1.59,
+            0,
+            0.38,
+            1.57
+          ],
+          "exit_s": 50.902,
+          "frames": 4000,
+          "peak_lag_deg": 19.603073120117188,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2033,
+          "weighted_slip_mm_s": 28.647932355887065,
+          "weighted_side_slip_mm_s": -5.586364525804811
+        },
+        "bank-stride-v1": {
+          "start": "2c0bca489b07375ff858c89848a9c71af5c01e8bae338e95b4f7e581ef7ca45c",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3738,
+          "max_lateral_mm": 122,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.35,
+            4.2,
+            0,
+            0.57,
+            7.85,
+            0,
+            0.38,
+            1.67,
+            0,
+            0.35,
+            1.34
+          ],
+          "exit_s": 48.082,
+          "frames": 4000,
+          "peak_lag_deg": 16.750213623046875,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 1903,
+          "weighted_slip_mm_s": 31.81091121958969,
+          "weighted_side_slip_mm_s": -6.419551108399841
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323224,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "b941a7ce0e21d8554aea8abd499618c62e0d84f2decc381f96d8be24dd3fec74",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1434,
+          "max_lateral_mm": 45,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.21,
+            2.82,
+            0.01,
+            0.22,
+            2.37,
+            0.01,
+            0.11,
+            0.98,
+            0.01,
+            0.08,
+            1.02
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 11.655116319656372,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "b941a7ce0e21d8554aea8abd499618c62e0d84f2decc381f96d8be24dd3fec74",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1434,
+          "max_lateral_mm": 45,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.21,
+            2.82,
+            0.01,
+            0.22,
+            2.37,
+            0.01,
+            0.11,
+            0.98,
+            0.01,
+            0.08,
+            1.02
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 11.655116319656372,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323224,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "359b61101cd8de9aa8fa8e47dd223496ddf638abd199bf28affd1e0e7308074b",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1468,
+          "max_lateral_mm": 35,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.13,
+            3.69,
+            0.01,
+            0.12,
+            4.39,
+            0.01,
+            0.15,
+            1.63,
+            0.01,
+            0.23,
+            1.7
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 12.730796098709106,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "359b61101cd8de9aa8fa8e47dd223496ddf638abd199bf28affd1e0e7308074b",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1468,
+          "max_lateral_mm": 35,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.13,
+            3.69,
+            0.01,
+            0.12,
+            4.39,
+            0.01,
+            0.15,
+            1.63,
+            0.01,
+            0.23,
+            1.7
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 12.730796098709106,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323337,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "dd58fd60aa3ddd304bc0f21f56d95b45612a0ba2f0f6cbef371294a9d220bb9b",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "не все четыре стопы опирались на косогор"
+          ],
+          "first_foot_off_edge_s": 38.122,
+          "edge_window": [
+            {
+              "t": 38.08,
+              "xy_mm": [
+                846,
+                187
+              ],
+              "pad_slip": [
+                null,
+                [
+                  5.48,
+                  10.62,
+                  9.2
+                ],
+                [
+                  6.31,
+                  12.34,
+                  10.49
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 5.230365753173828
+            },
+            {
+              "t": 38.1,
+              "xy_mm": [
+                849,
+                188
+              ],
+              "pad_slip": [
+                null,
+                [
+                  5.49,
+                  11.39,
+                  9.93
+                ],
+                [
+                  6.36,
+                  13.26,
+                  10.94
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 5.090522766113281
+            },
+            {
+              "t": 38.12,
+              "xy_mm": [
+                852,
+                188
+              ],
+              "pad_slip": [
+                [
+                  9.95,
+                  104.54,
+                  99.35
+                ],
+                null,
+                [
+                  5.08,
+                  25.53,
+                  -1.31
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 6.620600700378418
+            },
+            {
+              "t": 38.14,
+              "xy_mm": [
+                854,
+                188
+              ],
+              "pad_slip": [
+                [
+                  6.58,
+                  211.96,
+                  -92.81
+                ],
+                [
+                  2.45,
+                  34.86,
+                  17.56
+                ],
+                [
+                  4.76,
+                  9.38,
+                  1.35
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 6.656538009643555
+            },
+            {
+              "t": 38.160000000000004,
+              "xy_mm": [
+                855,
+                188
+              ],
+              "pad_slip": [
+                [
+                  7.41,
+                  89.4,
+                  30.57
+                ],
+                [
+                  0.85,
+                  128.14,
+                  32.3
+                ],
+                null,
+                null
+              ],
+              "largest_tracking_error_deg": 8.713959693908691
+            }
+          ],
+          "forward_mm": 2705,
+          "max_lateral_mm": 243,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.26,
+            7.08,
+            0,
+            0.67,
+            6.03,
+            0.01,
+            0.49,
+            3.96,
+            0,
+            0.49,
+            5.92
+          ],
+          "exit_s": 71.44200000000001,
+          "frames": 4000,
+          "peak_lag_deg": 34.6553955078125,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3066,
+          "weighted_slip_mm_s": 30.975041047699253,
+          "weighted_side_slip_mm_s": 7.8262051563508095
+        },
+        "bank-stride-v1": {
+          "start": "dd58fd60aa3ddd304bc0f21f56d95b45612a0ba2f0f6cbef371294a9d220bb9b",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3044,
+          "max_lateral_mm": 112,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.13,
+            1.06,
+            7.64,
+            0,
+            0.62,
+            7.13,
+            0,
+            0.33,
+            3.75,
+            0.01,
+            0.7,
+            5.54
+          ],
+          "exit_s": 64.622,
+          "frames": 4000,
+          "peak_lag_deg": 17.821762084960938,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2762,
+          "weighted_slip_mm_s": 43.15735651817287,
+          "weighted_side_slip_mm_s": 13.11318301204306
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323337,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "1e6a8d7868a48e7fa06ed248bcecab7c10b995cc26b2f79fb5338c00bd865292",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "first_foot_off_edge_s": 42.362,
+          "edge_window": [
+            {
+              "t": 42.32,
+              "xy_mm": [
+                857,
+                -186
+              ],
+              "pad_slip": [
+                [
+                  4.56,
+                  19.68,
+                  -17.15
+                ],
+                null,
+                [
+                  7.79,
+                  32.26,
+                  28.53
+                ],
+                [
+                  5.29,
+                  12.52,
+                  -11.89
+                ]
+              ],
+              "largest_tracking_error_deg": 1.0205154418945312
+            },
+            {
+              "t": 42.34,
+              "xy_mm": [
+                856,
+                -186
+              ],
+              "pad_slip": [
+                [
+                  3.06,
+                  90.95,
+                  -79
+                ],
+                null,
+                [
+                  5.37,
+                  57.14,
+                  -23.12
+                ],
+                null
+              ],
+              "largest_tracking_error_deg": 1.2253036499023438
+            },
+            {
+              "t": 42.36,
+              "xy_mm": [
+                856,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  3.84,
+                  37.99,
+                  -33.78
+                ],
+                [
+                  1.8,
+                  24.48,
+                  -15.42
+                ],
+                [
+                  4.06,
+                  29.3,
+                  9.76
+                ],
+                [
+                  5.56,
+                  27.25,
+                  -22.86
+                ]
+              ],
+              "largest_tracking_error_deg": 1.0981693267822266
+            },
+            {
+              "t": 42.38,
+              "xy_mm": [
+                857,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  3.46,
+                  29.53,
+                  -24.85
+                ],
+                [
+                  1.6,
+                  27.44,
+                  -23.55
+                ],
+                [
+                  2.83,
+                  19.64,
+                  -5.17
+                ],
+                [
+                  3.82,
+                  22.57,
+                  -18.42
+                ]
+              ],
+              "largest_tracking_error_deg": 1.1046695709228516
+            },
+            {
+              "t": 42.4,
+              "xy_mm": [
+                858,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  2.62,
+                  11.35,
+                  -10.66
+                ],
+                [
+                  2.33,
+                  7.34,
+                  -1.64
+                ],
+                [
+                  1.93,
+                  7.72,
+                  -4.16
+                ],
+                [
+                  4.96,
+                  11.43,
+                  -9.45
+                ]
+              ],
+              "largest_tracking_error_deg": 0.9811782836914062
+            }
+          ],
+          "forward_mm": 2430,
+          "max_lateral_mm": 247,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.75,
+            6.24,
+            0,
+            0.45,
+            8.29,
+            0,
+            0.61,
+            6.14,
+            0.01,
+            0.63,
+            3.69
+          ],
+          "exit_s": 78.162,
+          "frames": 4000,
+          "peak_lag_deg": 25.768577575683594,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3445,
+          "weighted_slip_mm_s": 31.240233735394863,
+          "weighted_side_slip_mm_s": -3.4602523730880885
+        },
+        "bank-stride-v1": {
+          "start": "1e6a8d7868a48e7fa06ed248bcecab7c10b995cc26b2f79fb5338c00bd865292",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2970,
+          "max_lateral_mm": 110,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.69,
+            7.4,
+            0.06,
+            0.87,
+            8.16,
+            0.01,
+            0.74,
+            5.99,
+            0,
+            0.35,
+            3.98
+          ],
+          "exit_s": 67.182,
+          "frames": 4000,
+          "peak_lag_deg": 19.801895141601562,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2853,
+          "weighted_slip_mm_s": 48.541538156680495,
+          "weighted_side_slip_mm_s": -9.793229313085117
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323337,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -14
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "43db50d4189bf6a42c445e86bd2de40416daf7797c9c4e1344599bf83c8bd5bb",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3493,
+          "max_lateral_mm": 117,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.5,
+            7.38,
+            0,
+            0.34,
+            4.94,
+            0,
+            0.21,
+            3.48,
+            0,
+            0.37,
+            4.07
+          ],
+          "exit_s": 53.402,
+          "frames": 4000,
+          "peak_lag_deg": 14.964027404785156,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2238,
+          "weighted_slip_mm_s": 33.80840797078945,
+          "weighted_side_slip_mm_s": 6.910961462524738
+        },
+        "bank-stride-v1": {
+          "start": "43db50d4189bf6a42c445e86bd2de40416daf7797c9c4e1344599bf83c8bd5bb",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3730,
+          "max_lateral_mm": 148,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.23,
+            5.26,
+            0,
+            0.37,
+            5.37,
+            0,
+            0.18,
+            2.67,
+            0,
+            0.4,
+            3.46
+          ],
+          "exit_s": 50.582,
+          "frames": 4000,
+          "peak_lag_deg": 13.71331787109375,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2095,
+          "weighted_slip_mm_s": 34.41283664502178,
+          "weighted_side_slip_mm_s": 8.136667590812285
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323337,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 14
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "2b9424e6b79fcfe0b39b599bd2520bf52508601b1276a37bcbbdb2a4bf9ed1c3",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3576,
+          "max_lateral_mm": 207,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.37,
+            6.54,
+            0,
+            1.3,
+            8.86,
+            0,
+            0.33,
+            4.99,
+            0,
+            0.2,
+            4.65
+          ],
+          "exit_s": 54.502,
+          "frames": 4000,
+          "peak_lag_deg": 21.074661254882812,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2207,
+          "weighted_slip_mm_s": 32.32921059149051,
+          "weighted_side_slip_mm_s": -6.095053357842881
+        },
+        "bank-stride-v1": {
+          "start": "2b9424e6b79fcfe0b39b599bd2520bf52508601b1276a37bcbbdb2a4bf9ed1c3",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3719,
+          "max_lateral_mm": 199,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.37,
+            6.17,
+            0,
+            0.42,
+            7.37,
+            0,
+            0.4,
+            4.93,
+            0,
+            0.17,
+            4.3
+          ],
+          "exit_s": 51.862,
+          "frames": 4000,
+          "peak_lag_deg": 12.865089416503906,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2072,
+          "weighted_slip_mm_s": 38.32153687094056,
+          "weighted_side_slip_mm_s": -7.482112617788366
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323337,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 20
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "c67092b567889ddaa8abbde01f1e06b15dfcd3e81fe09734a39a6ed9486e87db",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1646,
+          "max_lateral_mm": 48,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.08,
+            2.71,
+            0.01,
+            0.04,
+            3.48,
+            0.01,
+            0.06,
+            1.69,
+            0.01,
+            0.03,
+            1.61
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 23.76128578186035,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "c67092b567889ddaa8abbde01f1e06b15dfcd3e81fe09734a39a6ed9486e87db",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1646,
+          "max_lateral_mm": 48,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.08,
+            2.71,
+            0.01,
+            0.04,
+            3.48,
+            0.01,
+            0.06,
+            1.69,
+            0.01,
+            0.03,
+            1.61
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 23.76128578186035,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323337,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 20
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "2c0e5b31d6092bdec42c9c52e960ae589b03c0b767e6f869387b7acf6e2b7e6b",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1628,
+          "max_lateral_mm": 51,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.32,
+            4.56,
+            0.01,
+            0.59,
+            5.01,
+            0.01,
+            0.1,
+            3.38,
+            0.01,
+            0.11,
+            2.89
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 11.645023345947266,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "2c0e5b31d6092bdec42c9c52e960ae589b03c0b767e6f869387b7acf6e2b7e6b",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1628,
+          "max_lateral_mm": 51,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.32,
+            4.56,
+            0.01,
+            0.59,
+            5.01,
+            0.01,
+            0.1,
+            3.38,
+            0.01,
+            0.11,
+            2.89
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 11.645023345947266,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323450,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "075c0fccd558c98d4c70c3ed858d1737c252c6276befc9dee1ed92b2fa731ca9",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1988,
+          "max_lateral_mm": 119,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 55.408,
+            "error_deg": 27.101608276367188
+          },
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.94,
+            5.8,
+            0,
+            1.04,
+            7.91,
+            0,
+            0.95,
+            2.81,
+            0.03,
+            1.08,
+            3.14
+          ],
+          "exit_s": null,
+          "frames": 2771,
+          "peak_lag_deg": 34.37998962402344,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2432,
+          "weighted_slip_mm_s": 34.23401409119409,
+          "weighted_side_slip_mm_s": 10.25092420896258
+        },
+        "bank-stride-v1": {
+          "start": "075c0fccd558c98d4c70c3ed858d1737c252c6276befc9dee1ed92b2fa731ca9",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3159,
+          "max_lateral_mm": 135,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.05,
+            0.98,
+            7.47,
+            0,
+            0.81,
+            6.85,
+            0,
+            0.56,
+            3.06,
+            0,
+            1.02,
+            3.4
+          ],
+          "exit_s": 60.122,
+          "frames": 4000,
+          "peak_lag_deg": 18.724681854248047,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2516,
+          "weighted_slip_mm_s": 39.397449720899935,
+          "weighted_side_slip_mm_s": 12.20207635396564
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323450,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "63ce951cbbc99cdd40c1b47531a78f6de2797a13e6ea76f069d9ae9c17f0027c",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": 41.402,
+          "edge_window": [
+            {
+              "t": 41.36,
+              "xy_mm": [
+                1189,
+                -189
+              ],
+              "pad_slip": [
+                [
+                  5.71,
+                  6.65,
+                  -5.73
+                ],
+                null,
+                null,
+                [
+                  7.28,
+                  11.18,
+                  -9.59
+                ]
+              ],
+              "largest_tracking_error_deg": 5.349508285522461
+            },
+            {
+              "t": 41.38,
+              "xy_mm": [
+                1190,
+                -189
+              ],
+              "pad_slip": [
+                [
+                  5.73,
+                  5.06,
+                  -4.23
+                ],
+                null,
+                null,
+                [
+                  7.17,
+                  9.45,
+                  -7.9
+                ]
+              ],
+              "largest_tracking_error_deg": 5.473337173461914
+            },
+            {
+              "t": 41.4,
+              "xy_mm": [
+                1191,
+                -188
+              ],
+              "pad_slip": [
+                [
+                  5.83,
+                  6.77,
+                  -6.43
+                ],
+                null,
+                null,
+                [
+                  6.89,
+                  14.41,
+                  -13.18
+                ]
+              ],
+              "largest_tracking_error_deg": 5.181659698486328
+            },
+            {
+              "t": 41.42,
+              "xy_mm": [
+                1192,
+                -188
+              ],
+              "pad_slip": [
+                [
+                  5.85,
+                  8.14,
+                  -7.74
+                ],
+                null,
+                null,
+                [
+                  6.83,
+                  15.71,
+                  -14.68
+                ]
+              ],
+              "largest_tracking_error_deg": 4.946022033691406
+            },
+            {
+              "t": 41.44,
+              "xy_mm": [
+                1194,
+                -188
+              ],
+              "pad_slip": [
+                [
+                  5.68,
+                  8.14,
+                  -7.65
+                ],
+                null,
+                null,
+                [
+                  6.52,
+                  14.95,
+                  -14.21
+                ]
+              ],
+              "largest_tracking_error_deg": 4.4930877685546875
+            }
+          ],
+          "forward_mm": 2108,
+          "max_lateral_mm": 231,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 61.148,
+            "error_deg": 42.940162658691406
+          },
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            1.06,
+            7.18,
+            0,
+            0.6,
+            6.36,
+            0,
+            0.86,
+            3.65,
+            0,
+            0.93,
+            3.15
+          ],
+          "exit_s": null,
+          "frames": 3058,
+          "peak_lag_deg": 44.54756164550781,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2717,
+          "weighted_slip_mm_s": 32.097162899877844,
+          "weighted_side_slip_mm_s": -8.864914615741082
+        },
+        "bank-stride-v1": {
+          "start": "63ce951cbbc99cdd40c1b47531a78f6de2797a13e6ea76f069d9ae9c17f0027c",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3248,
+          "max_lateral_mm": 152,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.82,
+            8.14,
+            0.01,
+            1.19,
+            9.43,
+            0,
+            1.41,
+            3.36,
+            0,
+            0.76,
+            2.98
+          ],
+          "exit_s": 60.142,
+          "frames": 4000,
+          "peak_lag_deg": 38.14731502532959,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2534,
+          "weighted_slip_mm_s": 41.99825231357756,
+          "weighted_side_slip_mm_s": -11.83401364102111
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323450,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "922e77803224ccfa879508b98ed2a02cabc7c37764a1b03e72e106bf59a5fa8e",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3381,
+          "max_lateral_mm": 172,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.03,
+            1.17,
+            7.99,
+            0,
+            0.5,
+            4.17,
+            0,
+            0.51,
+            1.77,
+            0.01,
+            0.53,
+            1.78
+          ],
+          "exit_s": 55.882,
+          "frames": 4000,
+          "peak_lag_deg": 17.085556030273438,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2283,
+          "weighted_slip_mm_s": 32.538519198677754,
+          "weighted_side_slip_mm_s": 6.94817027357386
+        },
+        "bank-stride-v1": {
+          "start": "922e77803224ccfa879508b98ed2a02cabc7c37764a1b03e72e106bf59a5fa8e",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3623,
+          "max_lateral_mm": 148,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.69,
+            7.27,
+            0,
+            0.49,
+            4.53,
+            0,
+            0.42,
+            1.83,
+            0,
+            0.61,
+            1.85
+          ],
+          "exit_s": 50.022,
+          "frames": 4000,
+          "peak_lag_deg": 16.73096466064453,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2019,
+          "weighted_slip_mm_s": 35.19928760453395,
+          "weighted_side_slip_mm_s": 8.295953222531415
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323450,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "0eb997c87332a94d8a37fc3c281b80d2ad3a2519fd164bdceebd246b2238a3ab",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3465,
+          "max_lateral_mm": 117,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0,
+            0.38,
+            4.61,
+            0,
+            1.05,
+            9.29,
+            0,
+            0.46,
+            1.56,
+            0,
+            0.45,
+            1.64
+          ],
+          "exit_s": 53.982,
+          "frames": 4000,
+          "peak_lag_deg": 18.567657470703125,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2202,
+          "weighted_slip_mm_s": 32.382193391527714,
+          "weighted_side_slip_mm_s": -7.283516475232493
+        },
+        "bank-stride-v1": {
+          "start": "0eb997c87332a94d8a37fc3c281b80d2ad3a2519fd164bdceebd246b2238a3ab",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3616,
+          "max_lateral_mm": 97,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.47,
+            4.82,
+            0,
+            0.64,
+            6.14,
+            0,
+            0.61,
+            1.76,
+            0,
+            0.38,
+            1.53
+          ],
+          "exit_s": 51.142,
+          "frames": 4000,
+          "peak_lag_deg": 15.903568267822266,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2026,
+          "weighted_slip_mm_s": 36.957028259221865,
+          "weighted_side_slip_mm_s": -8.634413589828034
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323450,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 25
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "99a19d1d311cd0256a9ee6e881864bcda17b869200d4fb5503acb189c4d20dd7",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1500,
+          "max_lateral_mm": 49,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.24,
+            3.48,
+            0.01,
+            0.15,
+            3.99,
+            0.43,
+            0.49,
+            1.13,
+            0.01,
+            0.19,
+            1.12
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 20.860191345214844,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "99a19d1d311cd0256a9ee6e881864bcda17b869200d4fb5503acb189c4d20dd7",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1463,
+          "max_lateral_mm": 49,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.29,
+            2.98,
+            0.01,
+            0.11,
+            5.05,
+            0.44,
+            0.13,
+            1.34,
+            0.01,
+            0.09,
+            1.11
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 23.583778381347656,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323450,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 25
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "14bf36ec1e52ad808ef8367990d3c7b5b307cde731ef70c49d693987d960b77b",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1515,
+          "max_lateral_mm": 45,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.91,
+            0.32,
+            4.02,
+            0.63,
+            0.64,
+            5.78,
+            0.01,
+            0.39,
+            2.31,
+            0.03,
+            0.4,
+            2.38
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 15.216590881347656,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "14bf36ec1e52ad808ef8367990d3c7b5b307cde731ef70c49d693987d960b77b",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1532,
+          "max_lateral_mm": 52,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.8,
+            0.33,
+            3.83,
+            0.35,
+            0.37,
+            5.26,
+            0.01,
+            0.39,
+            2.37,
+            0.03,
+            0.39,
+            2.16
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 15.675585269927979,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323563,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "dd0f603956549db2533eeca56434e8632c0412140f2fcf68679f5002a7bcd12c",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2699,
+          "max_lateral_mm": 198,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.09,
+            1.33,
+            7.58,
+            0,
+            0.81,
+            6.33,
+            0,
+            0.45,
+            3.09,
+            0,
+            0.72,
+            4.66
+          ],
+          "exit_s": 71.502,
+          "frames": 4000,
+          "peak_lag_deg": 29.502822875976562,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3114,
+          "weighted_slip_mm_s": 45.46964814021718,
+          "weighted_side_slip_mm_s": 5.817596143661726
+        },
+        "bank-stride-v1": {
+          "start": "dd0f603956549db2533eeca56434e8632c0412140f2fcf68679f5002a7bcd12c",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3149,
+          "max_lateral_mm": 112,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.09,
+            0.92,
+            7.9,
+            0,
+            0.74,
+            7.38,
+            0,
+            0.34,
+            4.41,
+            0,
+            0.73,
+            5.84
+          ],
+          "exit_s": 62.622,
+          "frames": 4000,
+          "peak_lag_deg": 16.314884185791016,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2659,
+          "weighted_slip_mm_s": 43.287206135011786,
+          "weighted_side_slip_mm_s": 12.977545145163674
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323563,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "f43c7a06e29f868e4d8a0dfb1cd3ac08f9bfd33b3f87b4e839fb15b96e289c97",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "нагруженная стопа вышла за боковую кромку",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": 46.142,
+          "edge_window": [
+            {
+              "t": 46.1,
+              "xy_mm": [
+                1179,
+                -188
+              ],
+              "pad_slip": [
+                [
+                  5.82,
+                  6.06,
+                  -5.59
+                ],
+                null,
+                null,
+                [
+                  7.14,
+                  12.45,
+                  -11.83
+                ]
+              ],
+              "largest_tracking_error_deg": 5.498586654663086
+            },
+            {
+              "t": 46.12,
+              "xy_mm": [
+                1180,
+                -188
+              ],
+              "pad_slip": [
+                [
+                  5.95,
+                  3.85,
+                  -2.97
+                ],
+                null,
+                null,
+                [
+                  7.22,
+                  10.95,
+                  -10.2
+                ]
+              ],
+              "largest_tracking_error_deg": 4.99366569519043
+            },
+            {
+              "t": 46.14,
+              "xy_mm": [
+                1181,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  6.02,
+                  8.59,
+                  -8.16
+                ],
+                null,
+                null,
+                [
+                  6.96,
+                  14.95,
+                  -14.04
+                ]
+              ],
+              "largest_tracking_error_deg": 4.988945007324219
+            },
+            {
+              "t": 46.160000000000004,
+              "xy_mm": [
+                1182,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  5.81,
+                  8.96,
+                  -8.51
+                ],
+                null,
+                null,
+                [
+                  6.48,
+                  13.53,
+                  -12.84
+                ]
+              ],
+              "largest_tracking_error_deg": 4.557746887207031
+            },
+            {
+              "t": 46.18,
+              "xy_mm": [
+                1184,
+                -187
+              ],
+              "pad_slip": [
+                [
+                  5.78,
+                  7.79,
+                  -7.25
+                ],
+                null,
+                null,
+                [
+                  6.46,
+                  11.64,
+                  -11.01
+                ]
+              ],
+              "largest_tracking_error_deg": 3.5705299377441406
+            }
+          ],
+          "forward_mm": 2006,
+          "max_lateral_mm": 229,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 64.208,
+            "error_deg": 37.33946990966797
+          },
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.96,
+            7.06,
+            0.01,
+            0.45,
+            7.06,
+            0,
+            0.85,
+            6.64,
+            0,
+            0.66,
+            4.62
+          ],
+          "exit_s": null,
+          "frames": 3211,
+          "peak_lag_deg": 41.14051055908203,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2885,
+          "weighted_slip_mm_s": 31.513821849239076,
+          "weighted_side_slip_mm_s": -8.914955355620195
+        },
+        "bank-stride-v1": {
+          "start": "f43c7a06e29f868e4d8a0dfb1cd3ac08f9bfd33b3f87b4e839fb15b96e289c97",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2926,
+          "max_lateral_mm": 118,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.64,
+            7.79,
+            0.1,
+            1.58,
+            8.94,
+            0,
+            0.76,
+            5.98,
+            0,
+            0.38,
+            3.74
+          ],
+          "exit_s": 68.202,
+          "frames": 4000,
+          "peak_lag_deg": 22.91916275024414,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2894,
+          "weighted_slip_mm_s": 44.53073680376416,
+          "weighted_side_slip_mm_s": -11.125142858898965
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323563,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -12
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "f4f3e3497872caf6dcd29227a35ce506481bd065690ec2c4e6a08012a8d20b59",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3600,
+          "max_lateral_mm": 130,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.38,
+            9.19,
+            0,
+            0.28,
+            5.73,
+            0,
+            0.17,
+            4.45,
+            0,
+            0.3,
+            4.77
+          ],
+          "exit_s": 53.222,
+          "frames": 4000,
+          "peak_lag_deg": 17.77190399169922,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2190,
+          "weighted_slip_mm_s": 25.932766563891782,
+          "weighted_side_slip_mm_s": 5.613248182992082
+        },
+        "bank-stride-v1": {
+          "start": "f4f3e3497872caf6dcd29227a35ce506481bd065690ec2c4e6a08012a8d20b59",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3604,
+          "max_lateral_mm": 113,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.82,
+            7.81,
+            0.09,
+            0.44,
+            5.71,
+            0,
+            0.18,
+            3.73,
+            0.01,
+            0.33,
+            4.29
+          ],
+          "exit_s": 50.922000000000004,
+          "frames": 4000,
+          "peak_lag_deg": 14.084678649902344,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2067,
+          "weighted_slip_mm_s": 30.760563804685155,
+          "weighted_side_slip_mm_s": 3.4539182025831408
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323563,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 12
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "2b9a746ebe1553aee45e8090c077dc2e4f9d3128f17300dd4705e48b6467f3ed",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3592,
+          "max_lateral_mm": 155,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.24,
+            4.9,
+            0,
+            0.51,
+            7.35,
+            0,
+            0.33,
+            4.29,
+            0,
+            0.16,
+            3.81
+          ],
+          "exit_s": 51.862,
+          "frames": 4000,
+          "peak_lag_deg": 20.770545959472656,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2138,
+          "weighted_slip_mm_s": 27.702839310446702,
+          "weighted_side_slip_mm_s": -5.12282363941876
+        },
+        "bank-stride-v1": {
+          "start": "2b9a746ebe1553aee45e8090c077dc2e4f9d3128f17300dd4705e48b6467f3ed",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3606,
+          "max_lateral_mm": 87,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.33,
+            5.65,
+            0,
+            0.76,
+            8.6,
+            0,
+            0.34,
+            4.58,
+            0,
+            0.19,
+            3.73
+          ],
+          "exit_s": 51.102000000000004,
+          "frames": 4000,
+          "peak_lag_deg": 23.072341918945312,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2066,
+          "weighted_slip_mm_s": 29.434269733926694,
+          "weighted_side_slip_mm_s": -6.7286387472769205
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323563,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 12
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "e6b16d42a207824db70194b8d06234ff0d7f56ab1694830abdd5caa2089a3068",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1639,
+          "max_lateral_mm": 45,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.11,
+            3.02,
+            0.01,
+            0.08,
+            2.66,
+            0.01,
+            0.03,
+            2.44,
+            0.01,
+            0.02,
+            2.49
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 7.615665674209595,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "e6b16d42a207824db70194b8d06234ff0d7f56ab1694830abdd5caa2089a3068",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1639,
+          "max_lateral_mm": 45,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.11,
+            3.02,
+            0.01,
+            0.08,
+            2.66,
+            0.01,
+            0.03,
+            2.44,
+            0.01,
+            0.02,
+            2.49
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 7.615665674209595,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323563,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 12
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "e0f810acf04674b03f3835cd1a8880ec9b145f9b59a59158c34a7855241e0cdf",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1706,
+          "max_lateral_mm": 33,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.02,
+            2.91,
+            0.01,
+            0.08,
+            3.04,
+            0.01,
+            0.02,
+            2.22,
+            0.01,
+            0.09,
+            1.58
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 9.525863885879517,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "e0f810acf04674b03f3835cd1a8880ec9b145f9b59a59158c34a7855241e0cdf",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1706,
+          "max_lateral_mm": 33,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.02,
+            2.91,
+            0.01,
+            0.08,
+            3.04,
+            0.01,
+            0.02,
+            2.22,
+            0.01,
+            0.09,
+            1.58
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 9.525863885879517,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323676,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "ddcf8573c4f0e175482af9aa6747d37172344f5fac93aa15ea0761ec0d03531c",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3132,
+          "max_lateral_mm": 110,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.12,
+            1.7,
+            8.32,
+            0.01,
+            0.52,
+            5.97,
+            0,
+            0.45,
+            3.95,
+            0,
+            0.58,
+            4.57
+          ],
+          "exit_s": 61.462,
+          "frames": 4000,
+          "peak_lag_deg": 26.96746826171875,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2513,
+          "weighted_slip_mm_s": 35.56741200686107,
+          "weighted_side_slip_mm_s": 8.630624727467836
+        },
+        "bank-stride-v1": {
+          "start": "ddcf8573c4f0e175482af9aa6747d37172344f5fac93aa15ea0761ec0d03531c",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3123,
+          "max_lateral_mm": 129,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.09,
+            1.01,
+            8.26,
+            0.01,
+            0.67,
+            7.57,
+            0,
+            0.29,
+            4.24,
+            0,
+            0.7,
+            5.78
+          ],
+          "exit_s": 60.682,
+          "frames": 4000,
+          "peak_lag_deg": 22.93152618408203,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2534,
+          "weighted_slip_mm_s": 40.141372201834656,
+          "weighted_side_slip_mm_s": 11.198974588580647
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323676,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "da529f5ed29757a84e3ddc28a9620fb6b5871b8faf0cf0f7639840e2a0818051",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3130,
+          "max_lateral_mm": 118,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.51,
+            6.67,
+            0.12,
+            0.7,
+            7.15,
+            0,
+            0.61,
+            5.14,
+            0,
+            0.33,
+            4.33
+          ],
+          "exit_s": 61.442,
+          "frames": 4000,
+          "peak_lag_deg": 21.220985412597656,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2507,
+          "weighted_slip_mm_s": 36.13429129403077,
+          "weighted_side_slip_mm_s": -9.042711875604725
+        },
+        "bank-stride-v1": {
+          "start": "da529f5ed29757a84e3ddc28a9620fb6b5871b8faf0cf0f7639840e2a0818051",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3149,
+          "max_lateral_mm": 117,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.59,
+            5.62,
+            0.08,
+            1.66,
+            7.29,
+            0,
+            0.72,
+            4.2,
+            0,
+            0.31,
+            2.72
+          ],
+          "exit_s": 61.282000000000004,
+          "frames": 4000,
+          "peak_lag_deg": 24.972179412841797,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2527,
+          "weighted_slip_mm_s": 39.30802233470123,
+          "weighted_side_slip_mm_s": -11.749444761324511
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323676,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "b63925c32c1ae61eac1ceb8895b5ffd531ccbb47c2f20728868b28965bc02ef8",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3353,
+          "max_lateral_mm": 116,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.79,
+            6.73,
+            0,
+            0.38,
+            4.24,
+            0,
+            0.26,
+            2.44,
+            0.01,
+            0.39,
+            3.13
+          ],
+          "exit_s": 56.422000000000004,
+          "frames": 4000,
+          "peak_lag_deg": 18.188688278198242,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2309,
+          "weighted_slip_mm_s": 31.774863370719487,
+          "weighted_side_slip_mm_s": 6.691148845767927
+        },
+        "bank-stride-v1": {
+          "start": "b63925c32c1ae61eac1ceb8895b5ffd531ccbb47c2f20728868b28965bc02ef8",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3549,
+          "max_lateral_mm": 155,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.39,
+            5.75,
+            0,
+            0.38,
+            4.84,
+            0,
+            0.23,
+            2.38,
+            0,
+            0.47,
+            3.27
+          ],
+          "exit_s": 51.542,
+          "frames": 4000,
+          "peak_lag_deg": 14.595466613769531,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2116,
+          "weighted_slip_mm_s": 35.46318770486332,
+          "weighted_side_slip_mm_s": 7.918673562977317
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323676,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "1cb771389f279699bb7206af45896b086e4282aa15c8a8fa9b8f4303aecee4bc",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3422,
+          "max_lateral_mm": 189,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.41,
+            5.32,
+            0,
+            0.91,
+            8.07,
+            0,
+            0.42,
+            4.75,
+            0,
+            0.27,
+            4.33
+          ],
+          "exit_s": 55.322,
+          "frames": 4000,
+          "peak_lag_deg": 20.83905792236328,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2208,
+          "weighted_slip_mm_s": 30.47866326545547,
+          "weighted_side_slip_mm_s": -6.815880174961261
+        },
+        "bank-stride-v1": {
+          "start": "1cb771389f279699bb7206af45896b086e4282aa15c8a8fa9b8f4303aecee4bc",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3545,
+          "max_lateral_mm": 153,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0,
+            0.41,
+            6.07,
+            0.01,
+            0.45,
+            6.89,
+            0,
+            0.45,
+            4.96,
+            0,
+            0.21,
+            4.16
+          ],
+          "exit_s": 52.642,
+          "frames": 4000,
+          "peak_lag_deg": 12.8641357421875,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2070,
+          "weighted_slip_mm_s": 35.3653423405687,
+          "weighted_side_slip_mm_s": -8.200535151044035
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323676,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "145de63bcb4c18b50be414878600847d4935217f9f78703de93bddd2dc0fbf57",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1518,
+          "max_lateral_mm": 39,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.01,
+            2.5,
+            0.01,
+            0.07,
+            2.31,
+            0.01,
+            0.02,
+            1.86,
+            0.01,
+            0.02,
+            1.78
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 8.5217866897583,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "145de63bcb4c18b50be414878600847d4935217f9f78703de93bddd2dc0fbf57",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1518,
+          "max_lateral_mm": 39,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.01,
+            2.5,
+            0.01,
+            0.07,
+            2.31,
+            0.01,
+            0.02,
+            1.86,
+            0.01,
+            0.02,
+            1.78
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 8.5217866897583,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323676,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 15
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "29455d11dfd2233f92f5ab518190882dd8109c792f999b1e486d079d591e8d78",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1470,
+          "max_lateral_mm": 40,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.08,
+            2.95,
+            0.01,
+            0.04,
+            3.62,
+            0.01,
+            0.08,
+            2.11,
+            0.01,
+            0.12,
+            1.84
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 9.18600082397461,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "29455d11dfd2233f92f5ab518190882dd8109c792f999b1e486d079d591e8d78",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1470,
+          "max_lateral_mm": 40,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.08,
+            2.95,
+            0.01,
+            0.04,
+            3.62,
+            0.01,
+            0.08,
+            2.11,
+            0.01,
+            0.12,
+            1.84
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 9.18600082397461,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323789,
+        "packGrams": 80,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "06e82a2415064030eb0741a60cd621f081bf3c369e6bc77287946cffef508055",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2566,
+          "max_lateral_mm": 156,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.25,
+            1.46,
+            7.69,
+            0,
+            0.9,
+            6.85,
+            0,
+            0.43,
+            3.63,
+            0,
+            0.8,
+            4.97
+          ],
+          "exit_s": 74.742,
+          "frames": 4000,
+          "peak_lag_deg": 21.314598083496094,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3269,
+          "weighted_slip_mm_s": 39.70286687747058,
+          "weighted_side_slip_mm_s": 10.896773072339112
+        },
+        "bank-stride-v1": {
+          "start": "06e82a2415064030eb0741a60cd621f081bf3c369e6bc77287946cffef508055",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2949,
+          "max_lateral_mm": 122,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.04,
+            1.02,
+            7.82,
+            0.01,
+            0.8,
+            7.5,
+            0,
+            0.34,
+            3.84,
+            0.01,
+            0.8,
+            5.77
+          ],
+          "exit_s": 66.502,
+          "frames": 4000,
+          "peak_lag_deg": 16.505573272705078,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2871,
+          "weighted_slip_mm_s": 41.83927440681735,
+          "weighted_side_slip_mm_s": 8.195189986542019
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323789,
+        "packGrams": 80,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "ddbbdec302483274a7e0f8223cf6dfe9b868d1b25eb1529de73f3617d2b31279",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2808,
+          "max_lateral_mm": 95,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.7,
+            6.22,
+            0.18,
+            2.17,
+            7.82,
+            0.01,
+            0.73,
+            4.84,
+            0,
+            0.45,
+            3
+          ],
+          "exit_s": 69.662,
+          "frames": 4000,
+          "peak_lag_deg": 22.65935516357422,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3020,
+          "weighted_slip_mm_s": 34.21851602091969,
+          "weighted_side_slip_mm_s": -7.868858593876485
+        },
+        "bank-stride-v1": {
+          "start": "ddbbdec302483274a7e0f8223cf6dfe9b868d1b25eb1529de73f3617d2b31279",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2887,
+          "max_lateral_mm": 118,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.05,
+            0.71,
+            8.24,
+            0.14,
+            1.55,
+            8.76,
+            0,
+            0.81,
+            5.92,
+            0,
+            0.32,
+            3.68
+          ],
+          "exit_s": 68.682,
+          "frames": 4000,
+          "peak_lag_deg": 23.853282928466797,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2919,
+          "weighted_slip_mm_s": 42.22337801673525,
+          "weighted_side_slip_mm_s": -6.973234590448006
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323789,
+        "packGrams": 80,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "e65a07fe92bc220977164fd83bc422b072253aa8b059ba69cfc30df738bd029d",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1551,
+          "max_lateral_mm": 70,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.09,
+            3.42,
+            0.01,
+            0.17,
+            3.19,
+            0.01,
+            0.03,
+            2.72,
+            0.01,
+            0.07,
+            2.52
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 19.530527114868164,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "e65a07fe92bc220977164fd83bc422b072253aa8b059ba69cfc30df738bd029d",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1551,
+          "max_lateral_mm": 70,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.09,
+            3.42,
+            0.01,
+            0.17,
+            3.19,
+            0.01,
+            0.03,
+            2.72,
+            0.01,
+            0.07,
+            2.52
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 19.530527114868164,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323789,
+        "packGrams": 80,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "fb3e424e1283d9b5f7945f54a65e3972c31678a6cf03278d96e53711f8e411a6",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1667,
+          "max_lateral_mm": 35,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.13,
+            2.98,
+            0.01,
+            0.16,
+            3.53,
+            0.01,
+            0.02,
+            2.16,
+            0.01,
+            0.06,
+            1.98
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 9.121963500976562,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "fb3e424e1283d9b5f7945f54a65e3972c31678a6cf03278d96e53711f8e411a6",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1667,
+          "max_lateral_mm": 35,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.13,
+            2.98,
+            0.01,
+            0.16,
+            3.53,
+            0.01,
+            0.02,
+            2.16,
+            0.01,
+            0.06,
+            1.98
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 9.121963500976562,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323902,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "1b405408031f736b44f31ec940db4aeefcf5303171bfd16cd71b778306426680",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1885,
+          "max_lateral_mm": 98,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 54.228,
+            "error_deg": 31.06228256225586
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.08,
+            1.65,
+            6.82,
+            0.02,
+            1.11,
+            6.56,
+            0,
+            1.22,
+            2.14,
+            0,
+            1.28,
+            1.9
+          ],
+          "exit_s": null,
+          "frames": 2712,
+          "peak_lag_deg": 30.51793670654297,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2376,
+          "weighted_slip_mm_s": 28.262130915471896,
+          "weighted_side_slip_mm_s": 9.056380423406132
+        },
+        "bank-stride-v1": {
+          "start": "1b405408031f736b44f31ec940db4aeefcf5303171bfd16cd71b778306426680",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2910,
+          "max_lateral_mm": 165,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.17,
+            2.79,
+            10.04,
+            0.01,
+            1.03,
+            7.62,
+            0,
+            0.78,
+            1.97,
+            0,
+            1.32,
+            1.7
+          ],
+          "exit_s": 66.842,
+          "frames": 4000,
+          "peak_lag_deg": 25.811264038085938,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2812,
+          "weighted_slip_mm_s": 37.0790914705679,
+          "weighted_side_slip_mm_s": 11.613278150061175
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323902,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "b2e5c429e51ecbe0e5972be47633e35fdb0401926d7007fb4d00fa7eb3b40fae",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1977,
+          "max_lateral_mm": 126,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 56.188,
+            "error_deg": 43.70397186279297
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.11,
+            1.31,
+            7.47,
+            0.32,
+            2.25,
+            8.26,
+            0,
+            1.48,
+            2.08,
+            0,
+            1.2,
+            2.27
+          ],
+          "exit_s": null,
+          "frames": 2810,
+          "peak_lag_deg": 42.70954132080078,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2478,
+          "weighted_slip_mm_s": 32.39997835876508,
+          "weighted_side_slip_mm_s": -9.61539448952768
+        },
+        "bank-stride-v1": {
+          "start": "b2e5c429e51ecbe0e5972be47633e35fdb0401926d7007fb4d00fa7eb3b40fae",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3027,
+          "max_lateral_mm": 166,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0,
+            0.91,
+            8.09,
+            0.16,
+            2.81,
+            10.12,
+            0,
+            1.45,
+            2.15,
+            0,
+            0.9,
+            2.43
+          ],
+          "exit_s": 64.182,
+          "frames": 4000,
+          "peak_lag_deg": 23.029170989990234,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2672,
+          "weighted_slip_mm_s": 36.94295840983133,
+          "weighted_side_slip_mm_s": -11.221949609120541
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323902,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 23
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "3eaa4609f7e417da5ed0924a05bd088ab40569031e2840383b728ad01ac9adee",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1419,
+          "max_lateral_mm": 66,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.13,
+            3.72,
+            0.01,
+            0.57,
+            7.24,
+            0.01,
+            0.18,
+            1.22,
+            0.27,
+            0.18,
+            1.37
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 32.72846221923828,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "3eaa4609f7e417da5ed0924a05bd088ab40569031e2840383b728ad01ac9adee",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1419,
+          "max_lateral_mm": 66,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.13,
+            3.72,
+            0.01,
+            0.57,
+            7.24,
+            0.01,
+            0.18,
+            1.22,
+            0.27,
+            0.18,
+            1.37
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 32.72846221923828,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 323902,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 23
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "399ca4f3abf3db7ec15b3ca9585c85929333f728eba5418c143a22dc54d3c702",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1418,
+          "max_lateral_mm": 43,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            1.75,
+            0.31,
+            4.26,
+            1.89,
+            0.69,
+            5.03,
+            0.01,
+            0.22,
+            1.18,
+            0.01,
+            0.27,
+            1.12
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 12.985221862792969,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        },
+        "bank-stride-v1": {
+          "start": "399ca4f3abf3db7ec15b3ca9585c85929333f728eba5418c143a22dc54d3c702",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1418,
+          "max_lateral_mm": 43,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            1.75,
+            0.31,
+            4.26,
+            1.89,
+            0.69,
+            5.03,
+            0.01,
+            0.22,
+            1.18,
+            0.01,
+            0.27,
+            1.12
+          ],
+          "exit_s": null,
+          "frames": 1800,
+          "peak_lag_deg": 12.985221862792969,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 0,
+          "weighted_slip_mm_s": null,
+          "weighted_side_slip_mm_s": null
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324015,
+        "packGrams": 60,
+        "voltage": 10.5,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "c1598a8fab487a9bea7a137f4ba2e14a36a57f566589a69cca6bac5f53b0f740",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2626,
+          "max_lateral_mm": 189,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.33,
+            1.99,
+            8.74,
+            0.03,
+            1.44,
+            8.18,
+            0,
+            1.14,
+            2.12,
+            0.01,
+            1.2,
+            2.17
+          ],
+          "exit_s": 73.962,
+          "frames": 4000,
+          "peak_lag_deg": 28.068626403808594,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3175,
+          "weighted_slip_mm_s": 37.94575770957584,
+          "weighted_side_slip_mm_s": 6.499061905012936
+        },
+        "bank-stride-v1": {
+          "start": "c1598a8fab487a9bea7a137f4ba2e14a36a57f566589a69cca6bac5f53b0f740",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3264,
+          "max_lateral_mm": 142,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.1,
+            3.12,
+            10.54,
+            0.01,
+            1.16,
+            8.16,
+            0,
+            1.03,
+            2.43,
+            0,
+            1.32,
+            2.21
+          ],
+          "exit_s": 60.362,
+          "frames": 4000,
+          "peak_lag_deg": 27.24254608154297,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2538,
+          "weighted_slip_mm_s": 41.659372712761275,
+          "weighted_side_slip_mm_s": 8.383449338699156
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324015,
+        "packGrams": 60,
+        "voltage": 10.5,
+        "footProfile": "ring",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "240030c4fe48e56208493f2af9afd91d8da25931a5e42045ae4596c9f5b11a3f",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1925,
+          "max_lateral_mm": 84,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 61.308,
+            "error_deg": 30.566913604736328
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.06,
+            1.55,
+            6.82,
+            0.06,
+            2.43,
+            6.05,
+            0,
+            1.36,
+            1.93,
+            0.01,
+            1.12,
+            1.97
+          ],
+          "exit_s": null,
+          "frames": 3066,
+          "peak_lag_deg": 30.431854248046875,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2744,
+          "weighted_slip_mm_s": 33.459932680825844,
+          "weighted_side_slip_mm_s": -4.831386911737292
+        },
+        "bank-stride-v1": {
+          "start": "240030c4fe48e56208493f2af9afd91d8da25931a5e42045ae4596c9f5b11a3f",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1926,
+          "max_lateral_mm": 165,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 57.568,
+            "error_deg": 45.965797424316406
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.34,
+            1.61,
+            9.95,
+            0.09,
+            1.24,
+            5.43,
+            0.01,
+            1.77,
+            2.07,
+            0.02,
+            1.99,
+            3.03
+          ],
+          "exit_s": null,
+          "frames": 2879,
+          "peak_lag_deg": 47.18394088745117,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2552,
+          "weighted_slip_mm_s": 36.256151935057204,
+          "weighted_side_slip_mm_s": -2.2588824623198502
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324128,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "ef9c442e7d2a234339b17905aa63b6d8ad1f4acb3e463a2aef6c7d4133c23b2d",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1993,
+          "max_lateral_mm": 122,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 1,
+            "time_s": 55.248000000000005,
+            "error_deg": 24.322492599487305
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.22,
+            4.61,
+            8.24,
+            0.07,
+            1.22,
+            6.35,
+            0,
+            1.33,
+            2.03,
+            0,
+            1.31,
+            1.96
+          ],
+          "exit_s": null,
+          "frames": 2763,
+          "peak_lag_deg": 32.708351135253906,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2420,
+          "weighted_slip_mm_s": 28.389164969728025,
+          "weighted_side_slip_mm_s": 8.393097676084656
+        },
+        "bank-stride-v1": {
+          "start": "ef9c442e7d2a234339b17905aa63b6d8ad1f4acb3e463a2aef6c7d4133c23b2d",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1852,
+          "max_lateral_mm": 147,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 50.968,
+            "error_deg": 28.859375
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.12,
+            2.35,
+            8.24,
+            0.02,
+            1.65,
+            9.72,
+            0,
+            1.17,
+            2.77,
+            0,
+            1.75,
+            2.21
+          ],
+          "exit_s": null,
+          "frames": 2549,
+          "peak_lag_deg": 30.94690704345703,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2201,
+          "weighted_slip_mm_s": 37.75219648203045,
+          "weighted_side_slip_mm_s": 12.141332310708798
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324128,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "c3b5b0c484f21df57d0de6098f96b44804469ab3ec022b75e0e845c862922d71",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1914,
+          "max_lateral_mm": 112,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 57.588,
+            "error_deg": 43.225181579589844
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.03,
+            1.17,
+            6.82,
+            0.15,
+            2.02,
+            7.7,
+            0,
+            1.31,
+            2.02,
+            0,
+            1.4,
+            1.96
+          ],
+          "exit_s": null,
+          "frames": 2880,
+          "peak_lag_deg": 42.54658508300781,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2537,
+          "weighted_slip_mm_s": 31.011991989468953,
+          "weighted_side_slip_mm_s": -8.644748366776394
+        },
+        "bank-stride-v1": {
+          "start": "c3b5b0c484f21df57d0de6098f96b44804469ab3ec022b75e0e845c862922d71",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2021,
+          "max_lateral_mm": 132,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 4,
+            "time_s": 53.408,
+            "error_deg": 31.79548454284668
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.01,
+            1.34,
+            9.03,
+            0.07,
+            4.35,
+            10.67,
+            0,
+            1.67,
+            2,
+            0.01,
+            1,
+            2.45
+          ],
+          "exit_s": null,
+          "frames": 2671,
+          "peak_lag_deg": 32.03888130187988,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2320,
+          "weighted_slip_mm_s": 36.32910680542938,
+          "weighted_side_slip_mm_s": -10.877857624062752
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324241,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "2e818767958b743c3f81e91026cfe6c106eb68d3664c991b9859e5c8603b9320",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1926,
+          "max_lateral_mm": 118,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 62.388,
+            "error_deg": 48.8984375
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.16,
+            2.28,
+            6.75,
+            0.06,
+            1.66,
+            8.43,
+            0,
+            1.28,
+            2.17,
+            0,
+            1.63,
+            2.22
+          ],
+          "exit_s": null,
+          "frames": 3120,
+          "peak_lag_deg": 51.447265625,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2798,
+          "weighted_slip_mm_s": 30.728172338142276,
+          "weighted_side_slip_mm_s": 8.211579576533278
+        },
+        "bank-stride-v1": {
+          "start": "2e818767958b743c3f81e91026cfe6c106eb68d3664c991b9859e5c8603b9320",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1952,
+          "max_lateral_mm": 127,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 52.988,
+            "error_deg": 48.97415542602539
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.59,
+            2.86,
+            8.88,
+            0.12,
+            1.62,
+            11.42,
+            0,
+            1.46,
+            2.77,
+            0,
+            2.01,
+            1.99
+          ],
+          "exit_s": null,
+          "frames": 2650,
+          "peak_lag_deg": 48.39567947387695,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2327,
+          "weighted_slip_mm_s": 37.380717240975244,
+          "weighted_side_slip_mm_s": 11.644755831462215
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324241,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "footProfile": "ring",
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "1a1ee6f3192ea2747a6b6909d81fa52d3f5554cb4511f9d90aeb6e36c75fd0ed",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1692,
+          "max_lateral_mm": 81,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 7,
+            "time_s": 59.128,
+            "error_deg": 28.85423469543457
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.03,
+            1.65,
+            7.06,
+            0,
+            1.23,
+            3.57,
+            0.05,
+            8.17,
+            3.99,
+            0.16,
+            1.29,
+            2.19
+          ],
+          "exit_s": null,
+          "frames": 2957,
+          "peak_lag_deg": 32.320085525512695,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2635,
+          "weighted_slip_mm_s": 22.19946020238551,
+          "weighted_side_slip_mm_s": -2.3653405276756327
+        },
+        "bank-stride-v1": {
+          "start": "1a1ee6f3192ea2747a6b6909d81fa52d3f5554cb4511f9d90aeb6e36c75fd0ed",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 1913,
+          "max_lateral_mm": 176,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 55.288000000000004,
+            "error_deg": 32.110504150390625
+          },
+          "peak_torque_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "at_limit_pct": [
+            0.03,
+            1.37,
+            10.15,
+            0.16,
+            2.54,
+            8.77,
+            0,
+            1.8,
+            2.16,
+            0,
+            1.15,
+            2.72
+          ],
+          "exit_s": null,
+          "frames": 2765,
+          "peak_lag_deg": 31.94873046875,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2442,
+          "weighted_slip_mm_s": 50.68960646154886,
+          "weighted_side_slip_mm_s": -9.097731418743845
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324354,
+        "packGrams": 60,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "e4c93b90c81526f74709bf9622d4504108d0299dc92f8269b38e839b7395c0fa",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2779,
+          "max_lateral_mm": 101,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.07,
+            3.88,
+            9.79,
+            0,
+            0.9,
+            4.85,
+            0,
+            0.77,
+            2.48,
+            0,
+            0.88,
+            2.57
+          ],
+          "exit_s": 70.022,
+          "frames": 4000,
+          "peak_lag_deg": 26.242000579833984,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2959,
+          "weighted_slip_mm_s": 29.1439298812406,
+          "weighted_side_slip_mm_s": 7.082913016019697
+        },
+        "bank-stride-v1": {
+          "start": "e4c93b90c81526f74709bf9622d4504108d0299dc92f8269b38e839b7395c0fa",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2989,
+          "max_lateral_mm": 147,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.14,
+            4.79,
+            10.43,
+            0.01,
+            0.93,
+            6.69,
+            0,
+            0.56,
+            2.69,
+            0,
+            1.06,
+            2.82
+          ],
+          "exit_s": 64.322,
+          "frames": 4000,
+          "peak_lag_deg": 26.235881805419922,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2708,
+          "weighted_slip_mm_s": 36.01380741266858,
+          "weighted_side_slip_mm_s": 10.22115363611818
+        }
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "seed": 324354,
+        "packGrams": 60,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse-v1": {
+          "start": "0cca03666515bfbe705b5fc9425c0488bea6448294ff7bacdc961dd0f8349c45",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 2700,
+          "max_lateral_mm": 120,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.82,
+            4.86,
+            0.01,
+            4.8,
+            11.62,
+            0,
+            0.77,
+            2.08,
+            0,
+            0.77,
+            1.9
+          ],
+          "exit_s": 71.902,
+          "frames": 4000,
+          "peak_lag_deg": 26.536170959472656,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 3057,
+          "weighted_slip_mm_s": 30.24273903457883,
+          "weighted_side_slip_mm_s": -7.218487114241903
+        },
+        "bank-stride-v1": {
+          "start": "0cca03666515bfbe705b5fc9425c0488bea6448294ff7bacdc961dd0f8349c45",
+          "passed": true,
+          "issues": [],
+          "first_foot_off_edge_s": null,
+          "edge_window": [],
+          "forward_mm": 3038,
+          "max_lateral_mm": 179,
+          "cutout": null,
+          "peak_torque_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "at_limit_pct": [
+            0.01,
+            0.81,
+            5.97,
+            0.07,
+            1.99,
+            8.21,
+            0,
+            1,
+            2.41,
+            0,
+            0.52,
+            1.95
+          ],
+          "exit_s": 63.642,
+          "frames": 4000,
+          "peak_lag_deg": 22.85019302368164,
+          "peak_slew_deg": 3.200000762939453,
+          "samples_loaded_on_crossing": 2677,
+          "weighted_slip_mm_s": 36.68210844871428,
+          "weighted_side_slip_mm_s": -9.616364746337942
+        }
+      }
+    }
+  ]
+}

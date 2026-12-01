@@ -1,0 +1,110 @@
+[
+  {
+    "mode": "home",
+    "seed": 19,
+    "final_x_mm": 157,
+    "max_lateral_mm": 198,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "home",
+    "seed": 31,
+    "final_x_mm": 157,
+    "max_lateral_mm": 198,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "home",
+    "seed": 53,
+    "final_x_mm": 157,
+    "max_lateral_mm": 198,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "home",
+    "seed": 73,
+    "final_x_mm": 157,
+    "max_lateral_mm": 198,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "home",
+    "seed": 101,
+    "final_x_mm": 157,
+    "max_lateral_mm": 198,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "home",
+    "seed": 131,
+    "final_x_mm": 157,
+    "max_lateral_mm": 198,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "yard",
+    "seed": 19,
+    "final_x_mm": 312,
+    "max_lateral_mm": 120,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "yard",
+    "seed": 31,
+    "final_x_mm": 114,
+    "max_lateral_mm": 38,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "yard",
+    "seed": 53,
+    "final_x_mm": 258,
+    "max_lateral_mm": 70,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "yard",
+    "seed": 73,
+    "final_x_mm": 399,
+    "max_lateral_mm": 45,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "yard",
+    "seed": 101,
+    "final_x_mm": 381,
+    "max_lateral_mm": 86,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  },
+  {
+    "mode": "yard",
+    "seed": 131,
+    "final_x_mm": 224,
+    "max_lateral_mm": 68,
+    "fallen": false,
+    "endpoint": false,
+    "brain": "approach"
+  }
+]

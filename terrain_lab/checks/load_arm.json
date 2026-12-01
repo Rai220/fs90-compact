@@ -1,0 +1,82 @@
+{
+  "size_mm": [
+    129.42273712158203,
+    26.0,
+    6.800000190734863
+  ],
+  "solid_cm3": 7.657,
+  "watertight": true,
+  "shells": 1,
+  "screw": "4 x M3x6 socket head, no washer",
+  "thread_engagement_mm": 2.0,
+  "horn_rear_margin_mm": 0.5,
+  "horn_D14_pitch_diameter_mm": 14.0,
+  "eye_lever_mm": 100.0,
+  "eye_diameter_mm": 4.4,
+  "knee_to_toe_in_plane_mm": 110.772734,
+  "rubber": "10 x 2 mm O-ring",
+  "tool_access": "from outer flat side",
+  "force_for_0_70_Nm_N": 7.0,
+  "physical_test": false,
+  "gcode_hole_edge_radii_mm": {
+    "0.2": [
+      3.492,
+      2.341,
+      1.839,
+      1.839,
+      1.839,
+      1.839
+    ],
+    "1.0": [
+      3.343,
+      2.188,
+      1.689,
+      1.689,
+      1.689,
+      1.689
+    ],
+    "2.0": [
+      3.337,
+      2.189,
+      1.688,
+      1.69,
+      1.69,
+      1.688
+    ],
+    "3.0": [
+      3.342,
+      2.188,
+      1.69,
+      1.689,
+      1.69,
+      1.689
+    ],
+    "3.8": [
+      3.342,
+      2.191,
+      1.69,
+      1.69,
+      1.69,
+      1.69
+    ]
+  },
+  "print_estimate_s": 1447.7769775390625,
+  "filaments": [
+    {
+      "filament_id": "GFL99",
+      "id": 1,
+      "main_used_g": 7.6829352378845215,
+      "total_used_g": 7.6829352378845215
+    }
+  ],
+  "bbox": {
+    "depth": 33.87385940551758,
+    "height": 6.800000190734863,
+    "width": 130.7716064453125,
+    "x": 62.60826110839844,
+    "y": 107.89753723144531,
+    "z": 4.632568550988481e-09
+  },
+  "model_warnings": "",
+  "project_sha256": "d515a52719d051a8bf057c7160c1fd4bdfd87e5ad3f5cf7a1d305f95db1fb104"
+}

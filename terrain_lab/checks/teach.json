@@ -1,0 +1,80 @@
+{
+  "physical_tests": 0,
+  "servo_target_writes": 0,
+  "torque_enables": 0,
+  "cases": [
+    {
+      "leg": "FL",
+      "signs": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "leg": "FR",
+      "signs": [
+        1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "leg": "RL",
+      "signs": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "leg": "RR",
+      "signs": [
+        1,
+        1,
+        -1
+      ]
+    },
+    {
+      "leg": "FL",
+      "signs": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "leg": "FR",
+      "signs": [
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "leg": "RL",
+      "signs": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "leg": "RR",
+      "signs": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "pty_leg": "FR",
+  "hashes": {
+    "controller/teach.py": "116a1dae6153a11ae02b52a2782a0878229d57e017f3096b39cfd866c0265ed4",
+    "controller/include/PassivePose.h": "9cd1d2fc8b7d975221b93639dba461b9f3285a1a3251eadd07dbef5d89ac8752",
+    "controller/src/main.cpp": "fecf68467c30cc1330c0c9d70f41714a1357387d6391150215f2a364e605e751",
+    "checks/fixtures/teach_fixture.h": "b91f6d8e5a4779bd8b9e8c575e9d3b1c161e56408defbbf551aa9644be7d6929",
+    "checks/fixtures/ControlIOFixture.h": "80feeef21953010500d8990305affdba83d5621372eb4a5fbfa950471c1d31ca",
+    "checks/check_teach.py": "8fc6a676d63ad1026ed1b6b577cc3b0ef05641ffa325054c212ad573c448a150"
+  }
+}

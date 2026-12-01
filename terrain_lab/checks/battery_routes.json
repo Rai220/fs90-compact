@@ -1,0 +1,1457 @@
+{
+  "engine": "4.0.1",
+  "physical_tests": 0,
+  "hashes": {
+    "battery-trials.mjs": "fc7fd9fe724604bf432339f18186156cad36a71d539302cddc8afc211ee8ce9c",
+    "src/battery.mjs": "06e087de664091dc1d105911aba33ba0573915a77c2425be2dffaf9e22bc3678",
+    "src/power-run.mjs": "c335c3b3c9af5c0f2151fa89616c5dffaf0abfbd4142290ae9b703537297fd74",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "src/inertia.json": "74b7c68e1962bd35d67d1caa0d518d98a5ad577f89693d0baeb368682c0dcd76",
+    "src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "src/shoulder-inertia.json": "52f3ac3d136d436ef26fd675f2c6a8f1a630856ac11a7b3628277dd315a5b57c",
+    "arm-start.wasm": "2dc7b4fb3028252843c6cc82c5b815e96b961251b641ef27af246b45c84c2fda",
+    "swing-clearance.wasm": "a71601243678f5d4026b181daf608709f9f1863b7985aa3a6ede02fb98ff5cf7",
+    "../checks/cad_inertia.json": "d735c077e93ceeb3c87924265be3015596b4ba3ee9301c71106631aac5f7561b",
+    "../checks/battery_fit.json": "4999cc6971b4ced13087bc772655afa9ba094545f06ebe4f406dce91c45ad5a9"
+  },
+  "rows": [
+    {
+      "series": "known",
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "varied": true,
+        "height": 23,
+        "footProfile": "ring",
+        "voltage": 10.5,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2220,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 23.8,
+          "start_sha256": "5d3e7a700d670a276bd75ae02cbbabe47eda5030f6ca2617d018ccb57a298cfa",
+          "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2086,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 25.060000000000002,
+          "start_sha256": "a50c59a0fe38c0d3da00ba3a3f96bdec04f1a873e02aa5a3dfa03a0eab3ed0a0",
+          "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2135,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 25.02,
+          "start_sha256": "9d256fc12e8c7eff9cfa6fe1f06c0320e18b6e563a285c251cb65905b918a956",
+          "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": false,
+          "distance_mm": 1248,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 23.268,
+            "error_deg": 29.223876953125
+          },
+          "all_feet_over_sill_s": null,
+          "start_sha256": "a7f0f8c01fc3584a53eb7c43e4562573504ae7392225807240f8894b6b67e9e6",
+          "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2283,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": 23.2,
+        "start_sha256": "9d256fc12e8c7eff9cfa6fe1f06c0320e18b6e563a285c251cb65905b918a956",
+        "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "home",
+        "seed": 82001,
+        "varied": true,
+        "height": 15,
+        "footProfile": "sphere",
+        "voltage": 10.5,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2147,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.26,
+          "start_sha256": "720389b84a09d9fc69a7d0c1c14b111ed82b8cd9e8848bc286f905a87ce04fca",
+          "terrain_sha256": "052ebf3833f208523242c758ac94a8cc512fa0a6fce2fc1701c198993bdfc1d5"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2150,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.62,
+          "start_sha256": "ec580048a752089cc6aefb480a495cd29c6b9cbdebafda3fd38facf26ee9b34d",
+          "terrain_sha256": "052ebf3833f208523242c758ac94a8cc512fa0a6fce2fc1701c198993bdfc1d5"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2121,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 21.92,
+          "start_sha256": "c463e423b9f678cd1ef235e1bf13c7f335bf1cb4e18a6a09c0aa6b91a9fd58fb",
+          "terrain_sha256": "052ebf3833f208523242c758ac94a8cc512fa0a6fce2fc1701c198993bdfc1d5"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2126,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 23.04,
+          "start_sha256": "d7138e2011cc971e98dc24d89bdceaac62a69005fa23096b081fa98be96447b8",
+          "terrain_sha256": "052ebf3833f208523242c758ac94a8cc512fa0a6fce2fc1701c198993bdfc1d5"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2150,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": 20.92,
+        "start_sha256": "c463e423b9f678cd1ef235e1bf13c7f335bf1cb4e18a6a09c0aa6b91a9fd58fb",
+        "terrain_sha256": "052ebf3833f208523242c758ac94a8cc512fa0a6fce2fc1701c198993bdfc1d5"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "home",
+        "seed": 82003,
+        "varied": true,
+        "height": 18,
+        "footProfile": "ring",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2428,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 21,
+          "start_sha256": "e5edbe5b51f2777e4cbfc3e540f75cd2ba6c91f031e8b0f5f4030c77ede0e15b",
+          "terrain_sha256": "ba1051e41204c8596421d6af3bc924acabb154e49cd5f428e86118312fa8e1c6"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2396,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 20.98,
+          "start_sha256": "d100a56aed9e7a45190d033ab9fa9ad36f264d392cec3aef21d7714f56a257f0",
+          "terrain_sha256": "ba1051e41204c8596421d6af3bc924acabb154e49cd5f428e86118312fa8e1c6"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2376,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 21.5,
+          "start_sha256": "4e3893e845ba6e01323b56ca12abbdd8aaaf2a267e9d33ed09800535e4169fa3",
+          "terrain_sha256": "ba1051e41204c8596421d6af3bc924acabb154e49cd5f428e86118312fa8e1c6"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2431,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 21.06,
+          "start_sha256": "730ed855ee6a069f93ffea738cc640483bbbc8ce7548ac193909ad6baaed71c9",
+          "terrain_sha256": "ba1051e41204c8596421d6af3bc924acabb154e49cd5f428e86118312fa8e1c6"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2470,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": 20.2,
+        "start_sha256": "4e3893e845ba6e01323b56ca12abbdd8aaaf2a267e9d33ed09800535e4169fa3",
+        "terrain_sha256": "ba1051e41204c8596421d6af3bc924acabb154e49cd5f428e86118312fa8e1c6"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "home",
+        "seed": 82007,
+        "varied": true,
+        "height": 20,
+        "footProfile": "sphere",
+        "voltage": 11.7,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2008,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 25.04,
+          "start_sha256": "720389b84a09d9fc69a7d0c1c14b111ed82b8cd9e8848bc286f905a87ce04fca",
+          "terrain_sha256": "900d7483b222f821b6e8667771309074c34075bdcaacc6e1a1c07649f3226a61"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2064,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 24.64,
+          "start_sha256": "ec580048a752089cc6aefb480a495cd29c6b9cbdebafda3fd38facf26ee9b34d",
+          "terrain_sha256": "900d7483b222f821b6e8667771309074c34075bdcaacc6e1a1c07649f3226a61"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2036,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 25.34,
+          "start_sha256": "c463e423b9f678cd1ef235e1bf13c7f335bf1cb4e18a6a09c0aa6b91a9fd58fb",
+          "terrain_sha256": "900d7483b222f821b6e8667771309074c34075bdcaacc6e1a1c07649f3226a61"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2094,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 24.2,
+          "start_sha256": "d7138e2011cc971e98dc24d89bdceaac62a69005fa23096b081fa98be96447b8",
+          "terrain_sha256": "900d7483b222f821b6e8667771309074c34075bdcaacc6e1a1c07649f3226a61"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2085,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": 24.04,
+        "start_sha256": "c463e423b9f678cd1ef235e1bf13c7f335bf1cb4e18a6a09c0aa6b91a9fd58fb",
+        "terrain_sha256": "900d7483b222f821b6e8667771309074c34075bdcaacc6e1a1c07649f3226a61"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "home",
+        "seed": 82009,
+        "varied": true,
+        "height": 23,
+        "footProfile": "ring",
+        "voltage": 10.5,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2148,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 23.78,
+          "start_sha256": "e5edbe5b51f2777e4cbfc3e540f75cd2ba6c91f031e8b0f5f4030c77ede0e15b",
+          "terrain_sha256": "6f0bbe606916d43080e1d586a707a8759d24905f24970f7e29592065d41f22d2"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2279,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.080000000000002,
+          "start_sha256": "d100a56aed9e7a45190d033ab9fa9ad36f264d392cec3aef21d7714f56a257f0",
+          "terrain_sha256": "6f0bbe606916d43080e1d586a707a8759d24905f24970f7e29592065d41f22d2"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": false,
+          "distance_mm": 1549,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "4e3893e845ba6e01323b56ca12abbdd8aaaf2a267e9d33ed09800535e4169fa3",
+          "terrain_sha256": "6f0bbe606916d43080e1d586a707a8759d24905f24970f7e29592065d41f22d2"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2241,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.14,
+          "start_sha256": "730ed855ee6a069f93ffea738cc640483bbbc8ce7548ac193909ad6baaed71c9",
+          "terrain_sha256": "6f0bbe606916d43080e1d586a707a8759d24905f24970f7e29592065d41f22d2"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2034,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": 25.38,
+        "start_sha256": "4e3893e845ba6e01323b56ca12abbdd8aaaf2a267e9d33ed09800535e4169fa3",
+        "terrain_sha256": "6f0bbe606916d43080e1d586a707a8759d24905f24970f7e29592065d41f22d2"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "home",
+        "seed": 82013,
+        "varied": true,
+        "height": 15,
+        "footProfile": "sphere",
+        "voltage": 10.5,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2076,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 23.28,
+          "start_sha256": "0ff54ac559e5169baad364c2bee537a6f2cf68b9971e03c803e6a44cc3682e23",
+          "terrain_sha256": "c2d33449f7eb324186db9e596c4b1491a747ab696b912f0c1a42202ba8012dda"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2119,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 23.16,
+          "start_sha256": "86a47b16605046cda8dabf7e338f41e20f8d38bf19fa7d91417de51357199ee7",
+          "terrain_sha256": "c2d33449f7eb324186db9e596c4b1491a747ab696b912f0c1a42202ba8012dda"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2170,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.06,
+          "start_sha256": "09cf8f660aa896aba07f339b755d88a290f10333edd4b9894f6845e132cbddca",
+          "terrain_sha256": "c2d33449f7eb324186db9e596c4b1491a747ab696b912f0c1a42202ba8012dda"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2148,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.14,
+          "start_sha256": "a2fd7d79319e86bc535b5ccff5527b21145c5847b101ec49a8ed66cb59372cd0",
+          "terrain_sha256": "c2d33449f7eb324186db9e596c4b1491a747ab696b912f0c1a42202ba8012dda"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2147,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": 22.56,
+        "start_sha256": "09cf8f660aa896aba07f339b755d88a290f10333edd4b9894f6845e132cbddca",
+        "terrain_sha256": "c2d33449f7eb324186db9e596c4b1491a747ab696b912f0c1a42202ba8012dda"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "home",
+        "seed": 82021,
+        "varied": true,
+        "height": 18,
+        "footProfile": "ring",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2258,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 23.32,
+          "start_sha256": "e5edbe5b51f2777e4cbfc3e540f75cd2ba6c91f031e8b0f5f4030c77ede0e15b",
+          "terrain_sha256": "9d1d7ada3fc4a8719cba861cce1fbc30fd5c14ee2f138f66dfb3a8918b88e08c"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2300,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.7,
+          "start_sha256": "d100a56aed9e7a45190d033ab9fa9ad36f264d392cec3aef21d7714f56a257f0",
+          "terrain_sha256": "9d1d7ada3fc4a8719cba861cce1fbc30fd5c14ee2f138f66dfb3a8918b88e08c"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": false,
+          "distance_mm": 1127,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 19.028,
+            "error_deg": 33.196189880371094
+          },
+          "all_feet_over_sill_s": null,
+          "start_sha256": "4e3893e845ba6e01323b56ca12abbdd8aaaf2a267e9d33ed09800535e4169fa3",
+          "terrain_sha256": "9d1d7ada3fc4a8719cba861cce1fbc30fd5c14ee2f138f66dfb3a8918b88e08c"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2305,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": 22.7,
+          "start_sha256": "730ed855ee6a069f93ffea738cc640483bbbc8ce7548ac193909ad6baaed71c9",
+          "terrain_sha256": "9d1d7ada3fc4a8719cba861cce1fbc30fd5c14ee2f138f66dfb3a8918b88e08c"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2276,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": 22.02,
+        "start_sha256": "4e3893e845ba6e01323b56ca12abbdd8aaaf2a267e9d33ed09800535e4169fa3",
+        "terrain_sha256": "9d1d7ada3fc4a8719cba861cce1fbc30fd5c14ee2f138f66dfb3a8918b88e08c"
+      }
+    },
+    {
+      "series": "known",
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "varied": true,
+        "height": 18,
+        "footProfile": "sphere",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2260,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "a472715db400ad96da4cdc8d7d6c8468ba5531541cb8239a8e7171aac41b008c",
+          "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2360,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "fec0e8ded887ac02ccdcd063d0c1f328dc67edf22c8d2df3ab493efe267f3799",
+          "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2363,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "69e16cd956504684f46198d0e6d6b08b382b2bc604fbb91ed16e4f65c1ab97df",
+          "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": false,
+          "distance_mm": 625,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 10.128,
+            "error_deg": 40.669227600097656
+          },
+          "all_feet_over_sill_s": null,
+          "start_sha256": "b45251c0ee1a7fd09fd3950d08d29df45b8cd76a664086e2b27d482efed8b605",
+          "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": false,
+        "distance_mm": 772,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 12.768,
+          "error_deg": 40.50326156616211
+        },
+        "all_feet_over_sill_s": null,
+        "start_sha256": "69e16cd956504684f46198d0e6d6b08b382b2bc604fbb91ed16e4f65c1ab97df",
+        "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "yard",
+        "seed": 82001,
+        "varied": true,
+        "height": 12,
+        "footProfile": "sphere",
+        "voltage": 10.5,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2232,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "4e1e424be1e001d892c7242e921b0b4192797768ac9dcbb511bb091cffb0608e",
+          "terrain_sha256": "5cdf57873baa7fd2291125a950417b02059183b6f3f710ba1ff63b13381ea1c1"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2237,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "f4905fa0ced935496ff17475afb123ecdde767bb5b71d4b97a99996fb2a7e20b",
+          "terrain_sha256": "5cdf57873baa7fd2291125a950417b02059183b6f3f710ba1ff63b13381ea1c1"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2209,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "08891de440e0029592717d95a88b8299f5dd099282f375f6bd658fdec4226480",
+          "terrain_sha256": "5cdf57873baa7fd2291125a950417b02059183b6f3f710ba1ff63b13381ea1c1"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2226,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "98778f7655bc8dd47ba38d40d4fed689f3abcb13488b52e4abadf51a6e92c64a",
+          "terrain_sha256": "5cdf57873baa7fd2291125a950417b02059183b6f3f710ba1ff63b13381ea1c1"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2324,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": null,
+        "start_sha256": "08891de440e0029592717d95a88b8299f5dd099282f375f6bd658fdec4226480",
+        "terrain_sha256": "5cdf57873baa7fd2291125a950417b02059183b6f3f710ba1ff63b13381ea1c1"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "yard",
+        "seed": 82003,
+        "varied": true,
+        "height": 16,
+        "footProfile": "ring",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2486,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "f10d671f90eee375721662ea4ce10d70be9f3f063a11828ae0887d914f5889cc",
+          "terrain_sha256": "ebacbc870ec43f2ac0ef560213ea4e6237fac8e4b12e28206db6f12c28ee62d5"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2433,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "4532051deca15a5b0b542f7dba0b9c446c8523e20206f9e8dfd2600bd901266b",
+          "terrain_sha256": "ebacbc870ec43f2ac0ef560213ea4e6237fac8e4b12e28206db6f12c28ee62d5"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2470,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "bb0e8722c8ad2680871f7f7546a28c9875a6b41a71b29b613ecbd8afe31cd863",
+          "terrain_sha256": "ebacbc870ec43f2ac0ef560213ea4e6237fac8e4b12e28206db6f12c28ee62d5"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2466,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "8a682f64fa82570a703f6930a03e17fca42204686b6200b1d88cf7f9234c9a14",
+          "terrain_sha256": "ebacbc870ec43f2ac0ef560213ea4e6237fac8e4b12e28206db6f12c28ee62d5"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2500,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": null,
+        "start_sha256": "bb0e8722c8ad2680871f7f7546a28c9875a6b41a71b29b613ecbd8afe31cd863",
+        "terrain_sha256": "ebacbc870ec43f2ac0ef560213ea4e6237fac8e4b12e28206db6f12c28ee62d5"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "yard",
+        "seed": 82007,
+        "varied": true,
+        "height": 18,
+        "footProfile": "sphere",
+        "voltage": 11.7,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2296,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "4ce3ebdfb51ba6996de19dfaa210a8cc5f8a6e7285e794e136a35b5748b3a91b",
+          "terrain_sha256": "992f808900c4fdc69cbc45d6980dc2ce4a875c7274707452db4b3afca08200a4"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2264,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "c0733416cb4e9c39501fbe1c96b434945bfd62b45d95666cc88382e7ec548fb5",
+          "terrain_sha256": "992f808900c4fdc69cbc45d6980dc2ce4a875c7274707452db4b3afca08200a4"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2291,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "fc8af336de10957c205dd84a1198e353cba229ac22b1d4e83275068a7889a8a5",
+          "terrain_sha256": "992f808900c4fdc69cbc45d6980dc2ce4a875c7274707452db4b3afca08200a4"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2254,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "98b862b1181cfd224a7c0e0d3ced3b7c128bd57d73980f2112f0a05616462aa7",
+          "terrain_sha256": "992f808900c4fdc69cbc45d6980dc2ce4a875c7274707452db4b3afca08200a4"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2295,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": null,
+        "start_sha256": "fc8af336de10957c205dd84a1198e353cba229ac22b1d4e83275068a7889a8a5",
+        "terrain_sha256": "992f808900c4fdc69cbc45d6980dc2ce4a875c7274707452db4b3afca08200a4"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "yard",
+        "seed": 82009,
+        "varied": true,
+        "height": 18,
+        "footProfile": "ring",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2429,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "84dd66d8475c1d1ce33f97d7debee47715a9f9cde3933b408d61bd565b7f8e07",
+          "terrain_sha256": "fcf1985d484951ec687b8e502e35657f262d4e35cc52f8fb978238815ad9102b"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2426,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "946c210eeac93775c2eee092c6dc2934a6f23547fe0cae1821ca937102ce176c",
+          "terrain_sha256": "fcf1985d484951ec687b8e502e35657f262d4e35cc52f8fb978238815ad9102b"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2578,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "03ebebe8ad9e524fbb5ca3bdb563728d7b36d86514946a05ffd6044e08f89c4b",
+          "terrain_sha256": "fcf1985d484951ec687b8e502e35657f262d4e35cc52f8fb978238815ad9102b"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2596,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "0add8d7a9729f3d37c2a71c78e5aa25470b20df8f841b9f93531df721b86e314",
+          "terrain_sha256": "fcf1985d484951ec687b8e502e35657f262d4e35cc52f8fb978238815ad9102b"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2477,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": null,
+        "start_sha256": "03ebebe8ad9e524fbb5ca3bdb563728d7b36d86514946a05ffd6044e08f89c4b",
+        "terrain_sha256": "fcf1985d484951ec687b8e502e35657f262d4e35cc52f8fb978238815ad9102b"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "yard",
+        "seed": 82013,
+        "varied": true,
+        "height": 12,
+        "footProfile": "sphere",
+        "voltage": 10.5,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2259,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "9b1cb4ae4da1c1c57ca8270886dbd11d838f9e809e09b711991fd787e83243f4",
+          "terrain_sha256": "2ac877a42fd25a341730a3916134fd5408308baf7afe1af45f200394c4448567"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2395,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "de8886752679ab44d5b3331ed57fbb7edea09a14bd1eecc0d57f181c27a3351a",
+          "terrain_sha256": "2ac877a42fd25a341730a3916134fd5408308baf7afe1af45f200394c4448567"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2279,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "5c0d6ce881c6bba7e4ddced6344570c933ff3573443976e623b0638bdd3a407b",
+          "terrain_sha256": "2ac877a42fd25a341730a3916134fd5408308baf7afe1af45f200394c4448567"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2224,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "a5f23332249b19a274ac8bfa029fd69ead76c013beb61a98956811c42b0c79d6",
+          "terrain_sha256": "2ac877a42fd25a341730a3916134fd5408308baf7afe1af45f200394c4448567"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2309,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": null,
+        "start_sha256": "5c0d6ce881c6bba7e4ddced6344570c933ff3573443976e623b0638bdd3a407b",
+        "terrain_sha256": "2ac877a42fd25a341730a3916134fd5408308baf7afe1af45f200394c4448567"
+      }
+    },
+    {
+      "series": "fresh",
+      "config": {
+        "mode": "yard",
+        "seed": 82021,
+        "varied": true,
+        "height": 16,
+        "footProfile": "ring",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "runs": {
+        "60": {
+          "mass_kg": 1.3290684453697093,
+          "chassis_mass_kg": 0.4186877,
+          "chassis_center_mm": [
+            -1.8424588396072483,
+            1.1007922355764727e-9,
+            8.103139835142242
+          ],
+          "passed": true,
+          "distance_mm": 2554,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "09d621051c1257c65a979483eb95f189ca6fc6ddfa935728d2823261c9a4e32c",
+          "terrain_sha256": "c903fac4eb07669d84973c2c1ad376082c4115f3163bc3ed4e802fe1d43a1ba9"
+        },
+        "80": {
+          "mass_kg": 1.3490684453697093,
+          "chassis_mass_kg": 0.4386877,
+          "chassis_center_mm": [
+            -4.265938768207576,
+            1.0506065460494368e-9,
+            9.297969798352437
+          ],
+          "passed": true,
+          "distance_mm": 2490,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "35a4a7b6cf3f10b3f978c20a9d5f02af95d551ab79bc5ae45582b13e503c50aa",
+          "terrain_sha256": "c903fac4eb07669d84973c2c1ad376082c4115f3163bc3ed4e802fe1d43a1ba9"
+        },
+        "100": {
+          "mass_kg": 1.3690684453697093,
+          "chassis_mass_kg": 0.4586877,
+          "chassis_center_mm": [
+            -6.478078394584816,
+            1.0047973147990921e-9,
+            10.388604252224997
+          ],
+          "passed": true,
+          "distance_mm": 2481,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "12511fbed68e899135242511e28248c984a4ae0ba5729bc0f8a54a2e957f323e",
+          "terrain_sha256": "c903fac4eb07669d84973c2c1ad376082c4115f3163bc3ed4e802fe1d43a1ba9"
+        },
+        "reference": {
+          "mass_kg": 1.3490778524131664,
+          "chassis_mass_kg": 0.4386972,
+          "chassis_center_mm": [
+            -4.2667,
+            0,
+            9.298300000000001
+          ],
+          "passed": true,
+          "distance_mm": 2518,
+          "issues": [],
+          "cutout": null,
+          "all_feet_over_sill_s": null,
+          "start_sha256": "86ec6476ca18211bb1e4b8be2ad5bb3368fd80d2c92019089d366147ff8162f4",
+          "terrain_sha256": "c903fac4eb07669d84973c2c1ad376082c4115f3163bc3ed4e802fe1d43a1ba9"
+        }
+      },
+      "heavy_high_step": {
+        "mass_kg": 1.3690684453697093,
+        "chassis_mass_kg": 0.4586877,
+        "chassis_center_mm": [
+          -6.478078394584816,
+          1.0047973147990921e-9,
+          10.388604252224997
+        ],
+        "passed": true,
+        "distance_mm": 2690,
+        "issues": [],
+        "cutout": null,
+        "all_feet_over_sill_s": null,
+        "start_sha256": "12511fbed68e899135242511e28248c984a4ae0ba5729bc0f8a54a2e957f323e",
+        "terrain_sha256": "c903fac4eb07669d84973c2c1ad376082c4115f3163bc3ed4e802fe1d43a1ba9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "physical_tests": 0,
+  "guide_poses": 56,
+  "recorded_poses": 7,
+  "max_foot_error_mm": 0.069,
+  "hashes": {
+    "lab/src/teach-pose.mjs": "f7617035ce9ace9b242279682075825035b64109d87ec24f239a5aa14b44ae3c",
+    "lab/src/leg-panel.mjs": "c9a14cd16a27cac49cd764275f00a5a6eb5de956cf46086a11c2f8636977348d",
+    "lab/src/leg-fixture.mjs": "88ca2f7abfefe9751f5a3214df24f16f3a5c18eacd32532aaa8677d878ffbd2d",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "lab/src/view.mjs": "13dc492ff0191926ece17f19e35a60bdb7fce56ca7822af6eb478630cc1fdda8",
+    "lab/src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
+    "checks/teach_example.json": "6b12d3a6d1f87f38e2ed4990a7752a893b40b4a4b80dae28e9ffbcf11997e9e4",
+    "Terrain_Lab.html": "8b5d6f85b41224663debcce7ebcbbeaeff7d0ecf0e86b3b5e016046964dc675b",
+    "checks/check_teach_browser.py": "8752fdd53559fefb38b80583a609cdd87ac557f0babb50059530144c3f4c9b7e"
+  }
+}

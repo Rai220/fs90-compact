@@ -1,0 +1,60 @@
+{
+  "stl_sha256": "6f59571bf8aa361812513ec2b6fa789d9d67b10b1a63079436695c3a26ffd4d2",
+  "legs": [
+    {
+      "leg": "fl",
+      "horn_clock_adjustment_deg": 5.0,
+      "horn_registration_error_mm": 0.0,
+      "plug_gauge_clearance_mm": 0.696,
+      "head_to_case_mm": 0.808,
+      "roll_insertion_overlap_mm3": 0.00211,
+      "chassis_approach_lower_mm": 1.75,
+      "cap_approach_lower_mm": 1.75,
+      "chassis_roll_continuous_gap_mm": 3.415,
+      "hip_thigh_continuous_gap_mm": 1.692
+    },
+    {
+      "leg": "fr",
+      "horn_clock_adjustment_deg": -5.0,
+      "horn_registration_error_mm": 0.0,
+      "plug_gauge_clearance_mm": 0.696,
+      "head_to_case_mm": 0.808,
+      "roll_insertion_overlap_mm3": 0.00211,
+      "chassis_approach_lower_mm": 1.75,
+      "cap_approach_lower_mm": 1.75,
+      "chassis_roll_continuous_gap_mm": 3.415,
+      "hip_thigh_continuous_gap_mm": 1.692
+    },
+    {
+      "leg": "rl",
+      "horn_clock_adjustment_deg": 5.0,
+      "horn_registration_error_mm": 0.0,
+      "plug_gauge_clearance_mm": 0.696,
+      "head_to_case_mm": 0.808,
+      "roll_insertion_overlap_mm3": 0.00211,
+      "chassis_approach_lower_mm": 1.75,
+      "cap_approach_lower_mm": 1.75,
+      "chassis_roll_continuous_gap_mm": 3.415,
+      "hip_thigh_continuous_gap_mm": 1.692
+    },
+    {
+      "leg": "rr",
+      "horn_clock_adjustment_deg": -5.0,
+      "horn_registration_error_mm": 0.0,
+      "plug_gauge_clearance_mm": 0.696,
+      "head_to_case_mm": 0.808,
+      "roll_insertion_overlap_mm3": 0.00211,
+      "chassis_approach_lower_mm": 1.75,
+      "cap_approach_lower_mm": 1.75,
+      "chassis_roll_continuous_gap_mm": 3.415,
+      "hip_thigh_continuous_gap_mm": 1.692
+    }
+  ],
+  "pa_pilot_depth_mm": 3,
+  "pa_purchase_mm": 2.4,
+  "pa_tip_margin_mm": 0.6,
+  "disc_purchase_mm": 2,
+  "disc_tip_margin_mm": 0.5,
+  "spacing_deg": 0.5,
+  "physical_tests": 0
+}

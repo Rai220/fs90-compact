@@ -1,0 +1,11 @@
+{
+  "physical_tests": 0,
+  "demonstrations": 2,
+  "arbitrary_home": true,
+  "hashes": {
+    "Terrain_Lab.html": "8b5d6f85b41224663debcce7ebcbbeaeff7d0ecf0e86b3b5e016046964dc675b",
+    "lab/src/app.mjs": "6ba246ac12c8fb7dfb236292a4e83a0137be7a47fa1af1e1e7da35ad7eb0e321",
+    "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
+    "checks/check_descent_browser.py": "09a59a09de604516c3878a88adc76396aae37f4f230c12810ce29eefb5a9228a"
+  }
+}

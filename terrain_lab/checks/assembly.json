@@ -1,0 +1,30 @@
+{
+  "knee_to_servo_cases_axial_clearance_mm": [
+    0.958,
+    0.958,
+    0.958,
+    0.958
+  ],
+  "knee_range_deg": [
+    -44,
+    38
+  ],
+  "knee_path": "shaft-normal separation invariant for every knee angle",
+  "thigh_and_shin_clearance_report": "thigh_fit.json",
+  "deck_screw_axes_checked": 16,
+  "camera_centres_CAD_mm": {
+    "front_cad_mm": [
+      175.7733396886993,
+      0,
+      59.953416383622134
+    ],
+    "down_cad_mm": [
+      21.0,
+      0,
+      -5.82
+    ]
+  },
+  "preview_centre_forward_of_nose_and_frame_screws_mm": 3.22,
+  "full_chassis_hardware_collision_certified": false,
+  "physical_fit_verified": false
+}

@@ -1,0 +1,541 @@
+{
+  "format": "terrain-bench-1",
+  "source": "synthetic",
+  "servo_id": 3,
+  "target_deg": 12,
+  "arm_mm": 100,
+  "mass_g": 450.0,
+  "tare_g": 5.0,
+  "samples": [
+    {
+      "ms": 19,
+      "angle_deg": 1.23,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 39,
+      "angle_deg": 2.46,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 59,
+      "angle_deg": 3.69,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 79,
+      "angle_deg": 4.92,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 99,
+      "angle_deg": 6.15,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 119,
+      "angle_deg": 7.38,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 139,
+      "angle_deg": 8.61,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 159,
+      "angle_deg": 9.84,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 179,
+      "angle_deg": 11.07,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 199,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 219,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 239,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 259,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 279,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 299,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 319,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 339,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 359,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 379,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 399,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 419,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 439,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 459,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 479,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 499,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 519,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 539,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 559,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 579,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 599,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 619,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 639,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 659,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 679,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 699,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 719,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 739,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 759,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 779,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 799,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 819,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 839,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 859,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 879,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 899,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 919,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 939,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 959,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 979,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 999,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1019,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1039,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1059,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1079,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1099,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1119,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1139,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1159,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1179,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1199,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1219,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1239,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1259,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1279,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1299,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1319,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1339,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1359,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1379,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1399,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1419,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1439,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1459,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1479,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    },
+    {
+      "ms": 1499,
+      "angle_deg": 12.04,
+      "decivolts": 105,
+      "temp_c": 29,
+      "load": -30
+    }
+  ],
+  "start_deg": 0.0,
+  "pwm_limit": 270,
+  "speed_register": 1800,
+  "acc_register": 30,
+  "end": "btest complete"
+}

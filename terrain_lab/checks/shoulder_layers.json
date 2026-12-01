@@ -1,0 +1,12 @@
+{
+  "printed_part_g": 9.796,
+  "sacrificial_support_g": 0.0,
+  "pa_sections": 20,
+  "sleeve_sections": 47,
+  "min_part_clearance_to_gauge_mm": 0.25,
+  "support_segments_in_gauges": {
+    "bore": 0,
+    "sleeve": 0
+  },
+  "minimum_M3_bearing_fill_pct": 99.4
+}

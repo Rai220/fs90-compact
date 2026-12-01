@@ -1,0 +1,329 @@
+{
+  "physical_tests": 0,
+  "source": "synthetic firmware I/O",
+  "digest": {
+    "src/bench.mjs": "6a09db3608b2921b36f9fff0d1df51b8af26367db8df6f649eb261794d1bba41",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "src/app.mjs": "6ba246ac12c8fb7dfb236292a4e83a0137be7a47fa1af1e1e7da35ad7eb0e321",
+    "src/shoulder-inertia.json": "52f3ac3d136d436ef26fd675f2c6a8f1a630856ac11a7b3628277dd315a5b57c",
+    "src/shoulder-hulls.json": "fb141f4440c1bb7272ac2c611a1a2f435f627113dba2a013f13b6af71b56cd38",
+    "bank-stop.wasm": "f7ded04b73c8e56d8363fe6745b93bd5eef83c7a84ccd172f8e9c62142d5c80b",
+    "../checks/bench_example.json": "77138e1912097db19d2c50a964a638ecbe67d44fa466444c4b3510f1a035c166",
+    "../controller/bench.py": "226568dafcbfac4ba08ef22d7ddad45486300557f6f39afb355b8909c3daeac9",
+    "../controller/src/main.cpp": "fecf68467c30cc1330c0c9d70f41714a1357387d6391150215f2a364e605e751"
+  },
+  "budget": {
+    "reasons": [],
+    "voltage": 10.5,
+    "minV": 10.5,
+    "maxV": 10.5,
+    "maxTemp": 29,
+    "start": 0,
+    "torqueNm": 0.4363871056332744,
+    "speedDps": 51.42857142857142,
+    "travelMs": 140
+  },
+  "runs": [
+    {
+      "config": {
+        "mode": "flat",
+        "height": 0,
+        "seed": 42
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 18,
+          "passed": null,
+          "issues": [],
+          "forward_mm": 1197,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.000023841858,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 1.428,
+          "passed": null,
+          "issues": [],
+          "forward_mm": 84,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 1.428,
+            "error_deg": 27.36224365234375
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 12,
+        "bankStart": "surface"
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 18,
+          "passed": true,
+          "issues": [],
+          "forward_mm": 879,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.000143051147,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 2.988,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "forward_mm": 155,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 2.988,
+            "error_deg": 25.747268676757812
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 42
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 36,
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1975,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.0003814697275,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 1.168,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 52,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 1.168,
+            "error_deg": 35.790130615234375
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 42
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 36,
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2306,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.0003814697288,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 1.588,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 56,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 1.588,
+            "error_deg": 37.48783874511719
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    }
+  ],
+  "printed_runs": [
+    {
+      "config": {
+        "mode": "flat",
+        "height": 0,
+        "seed": 42,
+        "shoulder": "printed"
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 18,
+          "passed": null,
+          "issues": [],
+          "forward_mm": 1195,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.000023841858,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 1.308,
+          "passed": null,
+          "issues": [],
+          "forward_mm": 80,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 1.308,
+            "error_deg": 32.8395881652832
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 12,
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 18,
+          "passed": true,
+          "issues": [],
+          "forward_mm": 890,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.000143051147,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 2.928,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "forward_mm": 145,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 2.928,
+            "error_deg": 32.377281188964844
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 42,
+        "shoulder": "printed"
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 36,
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2086,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.0003814697288,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 1.1480000000000001,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 56,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 1.1480000000000001,
+            "error_deg": 42.233455657958984
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 42,
+        "shoulder": "printed"
+      },
+      "profiles": {
+        "nominal": {
+          "seconds": 36,
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2300,
+          "cutout": null,
+          "peak_nm": 0.7000000000000001,
+          "max_setpoint_dps": 1600.0003814697288,
+          "static_budget_nm": 0.7000000000000001
+        },
+        "example": {
+          "seconds": 1.248,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 63,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 1.248,
+            "error_deg": 26.031936645507812
+          },
+          "peak_nm": 0.4363871056332744,
+          "max_setpoint_dps": 51.42857142857152,
+          "static_budget_nm": 0.4363871056332744
+        }
+      }
+    }
+  ]
+}

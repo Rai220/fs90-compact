@@ -1,0 +1,130 @@
+[
+  {
+    "leg": 0,
+    "stl_difference_mm3": 0.0002,
+    "hip": {
+      "sampled_mm": 1.124,
+      "continuous_lower_bound_mm": 1.073,
+      "closest_deg": -31.25
+    },
+    "knee": {
+      "sampled_mm": 1.128,
+      "continuous_lower_bound_mm": 0.871,
+      "closest_deg": -31.25
+    },
+    "mounts": [
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      },
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      }
+    ]
+  },
+  {
+    "leg": 1,
+    "stl_difference_mm3": 0.0002,
+    "hip": {
+      "sampled_mm": 1.124,
+      "continuous_lower_bound_mm": 1.073,
+      "closest_deg": -31.25
+    },
+    "knee": {
+      "sampled_mm": 1.128,
+      "continuous_lower_bound_mm": 0.871,
+      "closest_deg": -31.25
+    },
+    "mounts": [
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      },
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      }
+    ]
+  },
+  {
+    "leg": 2,
+    "stl_difference_mm3": 0.0002,
+    "hip": {
+      "sampled_mm": 1.124,
+      "continuous_lower_bound_mm": 1.073,
+      "closest_deg": -31.25
+    },
+    "knee": {
+      "sampled_mm": 1.128,
+      "continuous_lower_bound_mm": 0.871,
+      "closest_deg": -31.25
+    },
+    "mounts": [
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      },
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      }
+    ]
+  },
+  {
+    "leg": 3,
+    "stl_difference_mm3": 0.0002,
+    "hip": {
+      "sampled_mm": 1.124,
+      "continuous_lower_bound_mm": 1.073,
+      "closest_deg": -31.25
+    },
+    "knee": {
+      "sampled_mm": 1.128,
+      "continuous_lower_bound_mm": 0.871,
+      "closest_deg": -31.25
+    },
+    "mounts": [
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      },
+      {
+        "pilots": 4,
+        "blind_depth_mm": 3.0,
+        "purchase_mm": 2.4,
+        "tip_margin_mm": 0.6,
+        "case_insertion_mm": 42,
+        "assumed_connector_path_clearance_mm": 0.65
+      }
+    ]
+  }
+]

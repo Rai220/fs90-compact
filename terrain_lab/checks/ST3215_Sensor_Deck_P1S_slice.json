@@ -1,0 +1,78 @@
+{
+  "error_string": "Success.",
+  "export_time": 164,
+  "layer_height": 0.20000000298023224,
+  "plate_index": 0,
+  "prepare_time": 15,
+  "return_code": 0,
+  "sliced_plates": [
+    {
+      "feature_type_times": {
+        "Bottom surface": 314.5247802734375,
+        "Bridge": 408.193115234375,
+        "Custom": 362.6423034667969,
+        "Flush": 29.0,
+        "Gap infill": 45.42880630493164,
+        "Inner wall": 730.822998046875,
+        "Internal solid infill": 1221.8465576171875,
+        "Outer wall": 244.37762451171875,
+        "Sparse infill": 990.6256713867188,
+        "Top surface": 242.17111206054688,
+        "Travel": 256.8362731933594,
+        "Undefined": 241.45880126953125
+      },
+      "filament_change_times": 0,
+      "filaments": [
+        {
+          "filament_id": "GFL99",
+          "id": 1,
+          "main_used_g": 37.21086120605469,
+          "total_used_g": 37.21086120605469
+        }
+      ],
+      "generate_support_material_time": 17,
+      "id": 1,
+      "infill_time": 171,
+      "layer_filament_change": 0,
+      "main_predication": 4426.73876953125,
+      "make_perimeters_time": 65,
+      "obj_cached_cnt": 0,
+      "objects": [
+        {
+          "bbox": {
+            "depth": 54.0,
+            "height": 6.599999904632568,
+            "width": 216.0,
+            "x": 19.999990463256836,
+            "y": 101.0,
+            "z": -2.3162840534496354e-09
+          },
+          "id": 5,
+          "name": "ST3215_Sensor_Deck.stl",
+          "triangle_count": 7788
+        }
+      ],
+      "sliced_time": 444,
+      "sliced_time_with_cache": 184,
+      "total_predication": 4831.97314453125,
+      "triangle_count": 7788,
+      "warning_message": ""
+    }
+  ],
+  "sparse_infill_density": 30.0,
+  "upward_compatible_machine": [
+    "Bambu Lab P1P 0.4 nozzle",
+    "Bambu Lab X1 0.4 nozzle",
+    "Bambu Lab X1 Carbon 0.4 nozzle",
+    "Bambu Lab X1E 0.4 nozzle",
+    "Bambu Lab A1 0.4 nozzle",
+    "Bambu Lab H2D 0.4 nozzle",
+    "Bambu Lab H2D Pro 0.4 nozzle",
+    "Bambu Lab H2S 0.4 nozzle",
+    "Bambu Lab P2S 0.4 nozzle",
+    "Bambu Lab H2C 0.4 nozzle",
+    "Bambu Lab X2D 0.4 nozzle",
+    "Bambu Lab A2L 0.4 nozzle"
+  ],
+  "wall_loops": 5
+}

@@ -1,0 +1,4 @@
+lab/node_modules/
+controller/.pio/
+__pycache__/
+mechanics/Waveshare_12DOF.step

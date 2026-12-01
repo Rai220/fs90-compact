@@ -1,0 +1,80 @@
+{
+  "error_string": "Success.",
+  "export_time": 161,
+  "layer_height": 0.20000000298023224,
+  "plate_index": 0,
+  "prepare_time": 12,
+  "return_code": 0,
+  "sliced_plates": [
+    {
+      "feature_type_times": {
+        "Bottom surface": 3.240402936935425,
+        "Custom": 362.3302307128906,
+        "Flush": 29.0,
+        "Gap infill": 164.04949951171875,
+        "Inner wall": 1135.7359619140625,
+        "Internal solid infill": 9.673064231872559,
+        "Outer wall": 570.6170654296875,
+        "Overhang wall": 20.630693435668945,
+        "Sparse infill": 108.22615051269531,
+        "Support": 401.00592041015625,
+        "Support interface": 5.844488620758057,
+        "Top surface": 79.08505249023438,
+        "Travel": 678.381103515625,
+        "Undefined": 663.0440063476562
+      },
+      "filament_change_times": 0,
+      "filaments": [
+        {
+          "filament_id": "GFL99",
+          "id": 1,
+          "main_used_g": 20.418537139892578,
+          "total_used_g": 20.418537139892578
+        }
+      ],
+      "generate_support_material_time": 234,
+      "id": 1,
+      "infill_time": 16,
+      "layer_filament_change": 0,
+      "main_predication": 3147.42626953125,
+      "make_perimeters_time": 40,
+      "obj_cached_cnt": 0,
+      "objects": [
+        {
+          "bbox": {
+            "depth": 39.20000457763672,
+            "height": 41.39901351928711,
+            "width": 135.42999267578125,
+            "x": 60.285003662109375,
+            "y": 108.39998626708984,
+            "z": 4.110150442215854e-08
+          },
+          "id": 5,
+          "name": "ST3215_Thigh_Left.stl",
+          "triangle_count": 6732
+        }
+      ],
+      "sliced_time": 499,
+      "sliced_time_with_cache": 200,
+      "total_predication": 3552.388671875,
+      "triangle_count": 6732,
+      "warning_message": ""
+    }
+  ],
+  "sparse_infill_density": 30.0,
+  "upward_compatible_machine": [
+    "Bambu Lab P1P 0.4 nozzle",
+    "Bambu Lab X1 0.4 nozzle",
+    "Bambu Lab X1 Carbon 0.4 nozzle",
+    "Bambu Lab X1E 0.4 nozzle",
+    "Bambu Lab A1 0.4 nozzle",
+    "Bambu Lab H2D 0.4 nozzle",
+    "Bambu Lab H2D Pro 0.4 nozzle",
+    "Bambu Lab H2S 0.4 nozzle",
+    "Bambu Lab P2S 0.4 nozzle",
+    "Bambu Lab H2C 0.4 nozzle",
+    "Bambu Lab X2D 0.4 nozzle",
+    "Bambu Lab A2L 0.4 nozzle"
+  ],
+  "wall_loops": 5
+}

@@ -1,0 +1,27 @@
+{
+  "physical_trials": 0,
+  "normal_frames": 55,
+  "auto_frames": 37,
+  "auto_max_angle_error_deg": 0.0,
+  "stride_frames": 38,
+  "stride_max_angle_error_deg": 0.0,
+  "traverse_frames": 38,
+  "traverse_max_angle_error_deg": 0.0,
+  "crawl_max_angle_error_deg": 0.0,
+  "loss_frames": 90,
+  "loss_end": "radio heartbeat",
+  "partial_frames": 3,
+  "partial_total": 149,
+  "state_differences": 0,
+  "max_target_error_deg": 0.0,
+  "sha256": {
+    "checks/check_phone_http.py": "26ade94f2f9bdb1a887f70483c503e5d04ff496abc9c52b0cdd984f1b0fdaad7",
+    "checks/fixtures/phone_http.cpp": "3d82e9c2dcca8a929739e5358e320852b59cad9eff5735f9438329cac265b3c3",
+    "checks/fixtures/phone_sdk.h": "0c26ac67c94e28f5e7e3025a1aa15756cb95d7eaa011dca94b0702346639f59c",
+    "controller/data/phone.html": "9302f7266d936e6a039aac645ca05c24511d0e164fe142ea778fe5acebd42ee4",
+    "controller/src/main.cpp": "fecf68467c30cc1330c0c9d70f41714a1357387d6391150215f2a364e605e751",
+    "controller/src/RadioNet.cpp": "ef92ce8cd691f10a3974b0763d805438ec58fd83e453e1b2f124326c888e4e81",
+    "controller/include/RadioTrace.h": "14a02d7e20c96198cf225889ef0ac83fbf7f12a8e87ae0abcdb75c203e9aa0ad",
+    "lab/src/radio-trace.mjs": "34941cae3ae47a117df016749132b489b652098166dd385f8becfb0392d7faae"
+  }
+}

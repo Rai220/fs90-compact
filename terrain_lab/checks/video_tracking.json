@@ -1,0 +1,22 @@
+{
+  "physical_tests": 0,
+  "video_frames": 181,
+  "visible_accepted": 165,
+  "occluded_rejected": 16,
+  "other_rejected": 0,
+  "calibration_views": 34,
+  "rms_reprojection_px": 0.033187522303574475,
+  "focal_relative_error": 0.00032615215298226197,
+  "position_p95_mm": 1.2479045467099377,
+  "position_max_mm": 3.641890401854356,
+  "yaw_max_deg": 0.44213974557428326,
+  "hashes": {
+    "checks/indoor_trace.json": "ef9ca91e1e98c4f42271dacefd202c9a82e43e96646091b1147b3694dee6bd43",
+    "checks/video_example_trace.json": "455100595a3e32185f71bda84456920d7ae5da7cb7c5a8cd61b93a2acabbc11f",
+    "checks/video_example.json": "4dcad4f556b64aa6bf3ddeea70fe838b957309a142656aef8c464a93024b3cac",
+    "vision/track.py": "6d32208c992b71d40f2e8b5c598fbc917e2c3656282e32a8decc06fe1afc5531",
+    "vision/templates.py": "6bdca25e304605c43cfc3c09eda5b32ce6d5874bd3a4e42666c3ca1f223745c1",
+    "vision/camera_targets.pdf": "9015a85974b97705b417d331fa040dccc32226e4653ef4bc246a68fc06139e2a",
+    "checks/check_video.py": "aa360a916a2a1c6ed7c43cd987692a229df88c645758622df5a1d26966c33272"
+  }
+}

@@ -10,7 +10,33 @@ body{margin:0;background:var(--bg);color:var(--ink);font:14px 'Inter',-apple-sys
 @media(max-width:720px){.yaw{bottom:48px;right:13px}.pilot{grid-template-columns:minmax(128px,.82fr) minmax(170px,1.18fr);gap:8px;padding:12px 8px}.livegrid{grid-template-columns:minmax(41px,.83fr) 1fr 1fr;gap:4px}.livegrid>span{font-size:10px}.livecell{display:grid;gap:0;padding:1px 0 5px;font-size:10px}.livecell>span{font-size:9px}.padhead{display:block}.pilot h2{font-size:13px}.motionpad button{min-height:38px}.motionpad{margin-top:5px}.joints th,.joints td{font-size:10px}.tablewrap .joints th:first-child,.tablewrap .joints td:first-child{font-size:10px}}
 @media(max-width:355px){.pilot{grid-template-columns:1fr}.livecell{display:flex}.padbox{max-width:none}}
 .livecell{border:0;border-radius:2px;text-align:left}.livecell[aria-pressed=true]{outline:1px solid #71806a;outline-offset:2px}.livecell:hover{background:#354034}.livecell:focus-visible{outline:2px solid var(--lime)}
+
+.model-switch {
+  --border: #bac5b7; --surface: #e4e9df; --text: #314a3a;
+  --selected: #224f3e; --selected-text: #fff; --focus: #246745;
+  display: inline-flex; max-width: 100%; gap: 2px; padding: 3px; margin: 0 0 16px;
+  border: 1px solid var(--border); border-radius: 9px; background: var(--surface);
+}
+.model-switch[data-model="compact"] {
+  --border: #495244; --surface: #272e25; --text: #e2e8dc;
+  --selected: #d2ee87; --selected-text: #263218; --focus: #d2ee87;
+  margin: 18px 0 0;
+}
+.model-switch > * {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 6px;
+  min-width: 0; padding: 7px 11px; border-radius: 5px;
+  font: 650 14px/1.25 system-ui, sans-serif; color: var(--text); text-decoration: none;
+}
+.model-switch small { font: 500 11px/1.25 ui-monospace, monospace; color: inherit; white-space: nowrap; }
+.model-switch [aria-current] { color: var(--selected-text); background: var(--selected); }
+.model-switch a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.model-switch a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+@media (max-width: 460px) {
+  .model-switch { display: grid; grid-template-columns: 1fr 1fr; }
+  .model-switch > * { flex-direction: column; align-items: flex-start; gap: 3px; }
+}
 </style><body><main class="shell"><header class="top"><div class="brand"><span class="glyph"></span>FS90 Compact</div><div class="engine">Движок <b>MuJoCo 4.0.1</b></div></header>
+<nav class="model-switch" data-model="compact" aria-label="Модель робособаки"><span aria-current="page">Бюджетная <small>8 × FS90</small></span><a href="../terrain_lab/Terrain_Lab.html">Мощная <small>12 × ST3215</small></a></nav>
 <div class="intro"><div><h1>Полигон FS90 Compact</h1><p>Испытания походки на разных поверхностях</p></div><span class="mono">ESP32 &nbsp;/&nbsp; 8 приводов</span></div>
 <div class="layout"><section class="viewport" aria-label="Трёхмерный полигон"><div id="stage" class="stage" tabindex="0"><div class="hud"><span class="dot"></span><span id="state">Загрузка модели</span></div><div class="cameras" aria-label="Камера"><button data-cam="orbit" aria-pressed="true">Орбита</button><button data-cam="side" aria-pressed="false">Сбоку</button><button data-cam="top" aria-pressed="false">Сверху</button></div><div class="scale">Сетка 50 мм</div><div class="yaw" title="Суммарный поворот от старта. Плюс — влево">Поворот <b id="yaw">0°</b></div><div id="error" class="err" role="alert"></div></div>
 <div id="routeStatus" class="hint" hidden></div>

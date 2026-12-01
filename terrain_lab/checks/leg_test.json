@@ -1,0 +1,106 @@
+{
+  "physical_tests": 0,
+  "cli": {
+    "samples": 201,
+    "heartbeats": 36,
+    "maximum_gap_s": 0.122,
+    "transport": "pseudo-terminal"
+  },
+  "cases": {
+    "FL": {
+      "samples": 201,
+      "end": "OFF leg complete"
+    },
+    "FR": {
+      "samples": 201,
+      "end": "OFF leg complete"
+    },
+    "RL": {
+      "samples": 201,
+      "end": "OFF leg complete"
+    },
+    "RR": {
+      "samples": 201,
+      "end": "OFF leg complete"
+    },
+    "wrap": {
+      "samples": 201,
+      "end": "OFF leg complete"
+    },
+    "busy": {
+      "samples": 201,
+      "end": "OFF leg complete"
+    },
+    "pose": {
+      "samples": 0,
+      "end": "ERR leg pose id=10"
+    },
+    "absent": {
+      "samples": 0,
+      "end": "ERR leg feedback id=12"
+    },
+    "feedback": {
+      "samples": 3,
+      "end": "OFF leg feedback id=11"
+    },
+    "temperature": {
+      "samples": 3,
+      "end": "OFF leg temperature id=10"
+    },
+    "voltage": {
+      "samples": 3,
+      "end": "OFF leg voltage id=10"
+    },
+    "jam": {
+      "samples": 46,
+      "end": "OFF leg tracking id=12"
+    },
+    "jam_hip": {
+      "samples": 71,
+      "end": "OFF leg tracking id=11"
+    },
+    "jam_roll": {
+      "samples": 46,
+      "end": "OFF leg tracking id=10"
+    },
+    "heartbeat": {
+      "samples": 17,
+      "end": "OFF leg USB heartbeat"
+    },
+    "missed": {
+      "samples": 3,
+      "end": "OFF leg missed period"
+    },
+    "slow": {
+      "samples": 3,
+      "end": "OFF leg deadline after target"
+    },
+    "tx": {
+      "samples": 3,
+      "end": "OFF leg USB TX full"
+    },
+    "stop": {
+      "samples": 3,
+      "end": "OFF leg stop"
+    },
+    "enable": {
+      "samples": 0,
+      "end": "OFF leg enable id=11"
+    },
+    "pwm": {
+      "samples": 0,
+      "end": "OFF leg PWM id=10"
+    }
+  },
+  "sha256": {
+    "controller/include/LegTest.h": "5ccea42802893f86c6652e953af306314699a0d4e3c707fd79f8fd58e2b138d8",
+    "controller/include/TracePacket.h": "49f45ce0a4398905f95cb96baa212c514657e32fe28e0ef5b41e20bd9973ef4f",
+    "controller/src/main.cpp": "fecf68467c30cc1330c0c9d70f41714a1357387d6391150215f2a364e605e751",
+    "controller/leg.py": "7f3699e2881e36ad39eb0cf09f7c2f8152eeaaf9f3e944507003d21faf538dc5",
+    "controller/leg-policy.cpp": "d085b7d9c25ed080372cd1ded47699f2d9f267ef07b81068395093225fef6a6f",
+    "lab/leg-test.wasm": "616e9fdc861a14f00d3487bc5fa1264d166c65782e00b52c5d82a010ee9e221e",
+    "checks/leg_example.json": "52ec491ba509ee0898572dcef88c1382b382c7f056bd1380e6edbab22d61fc84",
+    "checks/fixtures/control_cycle.cpp": "4ea973e7db394d2046385ddee3fa38561fb4f140468425362d877b43359af6a8",
+    "checks/fixtures/ControlIOFixture.h": "80feeef21953010500d8990305affdba83d5621372eb4a5fbfa950471c1d31ca"
+  }
+}

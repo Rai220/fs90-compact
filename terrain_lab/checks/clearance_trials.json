@@ -1,0 +1,3956 @@
+{
+  "engine": "4.0.1",
+  "sha256": {
+    "before": "b0b803b9e58ef16bc646482bccb65fc31e77b18e5cca93878dc1d93ca230151b",
+    "current": "0e6d0ac8b6e52b525145a4be24bc6c88c6b1744789fad9de3c81daa4159a0773"
+  },
+  "runs": [
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73,
+        "height": 20,
+        "varied": false
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          2242,
+          2274,
+          2029,
+          1987
+        ],
+        "forward_mm": 2129,
+        "max_lateral_mm": 84,
+        "sill_cleared_s": 23.400000000000002,
+        "max_joint_limit_pct": 15.45,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.4,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 17.22,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          2225,
+          2216,
+          1963,
+          1988
+        ],
+        "forward_mm": 2109,
+        "max_lateral_mm": 89,
+        "sill_cleared_s": 23.900000000000002,
+        "max_joint_limit_pct": 15.13,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.4,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 23.68,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 223,
+        "height": 20,
+        "varied": false
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 20.1,
+          "error_deg": 24.513141632080078
+        },
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          1077,
+          1066,
+          846,
+          847
+        ],
+        "forward_mm": 965,
+        "max_lateral_mm": 106,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 20.5,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.26,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 19.52,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          2284,
+          2256,
+          2007,
+          2044
+        ],
+        "forward_mm": 2146,
+        "max_lateral_mm": 88,
+        "sill_cleared_s": 22.96,
+        "max_joint_limit_pct": 14.78,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.26,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22.400000000000002,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 401,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1103,
+        "final_foot_x_mm": [
+          2362,
+          2400,
+          2148,
+          2117
+        ],
+        "forward_mm": 2268,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": 21.64,
+        "max_joint_limit_pct": 13.83,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 11.200000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 15.24,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1103,
+        "final_foot_x_mm": [
+          2358,
+          2328,
+          2074,
+          2116
+        ],
+        "forward_mm": 2217,
+        "max_lateral_mm": 35,
+        "sill_cleared_s": 22.38,
+        "max_joint_limit_pct": 14.19,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 11.200000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 21.580000000000002,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 421,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 15.26,
+          "error_deg": 30.088272094726562
+        },
+        "finish_mm": 1087,
+        "final_foot_x_mm": [
+          870,
+          832,
+          653,
+          628
+        ],
+        "forward_mm": 775,
+        "max_lateral_mm": 76,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.48,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.4,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1087,
+        "final_foot_x_mm": [
+          2303,
+          2269,
+          2015,
+          2057
+        ],
+        "forward_mm": 2158,
+        "max_lateral_mm": 57,
+        "sill_cleared_s": 22.82,
+        "max_joint_limit_pct": 14.97,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.4,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22.240000000000002,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 443,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1092,
+        "final_foot_x_mm": [
+          2018,
+          2044,
+          1787,
+          1779
+        ],
+        "forward_mm": 1913,
+        "max_lateral_mm": 81,
+        "sill_cleared_s": 26.42,
+        "max_joint_limit_pct": 20.21,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9400000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 4.6000000000000005,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1092,
+        "final_foot_x_mm": [
+          2286,
+          2288,
+          2034,
+          2041
+        ],
+        "forward_mm": 2169,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": 22.56,
+        "max_joint_limit_pct": 14.53,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9400000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 3.96,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 461,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1075,
+        "final_foot_x_mm": [
+          2290,
+          2309,
+          2063,
+          2047
+        ],
+        "forward_mm": 2188,
+        "max_lateral_mm": 57,
+        "sill_cleared_s": 22.44,
+        "max_joint_limit_pct": 17.04,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 10.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 17.740000000000002,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1075,
+        "final_foot_x_mm": [
+          2261,
+          2254,
+          1998,
+          2019
+        ],
+        "forward_mm": 2140,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": 23,
+        "max_joint_limit_pct": 16.22,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 10.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 23.02,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 487,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1146,
+        "final_foot_x_mm": [
+          2407,
+          2435,
+          2180,
+          2166
+        ],
+        "forward_mm": 2309,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": 21.52,
+        "max_joint_limit_pct": 14.05,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 11.96,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 15.780000000000001,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1146,
+        "final_foot_x_mm": [
+          2361,
+          2348,
+          2100,
+          2112
+        ],
+        "forward_mm": 2243,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": 22.62,
+        "max_joint_limit_pct": 14.82,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 11.96,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 20.400000000000002,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 509,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1105,
+        "final_foot_x_mm": [
+          2062,
+          2068,
+          1831,
+          1805
+        ],
+        "forward_mm": 1948,
+        "max_lateral_mm": 94,
+        "sill_cleared_s": 26.240000000000002,
+        "max_joint_limit_pct": 15.68,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.74,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 16.2,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1105,
+        "final_foot_x_mm": [
+          2274,
+          2249,
+          1997,
+          2029
+        ],
+        "forward_mm": 2145,
+        "max_lateral_mm": 86,
+        "sill_cleared_s": 23.26,
+        "max_joint_limit_pct": 14.51,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.74,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 21.62,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 541,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 14.56,
+          "error_deg": 33.21796798706055
+        },
+        "finish_mm": 1167,
+        "final_foot_x_mm": [
+          934,
+          933,
+          695,
+          741
+        ],
+        "forward_mm": 843,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.03,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.14,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1167,
+        "final_foot_x_mm": [
+          2374,
+          2348,
+          2101,
+          2124
+        ],
+        "forward_mm": 2246,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": 22.78,
+        "max_joint_limit_pct": 15.1,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.040000000000001,
+            "state": 2,
+            "reason": 8
+          },
+          {
+            "time": 21.92,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 563,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 21.34,
+          "error_deg": 24.50191879272461
+        },
+        "finish_mm": 1125,
+        "final_foot_x_mm": [
+          831,
+          919,
+          630,
+          754
+        ],
+        "forward_mm": 789,
+        "max_lateral_mm": 83,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 22.04,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.82,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1125,
+        "final_foot_x_mm": [
+          2045,
+          2052,
+          1793,
+          1806
+        ],
+        "forward_mm": 1929,
+        "max_lateral_mm": 105,
+        "sill_cleared_s": 26.68,
+        "max_joint_limit_pct": 16.51,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.82,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 25.32,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 587,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1125,
+        "final_foot_x_mm": [
+          2314,
+          2344,
+          2093,
+          2068
+        ],
+        "forward_mm": 2212,
+        "max_lateral_mm": 56,
+        "sill_cleared_s": 22.68,
+        "max_joint_limit_pct": 16.72,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.120000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 17.26,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1125,
+        "final_foot_x_mm": [
+          2249,
+          2285,
+          2036,
+          1996
+        ],
+        "forward_mm": 2142,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": 23.7,
+        "max_joint_limit_pct": 15.74,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.120000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 18.400000000000002,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 613,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 16.18,
+          "error_deg": 25.802013397216797
+        },
+        "finish_mm": 1066,
+        "final_foot_x_mm": [
+          938,
+          899,
+          699,
+          679
+        ],
+        "forward_mm": 819,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 18.16,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 10.98,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1066,
+        "final_foot_x_mm": [
+          2306,
+          2288,
+          2036,
+          2076
+        ],
+        "forward_mm": 2182,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": 22.48,
+        "max_joint_limit_pct": 14.69,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 10.98,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 21.76,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 641,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1110,
+        "final_foot_x_mm": [
+          2379,
+          2379,
+          2125,
+          2134
+        ],
+        "forward_mm": 2261,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": 21.900000000000002,
+        "max_joint_limit_pct": 15.88,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.94,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 16.96,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1110,
+        "final_foot_x_mm": [
+          2278,
+          2286,
+          2038,
+          2027
+        ],
+        "forward_mm": 2165,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": 23.240000000000002,
+        "max_joint_limit_pct": 14.67,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 13.94,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 21.68,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 661,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 2.16,
+          "error_deg": 35.35718536376953
+        },
+        "finish_mm": 1140,
+        "final_foot_x_mm": [
+          182,
+          160,
+          -47,
+          -56
+        ],
+        "forward_mm": 85,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 34.44,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.98,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1140,
+        "final_foot_x_mm": [
+          2360,
+          2344,
+          2096,
+          2119
+        ],
+        "forward_mm": 2239,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": 22.44,
+        "max_joint_limit_pct": 16,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.98,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 4,
+            "state": 1,
+            "reason": 6
+          },
+          {
+            "time": 13.36,
+            "state": 2,
+            "reason": 8
+          },
+          {
+            "time": 21.76,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 701,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 14.72,
+          "error_deg": 32.59284591674805
+        },
+        "finish_mm": 1128,
+        "final_foot_x_mm": [
+          907,
+          917,
+          681,
+          711
+        ],
+        "forward_mm": 832,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.39,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.74,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1128,
+        "final_foot_x_mm": [
+          2270,
+          2252,
+          2006,
+          2039
+        ],
+        "forward_mm": 2147,
+        "max_lateral_mm": 72,
+        "sill_cleared_s": 23.52,
+        "max_joint_limit_pct": 16.16,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.74,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22.94,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 727,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1111,
+        "final_foot_x_mm": [
+          2090,
+          2101,
+          1871,
+          1826
+        ],
+        "forward_mm": 1982,
+        "max_lateral_mm": 121,
+        "sill_cleared_s": 25.740000000000002,
+        "max_joint_limit_pct": 17.06,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.48,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 15.74,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "боковой снос ≥ 230 мм",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": null,
+        "finish_mm": 1111,
+        "final_foot_x_mm": [
+          1209,
+          1159,
+          997,
+          906
+        ],
+        "forward_mm": 1070,
+        "max_lateral_mm": 286,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 19.3,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.48,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 34.92,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 751,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1112,
+        "final_foot_x_mm": [
+          2318,
+          2357,
+          2104,
+          2071
+        ],
+        "forward_mm": 2224,
+        "max_lateral_mm": 72,
+        "sill_cleared_s": 22.14,
+        "max_joint_limit_pct": 15.73,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 16.52,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1112,
+        "final_foot_x_mm": [
+          2343,
+          2372,
+          2118,
+          2102
+        ],
+        "forward_mm": 2244,
+        "max_lateral_mm": 76,
+        "sill_cleared_s": 22.1,
+        "max_joint_limit_pct": 14.48,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 15.92,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 773,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1167,
+        "final_foot_x_mm": [
+          2335,
+          2344,
+          2093,
+          2089
+        ],
+        "forward_mm": 2221,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": 23.22,
+        "max_joint_limit_pct": 16.49,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 14.540000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 17.56,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1167,
+        "final_foot_x_mm": [
+          2277,
+          2273,
+          2023,
+          2030
+        ],
+        "forward_mm": 2157,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": 24.060000000000002,
+        "max_joint_limit_pct": 14.36,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 14.540000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22.46,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 797,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1126,
+        "final_foot_x_mm": [
+          2265,
+          2229,
+          1976,
+          2016
+        ],
+        "forward_mm": 2127,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": 23.94,
+        "max_joint_limit_pct": 14.9,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1126,
+        "final_foot_x_mm": [
+          2265,
+          2229,
+          1976,
+          2016
+        ],
+        "forward_mm": 2127,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": 23.94,
+        "max_joint_limit_pct": 14.9,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 823,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1152,
+        "final_foot_x_mm": [
+          2177,
+          2143,
+          1888,
+          1930
+        ],
+        "forward_mm": 2040,
+        "max_lateral_mm": 78,
+        "sill_cleared_s": 25.740000000000002,
+        "max_joint_limit_pct": 16.23,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1152,
+        "final_foot_x_mm": [
+          2239,
+          2198,
+          1951,
+          1985
+        ],
+        "forward_mm": 2099,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": 24.54,
+        "max_joint_limit_pct": 14.64,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 853,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 14.08,
+          "error_deg": 44.74522018432617
+        },
+        "finish_mm": 1118,
+        "final_foot_x_mm": [
+          883,
+          901,
+          691,
+          658
+        ],
+        "forward_mm": 830,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 14.57,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.46,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1118,
+        "final_foot_x_mm": [
+          2291,
+          2260,
+          2003,
+          2047
+        ],
+        "forward_mm": 2153,
+        "max_lateral_mm": 56,
+        "sill_cleared_s": 23.36,
+        "max_joint_limit_pct": 15.7,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.46,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22.16,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 877,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 2.2,
+          "error_deg": 24.308917999267578
+        },
+        "finish_mm": 1128,
+        "final_foot_x_mm": [
+          192,
+          164,
+          -46,
+          -54
+        ],
+        "forward_mm": 72,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 35.09,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1128,
+        "final_foot_x_mm": [
+          2324,
+          2315,
+          2062,
+          2086
+        ],
+        "forward_mm": 2206,
+        "max_lateral_mm": 35,
+        "sill_cleared_s": 23,
+        "max_joint_limit_pct": 15.32,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 3.92,
+            "state": 1,
+            "reason": 6
+          },
+          {
+            "time": 13.1,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22.080000000000002,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 907,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1083,
+        "final_foot_x_mm": [
+          2362,
+          2354,
+          2107,
+          2110
+        ],
+        "forward_mm": 2240,
+        "max_lateral_mm": 56,
+        "sill_cleared_s": 21.84,
+        "max_joint_limit_pct": 14.55,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.4,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 15.42,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1083,
+        "final_foot_x_mm": [
+          2358,
+          2323,
+          2080,
+          2103
+        ],
+        "forward_mm": 2222,
+        "max_lateral_mm": 59,
+        "sill_cleared_s": 22.02,
+        "max_joint_limit_pct": 15.11,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.4,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 21.56,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 929,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1127,
+        "final_foot_x_mm": [
+          2336,
+          2371,
+          2122,
+          2082
+        ],
+        "forward_mm": 2235,
+        "max_lateral_mm": 67,
+        "sill_cleared_s": 22.46,
+        "max_joint_limit_pct": 15.29,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.44,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 16.32,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": null,
+        "finish_mm": 1127,
+        "final_foot_x_mm": [
+          957,
+          1145,
+          851,
+          979
+        ],
+        "forward_mm": 990,
+        "max_lateral_mm": 188,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 23.32,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.44,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 953,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 12.780000000000001,
+          "error_deg": 39.2081413269043
+        },
+        "finish_mm": 1081,
+        "final_foot_x_mm": [
+          876,
+          792,
+          702,
+          613
+        ],
+        "forward_mm": 793,
+        "max_lateral_mm": 62,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.51,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 11.02,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1081,
+        "final_foot_x_mm": [
+          2324,
+          2316,
+          2058,
+          2103
+        ],
+        "forward_mm": 2209,
+        "max_lateral_mm": 96,
+        "sill_cleared_s": 21.86,
+        "max_joint_limit_pct": 16.81,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 11.02,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 977,
+        "height": 20,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1137,
+        "final_foot_x_mm": [
+          2345,
+          2307,
+          2057,
+          2095
+        ],
+        "forward_mm": 2201,
+        "max_lateral_mm": 71,
+        "sill_cleared_s": 22.86,
+        "max_joint_limit_pct": 14.08,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1137,
+        "final_foot_x_mm": [
+          2345,
+          2307,
+          2057,
+          2095
+        ],
+        "forward_mm": 2201,
+        "max_lateral_mm": 71,
+        "sill_cleared_s": 22.86,
+        "max_joint_limit_pct": 14.08,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 401,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 2.82,
+          "error_deg": 29.21918487548828
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          218,
+          225,
+          0,
+          -2
+        ],
+        "forward_mm": 124,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 26.52,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 1.02,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2403,
+          2439,
+          2190,
+          2151
+        ],
+        "forward_mm": 2293,
+        "max_lateral_mm": 34,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 16.71,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 1.02,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.92,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 421,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 3.56,
+          "error_deg": 28.19009017944336
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          325,
+          300,
+          81,
+          93
+        ],
+        "forward_mm": 206,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 29.83,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2426,
+          2460,
+          2214,
+          2171
+        ],
+        "forward_mm": 2321,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.42,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.38,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 443,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2469,
+          2440,
+          2193,
+          2229
+        ],
+        "forward_mm": 2333,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.82,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 6.5600000000000005,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2426,
+          2436,
+          2206,
+          2175
+        ],
+        "forward_mm": 2320,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.63,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 12.200000000000001,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 461,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 2.7800000000000002,
+          "error_deg": 35.232177734375
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          220,
+          213,
+          -6,
+          1
+        ],
+        "forward_mm": 142,
+        "max_lateral_mm": 34,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 25.83,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2506,
+          2542,
+          2292,
+          2253
+        ],
+        "forward_mm": 2405,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.91,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.120000000000001,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 487,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 2.86,
+          "error_deg": 35.79283905029297
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          231,
+          252,
+          22,
+          18
+        ],
+        "forward_mm": 153,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 27.2,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2371,
+          2396,
+          2159,
+          2120
+        ],
+        "forward_mm": 2261,
+        "max_lateral_mm": 66,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 18.08,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.38,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 509,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2415,
+          2408,
+          2155,
+          2181
+        ],
+        "forward_mm": 2301,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 18.45,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 7.66,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2409,
+          2443,
+          2196,
+          2154
+        ],
+        "forward_mm": 2299,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 16.49,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.72,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 541,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 3.58,
+          "error_deg": 24.77004623413086
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          293,
+          272,
+          45,
+          67
+        ],
+        "forward_mm": 174,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 33.85,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9400000000000001,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2395,
+          2427,
+          2177,
+          2148
+        ],
+        "forward_mm": 2294,
+        "max_lateral_mm": 29,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 16.64,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9400000000000001,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 9.68,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 563,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 2.86,
+          "error_deg": 33.362144470214844
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          214,
+          240,
+          4,
+          5
+        ],
+        "forward_mm": 134,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 25.73,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2311,
+          2347,
+          2099,
+          2059
+        ],
+        "forward_mm": 2200,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.61,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.94,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 587,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 2.84,
+          "error_deg": 26.548851013183594
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          220,
+          244,
+          -2,
+          13
+        ],
+        "forward_mm": 129,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 28.03,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2540,
+          2558,
+          2328,
+          2288
+        ],
+        "forward_mm": 2431,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 16.72,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.64,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 613,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 3.54,
+          "error_deg": 34.093849182128906
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          268,
+          269,
+          36,
+          69
+        ],
+        "forward_mm": 174,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 31.69,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2359,
+          2365,
+          2126,
+          2103
+        ],
+        "forward_mm": 2248,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.45,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 12.84,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 641,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 4.84,
+          "error_deg": 31.48995590209961
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          262,
+          266,
+          38,
+          53
+        ],
+        "forward_mm": 173,
+        "max_lateral_mm": 56,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 33.35,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2474,
+          2497,
+          2262,
+          2223
+        ],
+        "forward_mm": 2364,
+        "max_lateral_mm": 31,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 14.92,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.46,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 661,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2486,
+          2465,
+          2213,
+          2254
+        ],
+        "forward_mm": 2356,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 18.66,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 6.58,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2444,
+          2456,
+          2231,
+          2194
+        ],
+        "forward_mm": 2339,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.97,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.8,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 701,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 3.58,
+          "error_deg": 38.89332962036133
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          304,
+          285,
+          60,
+          96
+        ],
+        "forward_mm": 201,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 28.66,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2463,
+          2474,
+          2249,
+          2209
+        ],
+        "forward_mm": 2355,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.37,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.8,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 727,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 4.22,
+          "error_deg": 26.507450103759766
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          267,
+          311,
+          53,
+          66
+        ],
+        "forward_mm": 181,
+        "max_lateral_mm": 48,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 28.44,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2368,
+          2381,
+          2140,
+          2120
+        ],
+        "forward_mm": 2263,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 18.78,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 12.58,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 751,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 2.86,
+          "error_deg": 37.53828430175781
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          217,
+          231,
+          11,
+          0
+        ],
+        "forward_mm": 138,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 27.27,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2443,
+          2476,
+          2228,
+          2192
+        ],
+        "forward_mm": 2342,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 16.25,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 9.84,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 773,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 4.86,
+          "error_deg": 36.58479309082031
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          387,
+          383,
+          158,
+          177
+        ],
+        "forward_mm": 305,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 27.94,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2442,
+          2479,
+          2229,
+          2191
+        ],
+        "forward_mm": 2332,
+        "max_lateral_mm": 48,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.2,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.76,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 797,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 3.48,
+          "error_deg": 42.58021545410156
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          214,
+          221,
+          0,
+          7
+        ],
+        "forward_mm": 151,
+        "max_lateral_mm": 48,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 32.99,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2347,
+          2381,
+          2135,
+          2094
+        ],
+        "forward_mm": 2235,
+        "max_lateral_mm": 31,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.58,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.06,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 823,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 3.52,
+          "error_deg": 33.07914733886719
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          266,
+          274,
+          41,
+          69
+        ],
+        "forward_mm": 180,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 33.3,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2450,
+          2483,
+          2238,
+          2196
+        ],
+        "forward_mm": 2338,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.84,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.08,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 853,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 3.48,
+          "error_deg": 37.748497009277344
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          241,
+          246,
+          23,
+          29
+        ],
+        "forward_mm": 162,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 30.8,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2368,
+          2402,
+          2155,
+          2114
+        ],
+        "forward_mm": 2260,
+        "max_lateral_mm": 32,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 18.26,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.66,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 877,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 6.12,
+          "error_deg": 45.892578125
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          392,
+          385,
+          179,
+          152
+        ],
+        "forward_mm": 324,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 32.88,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2360,
+          2328,
+          2083,
+          2108
+        ],
+        "forward_mm": 2226,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 18.51,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 14.44,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 907,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 6.28,
+          "error_deg": 33.5663948059082
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          472,
+          444,
+          219,
+          252
+        ],
+        "forward_mm": 353,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 28.44,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2472,
+          2508,
+          2259,
+          2220
+        ],
+        "forward_mm": 2362,
+        "max_lateral_mm": 34,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.63,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 10.74,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 929,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 8.94,
+          "error_deg": 33.169952392578125
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          536,
+          535,
+          299,
+          336
+        ],
+        "forward_mm": 438,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 30.38,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 8.620000000000001,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2463,
+          2498,
+          2247,
+          2216
+        ],
+        "forward_mm": 2363,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 16.07,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 9.76,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 953,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2447,
+          2409,
+          2159,
+          2196
+        ],
+        "forward_mm": 2299,
+        "max_lateral_mm": 66,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 19.06,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 5.98,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2341,
+          2361,
+          2130,
+          2088
+        ],
+        "forward_mm": 2231,
+        "max_lateral_mm": 31,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 17.63,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.52,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 977,
+        "height": 16,
+        "varied": true
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 4.18,
+          "error_deg": 27.792320251464844
+        },
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          291,
+          324,
+          71,
+          90
+        ],
+        "forward_mm": 202,
+        "max_lateral_mm": 48,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 31.05,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1102,
+        "final_foot_x_mm": [
+          2346,
+          2363,
+          2134,
+          2094
+        ],
+        "forward_mm": 2237,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 19.17,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 11.540000000000001,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    }
+  ],
+  "previous_frame_regression": [
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73,
+        "height": 20,
+        "varied": false,
+        "mass": 1.3
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 2.2,
+          "error_deg": 34.29094696044922
+        },
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          183,
+          164,
+          -52,
+          -42
+        ],
+        "forward_mm": 83,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 34.55,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          2199,
+          2226,
+          1978,
+          1951
+        ],
+        "forward_mm": 2095,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": 23.84,
+        "max_joint_limit_pct": 13.47,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 0.9,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 3.92,
+            "state": 1,
+            "reason": 6
+          },
+          {
+            "time": 12.14,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 22.48,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 223,
+        "height": 20,
+        "varied": false,
+        "mass": 1.3
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 1,
+          "time_s": 21.54,
+          "error_deg": 26.497953414916992
+        },
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          978,
+          1091,
+          790,
+          880
+        ],
+        "forward_mm": 959,
+        "max_lateral_mm": 89,
+        "sill_cleared_s": null,
+        "max_joint_limit_pct": 15.48,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.96,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 17.8,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "finish_mm": 1095,
+        "final_foot_x_mm": [
+          2210,
+          2193,
+          1946,
+          1969
+        ],
+        "forward_mm": 2089,
+        "max_lateral_mm": 74,
+        "sill_cleared_s": 24.28,
+        "max_joint_limit_pct": 13.47,
+        "events": [
+          {
+            "time": 0,
+            "state": 1,
+            "reason": 0
+          },
+          {
+            "time": 12.96,
+            "state": 2,
+            "reason": 1
+          },
+          {
+            "time": 23.64,
+            "state": 1,
+            "reason": 6
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "physical_tests": 0,
+  "sha256": {
+    "mechanics/assembly.glb": "b88208e2114865d2804b81c69c78b18dae9d46cac2229f750e0b3d4cd2882e10",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "checks/contact_loads.json": "bf1dea0d699384879560c9242f376e735a2b18dc538c0c73998df49008dbcf9f"
+  },
+  "sphere_radius_mm": 7,
+  "ring_major_mm": 6.1,
+  "ring_tube_mm": 1,
+  "leg_shapes": {
+    "fl": {
+      "points": 1440,
+      "center_offset_mm": [
+        -1.2108419724654595e-06,
+        -0.006774776890310363,
+        0.0009789650760438917
+      ],
+      "axis": [
+        3.2806443125240444e-09,
+        -0.9897387559700119,
+        0.14288875019025568
+      ]
+    },
+    "fr": {
+      "points": 1440,
+      "center_offset_mm": [
+        -1.2108423703693916e-06,
+        0.006774776895511536,
+        0.0009789650754044033
+      ],
+      "axis": [
+        3.2806443340449848e-09,
+        0.9897387559700122,
+        0.14288875019025593
+      ]
+    },
+    "rl": {
+      "points": 1440,
+      "center_offset_mm": [
+        -1.210838007636994e-06,
+        -0.006774776891774081,
+        0.0009789650725480215
+      ],
+      "axis": [
+        3.2806443125240444e-09,
+        -0.9897387559700119,
+        0.14288875019025568
+      ]
+    },
+    "rr": {
+      "points": 1440,
+      "center_offset_mm": [
+        -1.2108499731766642e-06,
+        0.006774776892328305,
+        0.0009789650798097682
+      ],
+      "axis": [
+        3.2806443340449848e-09,
+        0.9897387559700122,
+        0.14288875019025593
+      ]
+    }
+  },
+  "trials": [
+    {
+      "seed": 52237,
+      "knee_cadence": false,
+      "directions": 190,
+      "ring_minus_sphere_support_mm": [
+        -0.6807448649050789,
+        -0.4063863393692637
+      ],
+      "max_angle_out_of_ring_plane_deg": 29.242798851256648,
+      "maximum_cad_tessellation_error_mm": 0.014682231119054201
+    },
+    {
+      "seed": 67111,
+      "knee_cadence": true,
+      "directions": 189,
+      "ring_minus_sphere_support_mm": [
+        -0.9652054168163442,
+        -0.7809898927811636
+      ],
+      "max_angle_out_of_ring_plane_deg": 34.30909087715809,
+      "maximum_cad_tessellation_error_mm": 0.008609860123721447
+    },
+    {
+      "seed": 67157,
+      "knee_cadence": true,
+      "directions": 337,
+      "ring_minus_sphere_support_mm": [
+        -1.2261392834070843,
+        0.0953415047337236
+      ],
+      "max_angle_out_of_ring_plane_deg": 38.43647465892892,
+      "maximum_cad_tessellation_error_mm": 0.01656070671981258
+    }
+  ]
+}

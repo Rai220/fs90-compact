@@ -1,0 +1,29 @@
+{
+  "physical_tests": 0,
+  "ring_frames": 128,
+  "record_limit": 9000,
+  "captures": [
+    {
+      "mode": "phone_capture",
+      "frames": 63,
+      "fields_equal_usb": true
+    },
+    {
+      "mode": "phone_capture_knee",
+      "frames": 63,
+      "fields_equal_usb": true
+    }
+  ],
+  "sha256": {
+    "controller/src/main.cpp": "fecf68467c30cc1330c0c9d70f41714a1357387d6391150215f2a364e605e751",
+    "controller/src/RadioNet.cpp": "ef92ce8cd691f10a3974b0763d805438ec58fd83e453e1b2f124326c888e4e81",
+    "controller/include/RadioControl.h": "d4b845327b277c8d76197df59e376e21fadd65f51474c141a85b4136858879ee",
+    "controller/include/RadioTrace.h": "14a02d7e20c96198cf225889ef0ac83fbf7f12a8e87ae0abcdb75c203e9aa0ad",
+    "controller/data/phone.html": "9302f7266d936e6a039aac645ca05c24511d0e164fe142ea778fe5acebd42ee4",
+    "lab/radio.wasm": "11b0ec27cedcbc0b5265ffa0246171138f9fe0453351a222285d95093f1faf2b",
+    "lab/src/phone-lab.mjs": "1d6000ee5633fa398d53e4800cd3f8f15ccf973d07e5efb8bdcc8ecad8a901e4",
+    "lab/src/radio-trace.mjs": "34941cae3ae47a117df016749132b489b652098166dd385f8becfb0392d7faae",
+    "checks/fixtures/radio_cases.h": "d4fc58cecd86e89968e2b32112109f735eb101392bba0a2d86e67484daca68ab",
+    "checks/phone_example.json": "348ea8c414abcf3a2a4288a0820fc6b2b93955e72448f262cf67c28122a167ce"
+  }
+}

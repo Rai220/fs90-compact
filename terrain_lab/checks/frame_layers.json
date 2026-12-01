@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Frame_Test",
+    "gauge_sections": 90,
+    "minimum_screw_gauge_margin_mm": 0.249,
+    "nut_track_sections": 40,
+    "minimum_nut_track_margin_mm": 0.125,
+    "pocket_roof_sections": 4,
+    "nut_shoulder_sections": 12,
+    "minimum_modeled_bearing_fill_pct": 99.7,
+    "scope": "extrusion centreline and commanded width at sampled layers; excludes real bridge sag and polymer shrinkage"
+  },
+  {
+    "name": "Centre_Frame",
+    "gauge_sections": 360,
+    "minimum_screw_gauge_margin_mm": 0.249,
+    "nut_track_sections": 160,
+    "minimum_nut_track_margin_mm": 0.125,
+    "pocket_roof_sections": 16,
+    "nut_shoulder_sections": 48,
+    "minimum_modeled_bearing_fill_pct": 99.8,
+    "scope": "extrusion centreline and commanded width at sampled layers; excludes real bridge sag and polymer shrinkage"
+  }
+]

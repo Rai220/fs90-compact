@@ -1,0 +1,794 @@
+{
+  "physical_tests": 0,
+  "engine": "4.0.1",
+  "hashes": {
+    "power-trials.mjs": "82aac47968bbc4a6a5015fc4933c4087d921cd357efc89999607694325d98cf1",
+    "src/power.mjs": "60062ffe5eb8b50f0c8e68157427d29214f466f886493868fc1bb0693c921e07",
+    "src/power-run.mjs": "c335c3b3c9af5c0f2151fa89616c5dffaf0abfbd4142290ae9b703537297fd74",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "arm-start.wasm": "2dc7b4fb3028252843c6cc82c5b815e96b961251b641ef27af246b45c84c2fda",
+    "../checks/supply_example.json": "3d7c1322dc8e1dede8f46c7fddb97a97af604e53ba96e3e913edd9b4bd857d30"
+  },
+  "meter_fixture": {
+    "seconds": 3,
+    "span": 6,
+    "gaps": 1,
+    "maxDt": 3,
+    "peak": 2,
+    "minV": 12,
+    "peakW": 24,
+    "drawMah": 1.25,
+    "returnMah": 0.1388888888888889,
+    "drawWh": 0.015,
+    "returnWh": 0.0016666666666666668,
+    "netA": 1.3333333333333333
+  },
+  "rails": {
+    "legs": [
+      {
+        "v": 10.3,
+        "id": 1,
+        "t": 0
+      },
+      {
+        "v": 10.6,
+        "id": 4,
+        "t": 0
+      },
+      {
+        "v": 10.9,
+        "id": 7,
+        "t": 0
+      },
+      {
+        "v": 11.2,
+        "id": 10,
+        "t": 0
+      }
+    ],
+    "spread": {
+      "range": 1.0999999999999996,
+      "t": 0
+    }
+  },
+  "cutoff": {
+    "id": 1,
+    "v": 9.5,
+    "t": 0.901007
+  },
+  "cases": [
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "683f329163b5488c3dc0421fc647d0dc3da0c228a4e00300237bfba83df6f8f3",
+      "seconds": 35.980000000000004,
+      "forward_mm": 1908,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 28.893581895918988,
+        "negative_j": 19.745017631559424,
+        "positive_mean_w": 0.8030456335719562,
+        "positive_peak_w": 17.752176136457603
+      },
+      "power_20ms": {
+        "positive_j": 19.34866146348012,
+        "negative_j": 17.916578416852126,
+        "positive_mean_w": 0.5377615748604814,
+        "positive_peak_w": 3.8062400157570493
+      },
+      "max_torque_nm": 0.7000000000000001,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "683f329163b5488c3dc0421fc647d0dc3da0c228a4e00300237bfba83df6f8f3",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2042,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 26.830021332850635,
+        "negative_j": 18.100518035876284,
+        "positive_mean_w": 0.7456926440480999,
+        "positive_peak_w": 20.026718902676272
+      },
+      "power_20ms": {
+        "positive_j": 16.509696959420147,
+        "negative_j": 16.460119675551613,
+        "positive_mean_w": 0.45885761421401183,
+        "positive_peak_w": 3.154981799165794
+      },
+      "max_torque_nm": 0.74,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "683f329163b5488c3dc0421fc647d0dc3da0c228a4e00300237bfba83df6f8f3",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2058,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 31.927370981990993,
+        "negative_j": 18.96307095586972,
+        "positive_mean_w": 0.8873643963866312,
+        "positive_peak_w": 22.45501109634534
+      },
+      "power_20ms": {
+        "positive_j": 17.78266493662751,
+        "negative_j": 20.4572995825996,
+        "positive_mean_w": 0.4942374912903698,
+        "positive_peak_w": 3.749682102827713
+      },
+      "max_torque_nm": 0.78,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "voltage": 10.5,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "b378cef978b0395ecf6e4f9f1bf092a55c6051de9fdff63953c17a1a1152fc9c",
+      "seconds": 23.26,
+      "forward_mm": 1248,
+      "passed": false,
+      "cutout": {
+        "reason": "tracking",
+        "joint": 2,
+        "time_s": 23.268,
+        "error_deg": 29.223876953125
+      },
+      "power_2ms": {
+        "positive_j": 19.742983930107563,
+        "negative_j": 14.212198588055513,
+        "positive_mean_w": 0.8487955257999812,
+        "positive_peak_w": 17.878662159170435
+      },
+      "power_20ms": {
+        "positive_j": 12.756765519788614,
+        "negative_j": 12.731836602196458,
+        "positive_mean_w": 0.5484421977553144,
+        "positive_peak_w": 3.8824306576469385
+      },
+      "max_torque_nm": 0.7000000000000001,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "b378cef978b0395ecf6e4f9f1bf092a55c6051de9fdff63953c17a1a1152fc9c",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2227,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 27.832366082331028,
+        "negative_j": 19.2126956234519,
+        "positive_mean_w": 0.773551030637327,
+        "positive_peak_w": 20.0780975826469
+      },
+      "power_20ms": {
+        "positive_j": 17.34664467048314,
+        "negative_j": 17.323026666169515,
+        "positive_mean_w": 0.4821190847827443,
+        "positive_peak_w": 3.817977718942703
+      },
+      "max_torque_nm": 0.74,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "b378cef978b0395ecf6e4f9f1bf092a55c6051de9fdff63953c17a1a1152fc9c",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2172,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 29.21588154549697,
+        "negative_j": 18.85326117570862,
+        "positive_mean_w": 0.8120033781405493,
+        "positive_peak_w": 22.509166089688218
+      },
+      "power_20ms": {
+        "positive_j": 17.62795768202282,
+        "negative_j": 18.80730093961667,
+        "positive_mean_w": 0.4899376787666153,
+        "positive_peak_w": 3.4865986027412386
+      },
+      "max_torque_nm": 0.78,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "a2c41e6698d45f130fd2fdc8e5ddac1a6332b15287d65f0ba5f75dc0d0529664",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2389,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 29.29238585260339,
+        "negative_j": 21.308341445835943,
+        "positive_mean_w": 0.8141296790606833,
+        "positive_peak_w": 19.299742651653162
+      },
+      "power_20ms": {
+        "positive_j": 17.9073110009348,
+        "negative_j": 18.159698528875154,
+        "positive_mean_w": 0.4977018065851806,
+        "positive_peak_w": 3.100154397825344
+      },
+      "max_torque_nm": 0.7000000000000001,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "a2c41e6698d45f130fd2fdc8e5ddac1a6332b15287d65f0ba5f75dc0d0529664",
+      "seconds": 10.120000000000001,
+      "forward_mm": 625,
+      "passed": false,
+      "cutout": {
+        "reason": "tracking",
+        "joint": 5,
+        "time_s": 10.128,
+        "error_deg": 40.669227600097656
+      },
+      "power_2ms": {
+        "positive_j": 10.66748656122283,
+        "negative_j": 7.957112323957656,
+        "positive_mean_w": 1.0540994625714257,
+        "positive_peak_w": 20.030837104617216
+      },
+      "power_20ms": {
+        "positive_j": 4.807777337633239,
+        "negative_j": 5.9386137351596355,
+        "positive_mean_w": 0.47507681201909474,
+        "positive_peak_w": 2.6726919481349665
+      },
+      "max_torque_nm": 0.74,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "a2c41e6698d45f130fd2fdc8e5ddac1a6332b15287d65f0ba5f75dc0d0529664",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2339,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 36.559146629638825,
+        "negative_j": 20.718088701029938,
+        "positive_mean_w": 1.0160963487948533,
+        "positive_peak_w": 22.459352010655568
+      },
+      "power_20ms": {
+        "positive_j": 18.463885674047727,
+        "negative_j": 24.35954217458888,
+        "positive_mean_w": 0.5131708080613598,
+        "positive_peak_w": 4.045962371689257
+      },
+      "max_torque_nm": 0.78,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "voltage": 10.5,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "38d9edec2243616326ff3999579099d4cbc605b508ea6dcf3614a39b07f023b3",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2583,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 28.454913975095508,
+        "negative_j": 21.101973953534426,
+        "positive_mean_w": 0.7908536402194415,
+        "positive_peak_w": 19.30257187656023
+      },
+      "power_20ms": {
+        "positive_j": 17.750485777475507,
+        "negative_j": 17.69145030927534,
+        "positive_mean_w": 0.4933431288903698,
+        "positive_peak_w": 3.233446177204794
+      },
+      "max_torque_nm": 0.7000000000000001,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "38d9edec2243616326ff3999579099d4cbc605b508ea6dcf3614a39b07f023b3",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2511,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 29.597371155413757,
+        "negative_j": 21.376443989482173,
+        "positive_mean_w": 0.8226062022071639,
+        "positive_peak_w": 20.08611573358561
+      },
+      "power_20ms": {
+        "positive_j": 17.591590703630803,
+        "negative_j": 17.830479151205573,
+        "positive_mean_w": 0.48892692339162874,
+        "positive_peak_w": 3.4304114770258365
+      },
+      "max_torque_nm": 0.74,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "38d9edec2243616326ff3999579099d4cbc605b508ea6dcf3614a39b07f023b3",
+      "seconds": 35.980000000000004,
+      "forward_mm": 2499,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 35.384108556458344,
+        "negative_j": 21.49577537889402,
+        "positive_mean_w": 0.9834382589343619,
+        "positive_peak_w": 22.5176176574379
+      },
+      "power_20ms": {
+        "positive_j": 18.407924860393408,
+        "negative_j": 24.12637593324158,
+        "positive_mean_w": 0.5116154769425627,
+        "positive_peak_w": 4.78056459601313
+      },
+      "max_torque_nm": 0.78,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "seed": 81017,
+        "height": -12,
+        "voltage": 10.5,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "79d40c70cbb9f89e57fbfa1b2bb14a62e2a686e5797f6676806165a18eb827d2",
+      "seconds": 17.98,
+      "forward_mm": 888,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 8.87818507077914,
+        "negative_j": 5.483395112498259,
+        "positive_mean_w": 0.49378114965401215,
+        "positive_peak_w": 17.8106706967909
+      },
+      "power_20ms": {
+        "positive_j": 6.08125775446689,
+        "negative_j": 5.482820894599005,
+        "positive_mean_w": 0.33822345686690153,
+        "positive_peak_w": 3.102955930052878
+      },
+      "max_torque_nm": 0.7000000000000001,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "seed": 81017,
+        "height": -12,
+        "voltage": 11.1,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "79d40c70cbb9f89e57fbfa1b2bb14a62e2a686e5797f6676806165a18eb827d2",
+      "seconds": 17.98,
+      "forward_mm": 906,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 8.673133029983415,
+        "negative_j": 5.473641622595618,
+        "positive_mean_w": 0.4823766979968529,
+        "positive_peak_w": 20.105176048489888
+      },
+      "power_20ms": {
+        "positive_j": 6.048187124639967,
+        "negative_j": 5.35785990669409,
+        "positive_mean_w": 0.33638415598665,
+        "positive_peak_w": 3.4424062392573482
+      },
+      "max_torque_nm": 0.74,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "seed": 81017,
+        "height": -12,
+        "voltage": 11.7,
+        "footProfile": "sphere",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "79d40c70cbb9f89e57fbfa1b2bb14a62e2a686e5797f6676806165a18eb827d2",
+      "seconds": 17.98,
+      "forward_mm": 880,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 8.812710385289218,
+        "negative_j": 5.387258722458517,
+        "positive_mean_w": 0.49013962098382746,
+        "positive_peak_w": 22.537708723481177
+      },
+      "power_20ms": {
+        "positive_j": 6.038288008682479,
+        "negative_j": 5.2829190151660885,
+        "positive_mean_w": 0.33583359336387536,
+        "positive_peak_w": 3.1387117645654894
+      },
+      "max_torque_nm": 0.78,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "seed": 81017,
+        "height": -12,
+        "voltage": 10.5,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "4bfa125b043b07f0c033257f9e28f8a6b3ebcaac1de975f872bef6dc0042d77b",
+      "seconds": 17.98,
+      "forward_mm": 974,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 8.755952250903745,
+        "negative_j": 5.898397708584066,
+        "positive_mean_w": 0.48698288380999694,
+        "positive_peak_w": 17.734456010942296
+      },
+      "power_20ms": {
+        "positive_j": 6.2835164644424575,
+        "negative_j": 5.660720333420203,
+        "positive_mean_w": 0.3494725508588686,
+        "positive_peak_w": 3.0651577140833957
+      },
+      "max_torque_nm": 0.7000000000000001,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "seed": 81017,
+        "height": -12,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "4bfa125b043b07f0c033257f9e28f8a6b3ebcaac1de975f872bef6dc0042d77b",
+      "seconds": 17.98,
+      "forward_mm": 952,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 8.464124564688781,
+        "negative_j": 5.5144610428397955,
+        "positive_mean_w": 0.470752200483247,
+        "positive_peak_w": 20.016460195082615
+      },
+      "power_20ms": {
+        "positive_j": 5.967960055369439,
+        "negative_j": 5.25093668366002,
+        "positive_mean_w": 0.331922138785842,
+        "positive_peak_w": 3.0879061190823904
+      },
+      "max_torque_nm": 0.74,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "seed": 81017,
+        "height": -12,
+        "voltage": 11.7,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": false,
+      "start_sha256": "4bfa125b043b07f0c033257f9e28f8a6b3ebcaac1de975f872bef6dc0042d77b",
+      "seconds": 17.98,
+      "forward_mm": 946,
+      "passed": true,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 8.429649711487318,
+        "negative_j": 5.466323058546994,
+        "positive_mean_w": 0.46883480041642484,
+        "positive_peak_w": 22.444198759518677
+      },
+      "power_20ms": {
+        "positive_j": 5.938843859368803,
+        "negative_j": 5.1803441911683565,
+        "positive_mean_w": 0.33030277304609584,
+        "positive_peak_w": 3.395365722797761
+      },
+      "max_torque_nm": 0.78,
+      "holding_peak_after_2s_nm": 0
+    },
+    {
+      "config": {
+        "mode": "flat",
+        "seed": 42,
+        "height": 0,
+        "voltage": 11.1,
+        "footProfile": "ring",
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "mass": 1.3490778524131664,
+        "varied": true,
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "scanMs": 5
+      },
+      "stationary": true,
+      "start_sha256": "52c3681930b71a12a908b4514f83faf7ce32ff7a4a0b513f1a5a113c68abc1cb",
+      "seconds": 5.98,
+      "forward_mm": 80,
+      "passed": null,
+      "cutout": null,
+      "power_2ms": {
+        "positive_j": 0.4839180386560693,
+        "negative_j": 0.7193760650162239,
+        "positive_mean_w": 0.08092274893914202,
+        "positive_peak_w": 20.078097582646937
+      },
+      "power_20ms": {
+        "positive_j": 0.42586716130555424,
+        "negative_j": 0.5369362384097945,
+        "positive_mean_w": 0.0712152443654773,
+        "positive_peak_w": 0.9168176948583006
+      },
+      "max_torque_nm": 0.74,
+      "holding_peak_after_2s_nm": 0.34079839262722955
+    }
+  ]
+}

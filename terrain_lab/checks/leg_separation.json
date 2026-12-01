@@ -1,0 +1,1001 @@
+{
+  "sources": {
+    "mechanics/assembly.glb": "b88208e2114865d2804b81c69c78b18dae9d46cac2229f750e0b3d4cd2882e10",
+    "mechanics/shoulder_fixture.glb": "0adad3294c3c01f7aa86975f39783d75603e30d5fadf22a82a5f477f7f99c490",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "lab/src/shoulder-inertia.json": "52f3ac3d136d436ef26fd675f2c6a8f1a630856ac11a7b3628277dd315a5b57c",
+    "lab/src/shoulder-hulls.json": "fb141f4440c1bb7272ac2c611a1a2f435f627113dba2a013f13b6af71b56cd38",
+    "lab/src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "lab/src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "lab/bank-stop.wasm": "f7ded04b73c8e56d8363fe6745b93bd5eef83c7a84ccd172f8e9c62142d5c80b",
+    "lab/leg-separation-poses.mjs": "3d74327ac057fc7197cd68be25047754589913e0ba8b1ff8a96cdc8ef74b999f",
+    "lab/swing-clearance.wasm": "a71601243678f5d4026b181daf608709f9f1863b7985aa3a6ede02fb98ff5cf7",
+    "lab/src/arm-start.mjs": "bdbc4add61afca27a75cae96f6c48f07dbc636e6cbdad7b2e415cc975aa5433d",
+    "lab/src/foot-profile.mjs": "7e0d26f594aacf904d213c07655a432f02d38dd8094f7d24c4a3dce9555d4685",
+    "checks/swing_clearance.json": "56a75864fc9ac855d065172632415b2a52e54997988f40877629d0ce748b5ce3",
+    "checks/edge_swing.json": "1ff42e8a8ae57a40d7f313d099d2c2e2fe89bae133588d6762755dc9c8365a40",
+    "lab/src/battery.mjs": "06e087de664091dc1d105911aba33ba0573915a77c2425be2dffaf9e22bc3678",
+    "lab/edge-swing.wasm": "545d787795f81c61325b79570d0c7d28eea07c945cb0ebbe0c39898f37950035",
+    "lab/crawl.wasm": "33cef7985db17b3cfe15a69a3d24629dceb1642cd97dbd91c228224ec083f6b9",
+    "checks/crawl_routes.json": "a822525ef067cb95b5ff3e6ea08800ae0c86a638dad066a5356e1c8c95c86db7",
+    "lab/terrain-auto.wasm": "19eea5fb6be8eeeb0dc5500bb89e1b5ecfb849c66fa2d1997fa2d28efd7e4cfe",
+    "lab/src/crossing.mjs": "08f5cd7ad0a750d47d106ec234b7aa053eadc07ca847a69f4b6db6a73c2f9f1b",
+    "checks/auto_gait.json": "a5df3bbf70cd5a8c53211e86cf150b79321668d9fb973701ca6589bd327d6ae4",
+    "lab/traverse.wasm": "7f0192cd2b76ffec6135c9add0193fbbbdcf73cf5deaca05e4e57397186a533f",
+    "checks/traverse.json": "fc7737c5701f5006496d2024e6a540adce6ffdf4fefe98333132f162ec6d4b18",
+    "lab/descent.wasm": "1dfe9a060e75c6ce42272700f4224397a5fc1e4b6ef096e2f2d8033f4b922547",
+    "checks/descent.json": "4e55419d7f772aabd8f6e14ec6d8ca18d6b3d9ea50032e7dd65e70ebfee2d0bc",
+    "lab/bank-stride.wasm": "5a2945d58094dddbf48ab90739298fd1c292c28bf0225ecbb21ec3bf2fcb7000",
+    "checks/bank_stride.json": "cf992c6b99695a04c1f6311fa29f391a3678f24de6284b13a03c18e75e8ce2be",
+    "mechanics/check_leg_separation.py": "29eecdad419236405f84bb3e75c05b7c7ed370880624447ab58049c6d2180bcd"
+  },
+  "physical_tests": 0,
+  "cases": [
+    {
+      "config": {
+        "mode": "home",
+        "seed": 101,
+        "height": 20,
+        "mass": 1.3490778524131664,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": false,
+        "shoulder": "printed",
+        "scanMs": 5,
+        "revision": "bank-stop-v1"
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": false,
+      "sha256": "5560a03eeeb9b5c3ad981b170710f1aecb7ebfe1f5bef2b087289ed9b4f5765a",
+      "minimum_separation_lower_mm": 8.144,
+      "closest_bound": {
+        "a": "fl_roll",
+        "b": "fr_roll",
+        "frame": 17200,
+        "time_s": 34.4
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 101,
+        "height": 20,
+        "mass": 1.3490778524131664,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": false,
+        "shoulder": "printed",
+        "scanMs": 5,
+        "revision": "bank-stop-v1"
+      },
+      "hz": 0.75,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "3ecee3c809712d1bb18f1fc6c45121b229b2a0b2e79ec41c6f51e29c4e1a987e",
+      "minimum_separation_lower_mm": 9.294,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 9660,
+        "time_s": 19.32
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 31121,
+        "height": 18,
+        "mass": 1.3490778524131664,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "shoulder": "printed",
+        "scanMs": 5,
+        "revision": "bank-stop-v1"
+      },
+      "hz": 0,
+      "samples": 5095,
+      "timestep_s": 0.002,
+      "passed": false,
+      "sha256": "2e61c027d8dbc8db08e3d5af2e945770965986c587809852032536cc9660907f",
+      "minimum_separation_lower_mm": 9.481,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 0,
+        "time_s": 0.0
+      },
+      "link_pairs": 54,
+      "hull_refinements": 10190
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 31121,
+        "height": 18,
+        "mass": 1.3490778524131664,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "shoulder": "printed",
+        "scanMs": 5,
+        "revision": "bank-stop-v1"
+      },
+      "hz": 0.75,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "d5cd8d0d7612fa992efb6d4dd6da87458aa79fb085fd8eb169faf011ddcbd0e4",
+      "minimum_separation_lower_mm": 9.481,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 0,
+        "time_s": 0.0
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "mass": 1.4090778524131664,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "revision": "swing-clearance-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "varied": true,
+        "footProfile": "ring",
+        "armPose": [
+          0.0006896944250911474,
+          -0.0012130322866141796
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "4d38622a469c342d1677b4115e74313df14790903027cc742aa48daac2c97cb0",
+      "minimum_separation_lower_mm": 9.468,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 1,
+        "time_s": 0.002
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "mass": 1.3490778524131664,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "revision": "swing-clearance-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "varied": true,
+        "kneeCadence": false,
+        "footProfile": "sphere",
+        "armPose": [
+          -0.0008233264670707285,
+          -0.0012376540107652545
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "c41bb0bb1a4fa7c074b47ca50b5dfcfd513ff777c9fee007d983582d8f0b64b6",
+      "minimum_separation_lower_mm": 9.468,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 1,
+        "time_s": 0.002
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 82009,
+        "height": 23,
+        "mass": 1.3690684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "footProfile": "ring",
+        "shoulder": "printed",
+        "revision": "edge-swing-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "packGrams": 100,
+        "armPose": [
+          -0.0014688755618408322,
+          -0.00046631935401819646
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "ccd848fecb5c4ae8401e877289db56e2af4c028335cc3c763f319112c94bea86",
+      "minimum_separation_lower_mm": 8.468,
+      "closest_bound": {
+        "a": "fl_roll",
+        "b": "fr_roll",
+        "frame": 2144,
+        "time_s": 4.288
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 82021,
+        "height": 18,
+        "mass": 1.3690684453697093,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "footProfile": "ring",
+        "shoulder": "printed",
+        "revision": "edge-swing-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "packGrams": 100,
+        "armPose": [
+          -0.0005224243504926562,
+          -0.0036905063316226006
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "ee799f2b5f45eda1c933fe99234860840e051f85fb32be9b5832f7ab95336a7c",
+      "minimum_separation_lower_mm": 9.251,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 6801,
+        "time_s": 13.602
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "mass": 1.3690684453697093,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "footProfile": "sphere",
+        "shoulder": "printed",
+        "revision": "edge-swing-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "packGrams": 100,
+        "armPose": [
+          -0.0008233262342400849,
+          -0.0012335986830294132
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "45525b75a4a460dd9cbdda8dcf9eb3b6ede30dae4ab2f71c1a77b7e4f44f9d3c",
+      "minimum_separation_lower_mm": 9.468,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 1,
+        "time_s": 0.002
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 91153,
+        "height": 18,
+        "mass": 1.3290684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "frontBias": -3,
+        "downBias": 2,
+        "revision": "edge-swing-v1",
+        "armPose": [
+          0.0022007119841873646,
+          -5.007379513699561e-06
+        ]
+      },
+      "hz": 0,
+      "samples": 10015,
+      "timestep_s": 0.002,
+      "passed": false,
+      "sha256": "158fe72436ee6392c60bf967c0d4afb546d1d96c58f50bc56715310d8136501a",
+      "minimum_separation_lower_mm": 9.468,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 1,
+        "time_s": 0.002
+      },
+      "link_pairs": 54,
+      "hull_refinements": 20030
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 82009,
+        "height": 23,
+        "mass": 1.3690684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "footProfile": "ring",
+        "shoulder": "printed",
+        "revision": "crawl-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "packGrams": 100,
+        "armPose": [
+          -0.0014688755618408322,
+          -0.00046631935401819646
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "65e97654c48ca0bc28b765162c1e4a2b80c6449eca1c172d2c62eb2efbab0494",
+      "minimum_separation_lower_mm": 9.19,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 697,
+        "time_s": 1.394
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "home",
+        "seed": 82021,
+        "height": 18,
+        "mass": 1.3690684453697093,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "footProfile": "ring",
+        "shoulder": "printed",
+        "revision": "crawl-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "packGrams": 100,
+        "armPose": [
+          -0.0005224243504926562,
+          -0.0036905063316226006
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "c72735ab52170c08a0c76eaff7818ff2b97e5e3df58f52568c19492fbaebc2fc",
+      "minimum_separation_lower_mm": 9.227,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 10544,
+        "time_s": 21.088
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "height": 18,
+        "mass": 1.3690684453697093,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "footProfile": "sphere",
+        "shoulder": "printed",
+        "revision": "crawl-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "packGrams": 100,
+        "armPose": [
+          -0.0008233262342400849,
+          -0.0012335986830294132
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "0143eb62fb62985137b6b2bb8d6c84578e8060aaed8765aa479d0a95bd03ca48",
+      "minimum_separation_lower_mm": 9.162,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 4850,
+        "time_s": 9.7
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "seed": 91139,
+        "height": 25,
+        "mass": 1.3690684453697093,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "revision": "crawl-v1",
+        "armPose": [
+          0.0016119347419589758,
+          -0.002331201219931245
+        ]
+      },
+      "hz": 0,
+      "samples": 18001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "e7613d86ce446c3d1449d16b696d59ccb18287638869048a2596b30f8f335ff0",
+      "minimum_separation_lower_mm": 9.144,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 3815,
+        "time_s": 7.63
+      },
+      "link_pairs": 54,
+      "hull_refinements": 36002
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 102139,
+        "height": -12,
+        "mass": 1.3490684453697093,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": false,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "packGrams": 80,
+        "footProfile": "ring",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "revision": "terrain-auto-v1",
+        "armPose": [
+          -0.0006094384589232504,
+          0.0024998083245009184
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "5291e35be87c229a57f3f9bdedf34eacf6a37ab6dba74db2c5038d9187f149a7",
+      "minimum_separation_lower_mm": 8.958,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 27948,
+        "time_s": 55.896
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80002
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 102161,
+        "height": 12,
+        "mass": 1.3290684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": false,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "packGrams": 60,
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "revision": "terrain-auto-v1",
+        "armPose": [
+          0.0016340705333277583,
+          -0.00042498097172938287
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "194325ec2fa1630cc2f96bc34b1ce698ad6aacfce6d1f939eb2fc3a844f2a73c",
+      "minimum_separation_lower_mm": 8.765,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 25154,
+        "time_s": 50.308
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80053
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 134093,
+        "height": 18,
+        "mass": 1.3490684453697093,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 80,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "terrain-auto-v1",
+        "armPose": [
+          0.0026932379696518183,
+          0.002330579562112689
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": false,
+      "sha256": "18e4fec2f8f82106a657c98e8067dd7d61d14ba538ae9cc060cfde89fc224747",
+      "minimum_separation_lower_mm": 8.839,
+      "closest_bound": {
+        "a": "fl_roll",
+        "b": "fr_roll",
+        "frame": 7300,
+        "time_s": 14.6
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80002
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 134087,
+        "height": 15,
+        "mass": 1.3690684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 100,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "traverse-v1",
+        "armPose": [
+          -0.0023623453453183174,
+          0.0008944756700657308
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "e9ca64f29e3dc32389ae0163242ad62ea6ff71848696f8c23a1eac97a1d1b270",
+      "minimum_separation_lower_mm": 8.718,
+      "closest_bound": {
+        "a": "fl_roll",
+        "b": "fr_roll",
+        "frame": 21831,
+        "time_s": 43.662
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80667
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 102139,
+        "height": -18,
+        "mass": 1.3490684453697093,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": false,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "packGrams": 80,
+        "footProfile": "ring",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "revision": "traverse-v1",
+        "armPose": [
+          -0.0006094384589232504,
+          0.0024998083245009184
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "494ba2c17106a0c091b479423a46167632ddd9c608d5957af40901c4e6cb026a",
+      "minimum_separation_lower_mm": 7.624,
+      "closest_bound": {
+        "a": "fl_roll",
+        "b": "fr_roll",
+        "frame": 29500,
+        "time_s": 59.0
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80352
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 193950,
+        "height": -18,
+        "mass": 1.3290684453697093,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 60,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "traverse-v1",
+        "armPose": [
+          -0.0002184750628657639,
+          -0.0026307469233870506
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": false,
+      "sha256": "46e59761a008e8a6a5e93362d184c1bdefbf7c031be161335b79c56c22c1a7b6",
+      "minimum_separation_lower_mm": 8.857,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 28048,
+        "time_s": 56.096
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80002
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 193478,
+        "height": 14,
+        "mass": 1.3490684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 80,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "descent-v1",
+        "armPose": [
+          0.00036932865623384714,
+          -0.000810678699053824
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "b4be1964e84d50a7a37d967aff1482d1eb5f2115583fc333ef655cc179c9bd55",
+      "minimum_separation_lower_mm": 9.253,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 7614,
+        "time_s": 15.228
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80002
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 247803,
+        "height": 14,
+        "mass": 1.3290684453697093,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 60,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "descent-v1",
+        "armPose": [
+          -0.0003844121238216758,
+          -0.0010070453863590956
+        ]
+      },
+      "hz": 0,
+      "samples": 22275,
+      "timestep_s": 0.002,
+      "passed": false,
+      "sha256": "7909787f9908bbc26fd6e9e7a7f4a8b2855faabc550f67b8c7b3bbb07524a531",
+      "minimum_separation_lower_mm": 8.423,
+      "closest_bound": {
+        "a": "fl_roll",
+        "b": "fr_roll",
+        "frame": 21175,
+        "time_s": 42.35
+      },
+      "link_pairs": 54,
+      "hull_refinements": 44800
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 248308,
+        "height": -14,
+        "mass": 1.3690684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 100,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "descent-v1",
+        "armPose": [
+          0.0008598026470281184,
+          -0.0010663465363904834
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "34e996b59d03ba5f5c3972d4fb9265be169a7466d5eb9963af4113d937bb737e",
+      "minimum_separation_lower_mm": 8.629,
+      "closest_bound": {
+        "a": "fl_roll",
+        "b": "fr_roll",
+        "frame": 21477,
+        "time_s": 42.954
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80135
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 248510,
+        "height": 18,
+        "mass": 1.3490684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 80,
+        "footProfile": "sphere",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "bank-stride-v1",
+        "armPose": [
+          -0.0010895421728491783,
+          0.0025915540754795074
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "258386bf8fb1ecf285efdcf59e38b9951b30971c8774174f50aac0095da44148",
+      "minimum_separation_lower_mm": 8.027,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 24754,
+        "time_s": 49.508
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80712
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 323111,
+        "height": -18,
+        "mass": 1.3490684453697093,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 80,
+        "footProfile": "ring",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "bank-stride-v1",
+        "armPose": [
+          -0.002241326030343771,
+          0.0027291884180158377
+        ]
+      },
+      "hz": 0,
+      "samples": 40001,
+      "timestep_s": 0.002,
+      "passed": true,
+      "sha256": "deeb862400a1cc681a6680f9fc4ddd65b626f56e0d1111d2d7986df7c9259bc7",
+      "minimum_separation_lower_mm": 8.153,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 28034,
+        "time_s": 56.068
+      },
+      "link_pairs": 54,
+      "hull_refinements": 80726
+    },
+    {
+      "config": {
+        "mode": "crossing",
+        "seed": 324241,
+        "height": 18,
+        "mass": 1.3690684453697093,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "packGrams": 100,
+        "footProfile": "ring",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "varied": true,
+        "scanMs": 5,
+        "revision": "bank-stride-v1",
+        "armPose": [
+          0.0005034712376073003,
+          0.0009450679644942284
+        ]
+      },
+      "hz": 0,
+      "samples": 27645,
+      "timestep_s": 0.002,
+      "passed": false,
+      "sha256": "ce151676492e4076ef28d68ae0570a6f45be475d2b8e8bc68a10c97ba931c198",
+      "minimum_separation_lower_mm": 8.071,
+      "closest_bound": {
+        "a": "rl_roll",
+        "b": "rr_roll",
+        "frame": 26204,
+        "time_s": 52.408
+      },
+      "link_pairs": 54,
+      "hull_refinements": 55902
+    }
+  ]
+}

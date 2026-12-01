@@ -1,0 +1,915 @@
+{
+  "cadence_frames_compared": 162,
+  "board_connected": false,
+  "clock": "injected microseconds",
+  "period_us": 20000,
+  "servo_baud": 1000000,
+  "group_request_bytes": 20,
+  "group_replies_bytes": 168,
+  "sdk_transport_sha256": "fbfa586131a69f5236538517dab526151ff0a85e20181e5c57b1244a5c065449",
+  "feedback_exchange_bytes": 29,
+  "target_bytes": 104,
+  "serial_line_bytes": 544,
+  "sha256": {
+    "controller/src/main.cpp": "fecf68467c30cc1330c0c9d70f41714a1357387d6391150215f2a364e605e751",
+    "controller/include/RadioControl.h": "d4b845327b277c8d76197df59e376e21fadd65f51474c141a85b4136858879ee",
+    "controller/include/RadioNet.h": "738a9ca94288c4b1acd3ccf06b79c2680c33d91ce9907d073cb24ecc47b8db07",
+    "controller/src/RadioNet.cpp": "ef92ce8cd691f10a3974b0763d805438ec58fd83e453e1b2f124326c888e4e81",
+    "checks/fixtures/radio_cases.h": "d4fc58cecd86e89968e2b32112109f735eb101392bba0a2d86e67484daca68ab",
+    "controller/include/ArmImu.h": "08f79a8aa68f89d0caca718256949568ee5a419173f0955a043bd488bc8dc5bc",
+    "controller/include/KneeCadence.h": "8ef2b411cf536e6ee72d77a10750b26763c29edb9ccf2bac105fa55052ffaac4",
+    "controller/include/Estimator.h": "673ebc0d91fc0b861b1863c49cf3c634b2e5b8e3271e353d23d61aca1950306d",
+    "controller/include/TerrainController.h": "052243be5d4e0a735c014aae311f71c2ce3ec3eff8fd401d8b2b11e60691a529",
+    "controller/include/EdgeSwing.h": "6c4e559089d83a7391dc2c55e912fac2c4293ef879d4c1e95a1d9ef765acb171",
+    "controller/include/AutoGait.h": "72a4d6c1bd8567df1259e460f986c2848a94781ebe2d1b6e6fc91947298dfe8b",
+    "controller/include/GroupFeedback.h": "53ea1762cacf4d2e27aa1178756f71d102d071963766665aa76b260c2e3bc12f",
+    "controller/include/Cadence.h": "76d9f9dc7db305f977bbc137ff9a4ebe10a017df71359e767063abe3b79fcf5b",
+    "lab/src/cadence.mjs": "3e103c0b7b110e1a44fea1d6500a8262cae4a2e4813def71de54c80fd1331d9f",
+    "controller/include/TracePacket.h": "49f45ce0a4398905f95cb96baa212c514657e32fe28e0ef5b41e20bd9973ef4f",
+    "controller/include/ControlCycle.h": "20ceb5a19732b37832808fbc8dcf66461d34626cdf63ede5eefc9a4caac2bcb3",
+    "controller/usb.py": "9450fb59633154bd48809608985f2c220626892e8ff0818002b35781a861df23"
+  },
+  "cases": {
+    "arm_roll": {
+      "frames": 2,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0.209652528 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "OFF IMU/tilt"
+      ],
+      "last_cycle": {
+        "start_us": 20000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 13
+      },
+      "arm_pose": [
+        0.209652528,
+        0.0
+      ]
+    },
+    "arm_interrupted": {
+      "frames": 2,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "OFF IMU/tilt"
+      ],
+      "last_cycle": {
+        "start_us": 20000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 13
+      },
+      "arm_pose": [
+        0.0,
+        0.0
+      ]
+    },
+    "arm_rotate": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR ARM hold stationary and level"
+      ]
+    },
+    "arm_lowg": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR ARM hold stationary and level"
+      ]
+    },
+    "arm_inverted": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR ARM hold stationary and level"
+      ]
+    },
+    "arm_nodata": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR ARM hold stationary and level"
+      ]
+    },
+    "arm_rocking": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR ARM hold stationary and level"
+      ]
+    },
+    "arm_cancel": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "OFF arm cancelled"
+      ]
+    },
+    "arm_cancel_off": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "OFF operator"
+      ]
+    },
+    "arm_slow_bus": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR ARM motion or stale IMU"
+      ]
+    },
+    "arm_bad_joint": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR final pose/feedback id=3"
+      ]
+    },
+    "arm_final_missing": {
+      "frames": 0,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ERR ARM motion or stale IMU"
+      ]
+    },
+    "arm_fall": {
+      "frames": 6,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "OFF IMU/tilt"
+      ],
+      "last_cycle": {
+        "start_us": 100000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 13
+      },
+      "arm_pose": [
+        0.0,
+        0.0
+      ]
+    },
+    "nominal": {
+      "frames": 25,
+      "messages": [],
+      "last_cycle": {
+        "start_us": 480000,
+        "late_us": 250,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 6392,
+        "outcome": 0
+      }
+    },
+    "wrap": {
+      "frames": 25,
+      "messages": [],
+      "last_cycle": {
+        "start_us": 480000,
+        "late_us": 250,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 6392,
+        "outcome": 0
+      }
+    },
+    "late": {
+      "frames": 1,
+      "messages": [
+        "OFF deadline before target"
+      ],
+      "last_cycle": {
+        "start_us": 0,
+        "late_us": 250,
+        "environment_us": 612,
+        "feedback_us": 18600,
+        "work_us": 19292,
+        "outcome": 14
+      }
+    },
+    "slow_tx": {
+      "frames": 1,
+      "messages": [
+        "OFF deadline after target"
+      ],
+      "last_cycle": {
+        "start_us": 0,
+        "late_us": 250,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 21432,
+        "outcome": 15
+      }
+    },
+    "imu": {
+      "frames": 1,
+      "messages": [
+        "OFF IMU/tilt"
+      ],
+      "last_cycle": {
+        "start_us": 0,
+        "late_us": 250,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 13
+      }
+    },
+    "joint": {
+      "frames": 1,
+      "messages": [
+        "OFF persistent joint tracking error"
+      ],
+      "last_cycle": {
+        "start_us": 0,
+        "late_us": 250,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 5
+      }
+    },
+    "knee_lag": {
+      "frames": 35,
+      "messages": [
+        "OFF persistent joint tracking error"
+      ],
+      "last_cycle": {
+        "start_us": 680000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 3
+      }
+    },
+    "gap": {
+      "frames": 0,
+      "messages": [
+        "OFF servo feedback/power/temperature id=7"
+      ]
+    },
+    "missed_slot": {
+      "frames": 0,
+      "messages": [
+        "OFF missed control period"
+      ]
+    },
+    "backpressure": {
+      "frames": 0,
+      "messages": [
+        "TRACE END USB TX full"
+      ]
+    },
+    "timing": {
+      "frames": 0,
+      "messages": [
+        "BUS ACTIVE SINGLE",
+        "TIMING START",
+        "TIMING in progress",
+        "TIMING samples=100 complete12=100 bad_mask=0x000 imu_missing=0 no_tx_margin=0 max_env_us=612 max_bus_us=4740 max_read_age_us=5542 target_wire_us=1040 p50_bus_us=4740 p95_bus_us=4740"
+      ]
+    },
+    "missing": {
+      "frames": 0,
+      "messages": [
+        "BUS ACTIVE SINGLE",
+        "TIMING START",
+        "TIMING in progress",
+        "TIMING samples=100 complete12=0 bad_mask=0x010 imu_missing=0 no_tx_margin=100 max_env_us=612 max_bus_us=19800 max_read_age_us=20602 target_wire_us=1040 p50_bus_us=0 p95_bus_us=0"
+      ]
+    },
+    "group_walk": {
+      "frames": 25,
+      "messages": [],
+      "last_cycle": {
+        "start_us": 480000,
+        "late_us": 250,
+        "environment_us": 612,
+        "feedback_us": 2675,
+        "work_us": 4327,
+        "outcome": 0
+      }
+    },
+    "group_timing": {
+      "frames": 0,
+      "messages": [
+        "BUS ACTIVE GROUP",
+        "TIMING START",
+        "TIMING samples=100 complete12=100 bad_mask=0x000 imu_missing=0 no_tx_margin=0 max_env_us=612 max_bus_us=3300 max_read_age_us=3912 target_wire_us=1040 p50_bus_us=2350 p95_bus_us=3300"
+      ]
+    },
+    "force_group": {
+      "frames": 0,
+      "messages": [
+        "ERR GROUP feedback mask=0xfff"
+      ]
+    },
+    "auto_partial": {
+      "frames": 0,
+      "messages": [
+        "ERR GROUP feedback mask=0x040"
+      ]
+    },
+    "manual_single": {
+      "frames": 1,
+      "messages": [],
+      "last_cycle": {
+        "start_us": 0,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 6392,
+        "outcome": 0
+      }
+    },
+    "group_auto": {
+      "frames": 37,
+      "messages": [],
+      "last_cycle": {
+        "start_us": 720000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 2500,
+        "work_us": 4152,
+        "outcome": 0
+      }
+    },
+    "group_missing": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x040"
+      ]
+    },
+    "group_status": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x040"
+      ]
+    },
+    "group_checksum": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x040"
+      ]
+    },
+    "group_voltage": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x040 rail_id=7 rail_dV=99 sample_us=3112"
+      ]
+    },
+    "group_overvoltage": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x040 rail_id=7 rail_dV=130 sample_us=3112"
+      ]
+    },
+    "single_voltage": {
+      "frames": 45,
+      "messages": [
+        "OFF servo feedback/power/temperature id=1 rail_id=1 rail_dV=95 sample_us=901007"
+      ],
+      "last_cycle": {
+        "start_us": 880000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 6392,
+        "outcome": 0
+      }
+    },
+    "group_temperature": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x040"
+      ]
+    },
+    "group_position": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x040"
+      ]
+    },
+    "group_duplicate": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0xfff"
+      ]
+    },
+    "group_truncated": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0x800"
+      ]
+    },
+    "group_absent": {
+      "frames": 0,
+      "messages": [
+        "OFF GROUP feedback mask=0xfff"
+      ]
+    },
+    "phone_usb": {
+      "frames": 0,
+      "messages": [
+        "USB ownership, bench exclusion and phone OFF passed"
+      ]
+    },
+    "phone_loss": {
+      "frames": 0,
+      "messages": [
+        "Radio loss: stand after 350 ms, torque off after 1200 ms, stale commands rejected"
+      ]
+    },
+    "phone_recover": {
+      "frames": 0,
+      "messages": [
+        "Release and repress restored control; USB OFF invalidated the session"
+      ]
+    },
+    "phone_fault": {
+      "frames": 0,
+      "messages": [
+        "IMU cutoff and cancellation of pending ARM passed"
+      ]
+    },
+    "knee_cadence": {
+      "frames": 174,
+      "messages": [
+        "CADENCE KNEE",
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CADENCE ACTIVE KNEE",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR CADENCE requires torque off",
+        "OFF persistent joint tracking error",
+        "CADENCE SLOPE"
+      ],
+      "last_cycle": {
+        "start_us": 3460000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 6
+      }
+    },
+    "auto_gait": {
+      "frames": 601,
+      "messages": [
+        "GAIT AUTO",
+        "TRACE READY terrain-auto-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR GAIT requires torque off",
+        "OFF IMU/tilt",
+        "GAIT_CHANGES 0 138 486"
+      ],
+      "last_cycle": {
+        "start_us": 12000000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 13
+      },
+      "switch_frames": [
+        0,
+        138,
+        486
+      ]
+    },
+    "stride_gait": {
+      "frames": 601,
+      "messages": [
+        "GAIT STRIDE",
+        "TRACE READY bank-stride-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR GAIT requires torque off",
+        "OFF IMU/tilt",
+        "GAIT_CHANGES 0 138 484"
+      ],
+      "last_cycle": {
+        "start_us": 12000000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 13
+      },
+      "switch_frames": [
+        0,
+        138,
+        484
+      ]
+    },
+    "traverse_gait": {
+      "frames": 601,
+      "messages": [
+        "GAIT TRAVERSE",
+        "TRACE READY traverse-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR GAIT requires torque off",
+        "OFF IMU/tilt",
+        "GAIT_CHANGES 0 138 493"
+      ],
+      "last_cycle": {
+        "start_us": 12000000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 13
+      },
+      "switch_frames": [
+        0,
+        138,
+        493
+      ]
+    },
+    "crawl_gait": {
+      "frames": 250,
+      "messages": [
+        "GAIT CRAWL",
+        "TRACE READY crawl-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR GAIT requires torque off",
+        "OFF persistent joint tracking error"
+      ],
+      "last_cycle": {
+        "start_us": 4980000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 6
+      }
+    },
+    "edge_gait": {
+      "frames": 210,
+      "messages": [
+        "GAIT EDGE",
+        "TRACE READY edge-swing-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR GAIT requires torque off",
+        "OFF persistent joint tracking error",
+        "EDGE_FRAMES 95 161"
+      ],
+      "last_cycle": {
+        "start_us": 4180000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 6
+      },
+      "delayed_frames_inclusive": [
+        95,
+        161
+      ]
+    },
+    "clearance_gait": {
+      "frames": 185,
+      "messages": [
+        "GAIT CLEARANCE",
+        "TRACE READY swing-clearance-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR GAIT requires torque off",
+        "OFF persistent joint tracking error"
+      ],
+      "last_cycle": {
+        "start_us": 3680000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 5432,
+        "outcome": 6
+      }
+    },
+    "bank_gait": {
+      "frames": 10,
+      "messages": [
+        "TRACE READY bank-stop-v1",
+        "GAIT NORMAL",
+        "TRACE READY support-step-v2",
+        "GAIT BANK",
+        "TRACE READY bank-stance-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "ERR GAIT requires torque off",
+        "OFF operator",
+        "GAIT NORMAL"
+      ],
+      "last_cycle": {
+        "start_us": 180000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 6392,
+        "outcome": 0
+      }
+    },
+    "park_stop": {
+      "frames": 15,
+      "messages": [
+        "GAIT PARK",
+        "TRACE READY bank-stop-v1",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "STAND",
+        "STAND",
+        "OFF operator",
+        "BUS ACTIVE SINGLE",
+        "ARMPOSE 0 0",
+        "CAPS HZ_AUTO",
+        "ARMED",
+        "OFF operator"
+      ],
+      "last_cycle": {
+        "start_us": 280000,
+        "late_us": 0,
+        "environment_us": 612,
+        "feedback_us": 4740,
+        "work_us": 6392,
+        "outcome": 0
+      }
+    },
+    "btest_lift": {
+      "frames": 0,
+      "messages": [
+        "BTEST 3 12.0 0.000 270 1800 30",
+        "B 19 3 12.00 1.23 105 29 -30",
+        "B 39 3 12.00 2.46 105 29 -30",
+        "B 59 3 12.00 3.69 105 29 -30",
+        "B 79 3 12.00 4.92 105 29 -30",
+        "B 99 3 12.00 6.15 105 29 -30",
+        "B 119 3 12.00 7.38 105 29 -30",
+        "B 139 3 12.00 8.61 105 29 -30",
+        "B 159 3 12.00 9.84 105 29 -30",
+        "B 179 3 12.00 11.07 105 29 -30",
+        "B 199 3 12.00 12.04 105 29 -30",
+        "B 219 3 12.00 12.04 105 29 -30",
+        "B 239 3 12.00 12.04 105 29 -30",
+        "B 259 3 12.00 12.04 105 29 -30",
+        "B 279 3 12.00 12.04 105 29 -30",
+        "B 299 3 12.00 12.04 105 29 -30",
+        "B 319 3 12.00 12.04 105 29 -30",
+        "B 339 3 12.00 12.04 105 29 -30",
+        "B 359 3 12.00 12.04 105 29 -30",
+        "B 379 3 12.00 12.04 105 29 -30",
+        "B 399 3 12.00 12.04 105 29 -30",
+        "B 419 3 12.00 12.04 105 29 -30",
+        "B 439 3 12.00 12.04 105 29 -30",
+        "B 459 3 12.00 12.04 105 29 -30",
+        "B 479 3 12.00 12.04 105 29 -30",
+        "B 499 3 12.00 12.04 105 29 -30",
+        "B 519 3 12.00 12.04 105 29 -30",
+        "B 539 3 12.00 12.04 105 29 -30",
+        "B 559 3 12.00 12.04 105 29 -30",
+        "B 579 3 12.00 12.04 105 29 -30",
+        "B 599 3 12.00 12.04 105 29 -30",
+        "B 619 3 12.00 12.04 105 29 -30",
+        "B 639 3 12.00 12.04 105 29 -30",
+        "B 659 3 12.00 12.04 105 29 -30",
+        "B 679 3 12.00 12.04 105 29 -30",
+        "B 699 3 12.00 12.04 105 29 -30",
+        "B 719 3 12.00 12.04 105 29 -30",
+        "B 739 3 12.00 12.04 105 29 -30",
+        "B 759 3 12.00 12.04 105 29 -30",
+        "B 779 3 12.00 12.04 105 29 -30",
+        "B 799 3 12.00 12.04 105 29 -30",
+        "B 819 3 12.00 12.04 105 29 -30",
+        "B 839 3 12.00 12.04 105 29 -30",
+        "B 859 3 12.00 12.04 105 29 -30",
+        "B 879 3 12.00 12.04 105 29 -30",
+        "B 899 3 12.00 12.04 105 29 -30",
+        "B 919 3 12.00 12.04 105 29 -30",
+        "B 939 3 12.00 12.04 105 29 -30",
+        "B 959 3 12.00 12.04 105 29 -30",
+        "B 979 3 12.00 12.04 105 29 -30",
+        "B 999 3 12.00 12.04 105 29 -30",
+        "B 1019 3 12.00 12.04 105 29 -30",
+        "B 1039 3 12.00 12.04 105 29 -30",
+        "B 1059 3 12.00 12.04 105 29 -30",
+        "B 1079 3 12.00 12.04 105 29 -30",
+        "B 1099 3 12.00 12.04 105 29 -30",
+        "B 1119 3 12.00 12.04 105 29 -30",
+        "B 1139 3 12.00 12.04 105 29 -30",
+        "B 1159 3 12.00 12.04 105 29 -30",
+        "B 1179 3 12.00 12.04 105 29 -30",
+        "B 1199 3 12.00 12.04 105 29 -30",
+        "B 1219 3 12.00 12.04 105 29 -30",
+        "B 1239 3 12.00 12.04 105 29 -30",
+        "B 1259 3 12.00 12.04 105 29 -30",
+        "B 1279 3 12.00 12.04 105 29 -30",
+        "B 1299 3 12.00 12.04 105 29 -30",
+        "B 1319 3 12.00 12.04 105 29 -30",
+        "B 1339 3 12.00 12.04 105 29 -30",
+        "B 1359 3 12.00 12.04 105 29 -30",
+        "B 1379 3 12.00 12.04 105 29 -30",
+        "B 1399 3 12.00 12.04 105 29 -30",
+        "B 1419 3 12.00 12.04 105 29 -30",
+        "B 1439 3 12.00 12.04 105 29 -30",
+        "B 1459 3 12.00 12.04 105 29 -30",
+        "B 1479 3 12.00 12.04 105 29 -30",
+        "B 1499 3 12.00 12.04 105 29 -30",
+        "OFF btest complete"
+      ]
+    },
+    "btest_negative": {
+      "frames": 0,
+      "messages": [
+        "BTEST 3 -12.0 0.000 270 1800 30",
+        "B 19 3 -12.00 -1.23 105 29 -30",
+        "B 39 3 -12.00 -2.46 105 29 -30",
+        "B 59 3 -12.00 -3.69 105 29 -30",
+        "B 79 3 -12.00 -4.92 105 29 -30",
+        "B 99 3 -12.00 -6.15 105 29 -30",
+        "B 119 3 -12.00 -7.38 105 29 -30",
+        "B 139 3 -12.00 -8.61 105 29 -30",
+        "B 159 3 -12.00 -9.84 105 29 -30",
+        "B 179 3 -12.00 -11.07 105 29 -30",
+        "B 199 3 -12.00 -12.04 105 29 -30",
+        "B 219 3 -12.00 -12.04 105 29 -30",
+        "B 239 3 -12.00 -12.04 105 29 -30",
+        "B 259 3 -12.00 -12.04 105 29 -30",
+        "B 279 3 -12.00 -12.04 105 29 -30",
+        "B 299 3 -12.00 -12.04 105 29 -30",
+        "B 319 3 -12.00 -12.04 105 29 -30",
+        "B 339 3 -12.00 -12.04 105 29 -30",
+        "B 359 3 -12.00 -12.04 105 29 -30",
+        "B 379 3 -12.00 -12.04 105 29 -30",
+        "B 399 3 -12.00 -12.04 105 29 -30",
+        "B 419 3 -12.00 -12.04 105 29 -30",
+        "B 439 3 -12.00 -12.04 105 29 -30",
+        "B 459 3 -12.00 -12.04 105 29 -30",
+        "B 479 3 -12.00 -12.04 105 29 -30",
+        "B 499 3 -12.00 -12.04 105 29 -30",
+        "B 519 3 -12.00 -12.04 105 29 -30",
+        "B 539 3 -12.00 -12.04 105 29 -30",
+        "B 559 3 -12.00 -12.04 105 29 -30",
+        "B 579 3 -12.00 -12.04 105 29 -30",
+        "B 599 3 -12.00 -12.04 105 29 -30",
+        "B 619 3 -12.00 -12.04 105 29 -30",
+        "B 639 3 -12.00 -12.04 105 29 -30",
+        "B 659 3 -12.00 -12.04 105 29 -30",
+        "B 679 3 -12.00 -12.04 105 29 -30",
+        "B 699 3 -12.00 -12.04 105 29 -30",
+        "B 719 3 -12.00 -12.04 105 29 -30",
+        "B 739 3 -12.00 -12.04 105 29 -30",
+        "B 759 3 -12.00 -12.04 105 29 -30",
+        "B 779 3 -12.00 -12.04 105 29 -30",
+        "B 799 3 -12.00 -12.04 105 29 -30",
+        "B 819 3 -12.00 -12.04 105 29 -30",
+        "B 839 3 -12.00 -12.04 105 29 -30",
+        "B 859 3 -12.00 -12.04 105 29 -30",
+        "B 879 3 -12.00 -12.04 105 29 -30",
+        "B 899 3 -12.00 -12.04 105 29 -30",
+        "B 919 3 -12.00 -12.04 105 29 -30",
+        "B 939 3 -12.00 -12.04 105 29 -30",
+        "B 959 3 -12.00 -12.04 105 29 -30",
+        "B 979 3 -12.00 -12.04 105 29 -30",
+        "B 999 3 -12.00 -12.04 105 29 -30",
+        "B 1019 3 -12.00 -12.04 105 29 -30",
+        "B 1039 3 -12.00 -12.04 105 29 -30",
+        "B 1059 3 -12.00 -12.04 105 29 -30",
+        "B 1079 3 -12.00 -12.04 105 29 -30",
+        "B 1099 3 -12.00 -12.04 105 29 -30",
+        "B 1119 3 -12.00 -12.04 105 29 -30",
+        "B 1139 3 -12.00 -12.04 105 29 -30",
+        "B 1159 3 -12.00 -12.04 105 29 -30",
+        "B 1179 3 -12.00 -12.04 105 29 -30",
+        "B 1199 3 -12.00 -12.04 105 29 -30",
+        "B 1219 3 -12.00 -12.04 105 29 -30",
+        "B 1239 3 -12.00 -12.04 105 29 -30",
+        "B 1259 3 -12.00 -12.04 105 29 -30",
+        "B 1279 3 -12.00 -12.04 105 29 -30",
+        "B 1299 3 -12.00 -12.04 105 29 -30",
+        "B 1319 3 -12.00 -12.04 105 29 -30",
+        "B 1339 3 -12.00 -12.04 105 29 -30",
+        "B 1359 3 -12.00 -12.04 105 29 -30",
+        "B 1379 3 -12.00 -12.04 105 29 -30",
+        "B 1399 3 -12.00 -12.04 105 29 -30",
+        "B 1419 3 -12.00 -12.04 105 29 -30",
+        "B 1439 3 -12.00 -12.04 105 29 -30",
+        "B 1459 3 -12.00 -12.04 105 29 -30",
+        "B 1479 3 -12.00 -12.04 105 29 -30",
+        "B 1499 3 -12.00 -12.04 105 29 -30",
+        "OFF btest complete"
+      ]
+    },
+    "btest_pose": {
+      "frames": 0,
+      "messages": [
+        "ERR calibration or initial pose"
+      ]
+    },
+    "btest_fault": {
+      "frames": 0,
+      "messages": [
+        "BTEST 3 12.0 0.000 270 1800 30",
+        "B 19 3 12.00 1.23 105 29 -30",
+        "B 39 3 12.00 2.46 105 29 -30",
+        "B 59 3 12.00 3.69 105 29 -30",
+        "B 79 3 12.00 4.92 105 29 -30",
+        "B 99 3 12.00 6.15 105 29 -30",
+        "B 119 3 12.00 7.38 105 29 -30",
+        "B 139 3 12.00 8.61 105 29 -30",
+        "OFF btest feedback"
+      ]
+    },
+    "btest_stop": {
+      "frames": 0,
+      "messages": [
+        "BTEST 3 12.0 0.000 270 1800 30",
+        "B 19 3 12.00 1.23 105 29 -30",
+        "B 39 3 12.00 2.46 105 29 -30",
+        "B 59 3 12.00 3.69 105 29 -30",
+        "B 79 3 12.00 4.92 105 29 -30",
+        "B 99 3 12.00 6.15 105 29 -30",
+        "B 119 3 12.00 7.38 105 29 -30",
+        "B 139 3 12.00 8.61 105 29 -30",
+        "OFF bench stop"
+      ]
+    },
+    "btest_lag": {
+      "frames": 0,
+      "messages": [
+        "BTEST 3 12.0 0.000 270 1800 30",
+        "B 19 3 12.00 1.23 105 29 -30",
+        "B 39 3 12.00 2.46 105 29 -30",
+        "B 59 3 12.00 3.69 105 29 -30",
+        "B 79 3 12.00 4.92 105 29 -30",
+        "B 99 3 12.00 6.15 105 29 -30",
+        "B 119 3 12.00 7.38 105 29 -30",
+        "B 139 3 12.00 8.61 105 29 -30",
+        "OFF btest joint lag"
+      ]
+    },
+    "btest_ack": {
+      "frames": 0,
+      "messages": [
+        "OFF bench target failed"
+      ]
+    },
+    "btest_limit_ack": {
+      "frames": 0,
+      "messages": [
+        "ERR PWM limit"
+      ]
+    }
+  }
+}

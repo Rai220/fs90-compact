@@ -1,0 +1,88 @@
+{
+  "joint_limits_deg": [
+    [
+      -15,
+      25
+    ],
+    [
+      -35,
+      50
+    ],
+    [
+      -44,
+      38
+    ]
+  ],
+  "pack_band_box_mm": [
+    [
+      -88.50000063329935,
+      -19.3,
+      17.311000257730484
+    ],
+    [
+      -21.50000063329935,
+      19.3,
+      50.51100025773048
+    ]
+  ],
+  "upper_strap_overlap_mm": 2.4,
+  "physical_tests": 0,
+  "links": {
+    "fl_roll": {
+      "cells": 1,
+      "lower_bound_mm": 99.022
+    },
+    "fl_hip": {
+      "cells": 3,
+      "lower_bound_mm": 23.472
+    },
+    "fl_knee": {
+      "cells": 41,
+      "lower_bound_mm": 7.499
+    },
+    "fr_roll": {
+      "cells": 1,
+      "lower_bound_mm": 99.022
+    },
+    "fr_hip": {
+      "cells": 3,
+      "lower_bound_mm": 23.472
+    },
+    "fr_knee": {
+      "cells": 41,
+      "lower_bound_mm": 7.499
+    },
+    "rl_roll": {
+      "cells": 3,
+      "lower_bound_mm": 2.843
+    },
+    "rl_hip": {
+      "cells": 211,
+      "lower_bound_mm": 2.059
+    },
+    "rl_knee": {
+      "cells": 351,
+      "lower_bound_mm": 2.121
+    },
+    "rr_roll": {
+      "cells": 3,
+      "lower_bound_mm": 2.843
+    },
+    "rr_hip": {
+      "cells": 211,
+      "lower_bound_mm": 2.059
+    },
+    "rr_knee": {
+      "cells": 351,
+      "lower_bound_mm": 2.121
+    }
+  },
+  "sha256": {
+    "mechanics/assembly.glb": "b88208e2114865d2804b81c69c78b18dae9d46cac2229f750e0b3d4cd2882e10",
+    "mechanics/shoulder_fixture.glb": "0adad3294c3c01f7aa86975f39783d75603e30d5fadf22a82a5f477f7f99c490",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "checks/battery_fit.json": "4999cc6971b4ced13087bc772655afa9ba094545f06ebe4f406dce91c45ad5a9",
+    "controller/include/TerrainController.h": "052243be5d4e0a735c014aae311f71c2ce3ec3eff8fd401d8b2b11e60691a529",
+    "mechanics/check_battery_motion.py": "67e90958ac8dc0534fb537948c181d74060341900e295f0d9656879bb4d86ec2"
+  }
+}

@@ -1,0 +1,3637 @@
+{
+  "physical_tests": 0,
+  "engine": "4.0.1",
+  "hashes": {
+    "foot-profile-trials.mjs": "a72f0c7aaf285ccbeeace258d3eb4e99c842f7a5051f7f100b36e6b0b409ea79",
+    "src/foot-profile.mjs": "7e0d26f594aacf904d213c07655a432f02d38dd8094f7d24c4a3dce9555d4685",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/arm-start.mjs": "bdbc4add61afca27a75cae96f6c48f07dbc636e6cbdad7b2e415cc975aa5433d",
+    "src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "arm-start.wasm": "2dc7b4fb3028252843c6cc82c5b815e96b961251b641ef27af246b45c84c2fda"
+  },
+  "compiled": {
+    "mesh-sphere": [
+      {
+        "leg": "fl",
+        "vertices": 398,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.07942590565292829
+      },
+      {
+        "leg": "fr",
+        "vertices": 398,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.08028938380456196
+      },
+      {
+        "leg": "rl",
+        "vertices": 398,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.07911646008461304
+      },
+      {
+        "leg": "rr",
+        "vertices": 398,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.08046706962805494
+      }
+    ],
+    "ring": [
+      {
+        "leg": "fl",
+        "vertices": 468,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.031175541250786587
+      },
+      {
+        "leg": "fr",
+        "vertices": 468,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.03306220112271241
+      },
+      {
+        "leg": "rl",
+        "vertices": 468,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.03132877230143283
+      },
+      {
+        "leg": "rr",
+        "vertices": 468,
+        "tested_directions": 720,
+        "max_support_error_mm": 0.033218216852272775
+      }
+    ]
+  },
+  "counts": {
+    "tracking_yard": {
+      "n": 3,
+      "sphere": 0,
+      "mesh-sphere": 3,
+      "ring": 2
+    },
+    "new_home": {
+      "n": 8,
+      "sphere": 8,
+      "mesh-sphere": 8,
+      "ring": 7
+    },
+    "new_incline": {
+      "n": 8,
+      "sphere": 8,
+      "mesh-sphere": 8,
+      "ring": 8
+    },
+    "new_yard": {
+      "n": 8,
+      "sphere": 8,
+      "mesh-sphere": 8,
+      "ring": 8
+    }
+  },
+  "rows": [
+    {
+      "series": "tracking",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 52237,
+        "varied": true,
+        "height": 18,
+        "mass": 1.3490778524131664,
+        "voltage": 11.1,
+        "kneeCadence": false
+      },
+      "runs": {
+        "sphere": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 10.128,
+            "error_deg": 40.669227600097656
+          },
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            683,
+            680,
+            475,
+            453
+          ],
+          "seconds": 10.128,
+          "forward_mm": 625,
+          "lateral_mm": 51,
+          "max_tilt_deg": 19.96,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.95,
+          "pad_loads_at_arm_n": [
+            3.6195847041284415,
+            3.619456647269076,
+            2.2499952606213287,
+            2.2499348669634367
+          ],
+          "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2561,
+            2526,
+            2273,
+            2313
+          ],
+          "seconds": 36,
+          "forward_mm": 2432,
+          "lateral_mm": 42,
+          "max_tilt_deg": 14.5,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.46,
+          "pad_loads_at_arm_n": [
+            3.621847493829368,
+            3.621699439703881,
+            2.182286078539365,
+            2.182220155620098
+          ],
+          "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2634,
+            2607,
+            2360,
+            2383
+          ],
+          "seconds": 36,
+          "forward_mm": 2511,
+          "lateral_mm": 45,
+          "max_tilt_deg": 14.67,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.82,
+          "pad_loads_at_arm_n": [
+            3.620886518578294,
+            3.6207375646996187,
+            2.180808158959764,
+            2.1807421022329523
+          ],
+          "terrain_sha256": "632379bfe9b80129da69dd1ae4d5458ca67621fb0d7d14084b96aafecb563215"
+        }
+      }
+    },
+    {
+      "series": "tracking",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 67111,
+        "varied": true,
+        "height": 22,
+        "mass": 1.4090778524131664,
+        "voltage": 10.5,
+        "kneeCadence": true
+      },
+      "runs": {
+        "sphere": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 9.128,
+            "error_deg": 49.85140609741211
+          },
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            551,
+            565,
+            355,
+            339
+          ],
+          "seconds": 9.128,
+          "forward_mm": 514,
+          "lateral_mm": 59,
+          "max_tilt_deg": 21.07,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 26.36,
+          "pad_loads_at_arm_n": [
+            3.7652313855374944,
+            3.765105140962241,
+            2.3682841902367087,
+            2.3682236430422865
+          ],
+          "terrain_sha256": "4a8939a59896973675c5f62a7c8440c7294b16cb4480bd013bcb697456fabff5"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2469,
+            2500,
+            2258,
+            2212
+          ],
+          "seconds": 36,
+          "forward_mm": 2367,
+          "lateral_mm": 116,
+          "max_tilt_deg": 15.76,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 26.64,
+          "pad_loads_at_arm_n": [
+            3.767950351431209,
+            3.767804833825327,
+            2.2977937224915674,
+            2.297727109025305
+          ],
+          "terrain_sha256": "4a8939a59896973675c5f62a7c8440c7294b16cb4480bd013bcb697456fabff5"
+        },
+        "ring": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 10.308,
+            "error_deg": 43.14067840576172
+          },
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            663,
+            653,
+            448,
+            429
+          ],
+          "seconds": 10.308,
+          "forward_mm": 597,
+          "lateral_mm": 54,
+          "max_tilt_deg": 19.75,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 24.08,
+          "pad_loads_at_arm_n": [
+            3.763281823896741,
+            3.7631353580413367,
+            2.2939200164820757,
+            2.2938533001677017
+          ],
+          "terrain_sha256": "4a8939a59896973675c5f62a7c8440c7294b16cb4480bd013bcb697456fabff5"
+        }
+      }
+    },
+    {
+      "series": "tracking",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 67157,
+        "varied": true,
+        "height": 22,
+        "mass": 1.4090778524131664,
+        "voltage": 11.1,
+        "kneeCadence": true
+      },
+      "runs": {
+        "sphere": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 11.648,
+            "error_deg": 26.346332550048828
+          },
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            682,
+            706,
+            471,
+            478
+          ],
+          "seconds": 11.648,
+          "forward_mm": 614,
+          "lateral_mm": 46,
+          "max_tilt_deg": 17.05,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.07,
+          "pad_loads_at_arm_n": [
+            3.7652313855374944,
+            3.765105140962241,
+            2.3682841902367087,
+            2.3682236430422865
+          ],
+          "terrain_sha256": "4b17b41334bd9c7d08b109e54bee93e5d1620dbfe578c1fd16d6c01f9e85d4d3"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2356,
+            2381,
+            2145,
+            2101
+          ],
+          "seconds": 36,
+          "forward_mm": 2255,
+          "lateral_mm": 48,
+          "max_tilt_deg": 18.24,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 23.62,
+          "pad_loads_at_arm_n": [
+            3.767950351431209,
+            3.767804833825327,
+            2.2977937224915674,
+            2.297727109025305
+          ],
+          "terrain_sha256": "4b17b41334bd9c7d08b109e54bee93e5d1620dbfe578c1fd16d6c01f9e85d4d3"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2400,
+            2428,
+            2178,
+            2154
+          ],
+          "seconds": 36,
+          "forward_mm": 2305,
+          "lateral_mm": 45,
+          "max_tilt_deg": 15.31,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 20.8,
+          "pad_loads_at_arm_n": [
+            3.763281823896741,
+            3.7631353580413367,
+            2.2939200164820757,
+            2.2938533001677017
+          ],
+          "terrain_sha256": "4b17b41334bd9c7d08b109e54bee93e5d1620dbfe578c1fd16d6c01f9e85d4d3"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73103,
+        "height": 15,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1098,
+          "final_foot_x_mm": [
+            2201,
+            2218,
+            1973,
+            1951
+          ],
+          "seconds": 36,
+          "forward_mm": 2103,
+          "lateral_mm": 64,
+          "max_tilt_deg": 10.94,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 17.07,
+          "pad_loads_at_arm_n": [
+            3.6044023827824634,
+            3.604280838084885,
+            2.269456172770691,
+            2.269398336026672
+          ],
+          "terrain_sha256": "d82bda4e39af32e6d567857b41731d2ba6ed21888055d34fc1a4cb5e3a53aabf"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1098,
+          "final_foot_x_mm": [
+            2402,
+            2387,
+            2144,
+            2164
+          ],
+          "seconds": 36,
+          "forward_mm": 2297,
+          "lateral_mm": 58,
+          "max_tilt_deg": 10.86,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 18.22,
+          "pad_loads_at_arm_n": [
+            3.6189229284216626,
+            3.6187801077269333,
+            2.197350534746712,
+            2.1972856700826937
+          ],
+          "terrain_sha256": "d82bda4e39af32e6d567857b41731d2ba6ed21888055d34fc1a4cb5e3a53aabf"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1098,
+          "final_foot_x_mm": [
+            2470,
+            2462,
+            2214,
+            2221
+          ],
+          "seconds": 36,
+          "forward_mm": 2358,
+          "lateral_mm": 54,
+          "max_tilt_deg": 11.16,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 20.84,
+          "pad_loads_at_arm_n": [
+            3.6176127954114197,
+            3.6174691934287933,
+            2.1955798936610202,
+            2.1955148592411877
+          ],
+          "terrain_sha256": "d82bda4e39af32e6d567857b41731d2ba6ed21888055d34fc1a4cb5e3a53aabf"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73103,
+        "height": 12,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2575,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 891,
+          "lateral_mm": 92,
+          "max_tilt_deg": 14.47,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 20.21,
+          "pad_loads_at_arm_n": [
+            3.6520763522679323,
+            3.389146244722728,
+            2.3563468253846356,
+            2.089676453383162
+          ],
+          "terrain_sha256": "05e9207d298219bc69982f1fef67d0551fde10428d478462bcdd272d898edcd8"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2565,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 920,
+          "lateral_mm": 51,
+          "max_tilt_deg": 14.21,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 18.64,
+          "pad_loads_at_arm_n": [
+            3.9535713137066057,
+            3.678869600491745,
+            2.0353439666686084,
+            1.7413800883693726
+          ],
+          "terrain_sha256": "05e9207d298219bc69982f1fef67d0551fde10428d478462bcdd272d898edcd8"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2500,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 967,
+          "lateral_mm": 94,
+          "max_tilt_deg": 15.44,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 21.53,
+          "pad_loads_at_arm_n": [
+            3.9518278062675574,
+            3.6756436690219134,
+            2.033109733134467,
+            1.7383134835454768
+          ],
+          "terrain_sha256": "05e9207d298219bc69982f1fef67d0551fde10428d478462bcdd272d898edcd8"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73103,
+        "height": 12,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2497,
+            2464,
+            2215,
+            2248
+          ],
+          "seconds": 36,
+          "forward_mm": 2372,
+          "lateral_mm": 40,
+          "max_tilt_deg": 11.88,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 19.18,
+          "pad_loads_at_arm_n": [
+            3.6195847041284415,
+            3.619456647269076,
+            2.2499952606213287,
+            2.2499348669634367
+          ],
+          "terrain_sha256": "e624c62b43a272a24861824f118d5e77984966943f8992bee21a647dacddb2c8"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2586,
+            2562,
+            2318,
+            2335
+          ],
+          "seconds": 36,
+          "forward_mm": 2468,
+          "lateral_mm": 40,
+          "max_tilt_deg": 11.79,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 18.24,
+          "pad_loads_at_arm_n": [
+            3.621847493829368,
+            3.621699439703881,
+            2.182286078539365,
+            2.182220155620098
+          ],
+          "terrain_sha256": "e624c62b43a272a24861824f118d5e77984966943f8992bee21a647dacddb2c8"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2625,
+            2593,
+            2338,
+            2380
+          ],
+          "seconds": 36,
+          "forward_mm": 2497,
+          "lateral_mm": 45,
+          "max_tilt_deg": 13.51,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 19.54,
+          "pad_loads_at_arm_n": [
+            3.620886518578294,
+            3.6207375646996187,
+            2.180808158959764,
+            2.1807421022329523
+          ],
+          "terrain_sha256": "e624c62b43a272a24861824f118d5e77984966943f8992bee21a647dacddb2c8"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73109,
+        "height": 18,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1065,
+          "final_foot_x_mm": [
+            2110,
+            2120,
+            1870,
+            1864
+          ],
+          "seconds": 36,
+          "forward_mm": 2008,
+          "lateral_mm": 62,
+          "max_tilt_deg": 11.58,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 15.76,
+          "pad_loads_at_arm_n": [
+            3.6044023827824634,
+            3.604280838084885,
+            2.269456172770691,
+            2.269398336026672
+          ],
+          "terrain_sha256": "0ae1ca5450c076f90b82bd2cc1f5a387afa503f1ffea6039f72ce49390101aea"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1065,
+          "final_foot_x_mm": [
+            2278,
+            2293,
+            2045,
+            2032
+          ],
+          "seconds": 36,
+          "forward_mm": 2179,
+          "lateral_mm": 93,
+          "max_tilt_deg": 11.01,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.51,
+          "pad_loads_at_arm_n": [
+            3.6189229284216626,
+            3.6187801077269333,
+            2.197350534746712,
+            2.1972856700826937
+          ],
+          "terrain_sha256": "0ae1ca5450c076f90b82bd2cc1f5a387afa503f1ffea6039f72ce49390101aea"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1065,
+          "final_foot_x_mm": [
+            2374,
+            2406,
+            2161,
+            2118
+          ],
+          "seconds": 36,
+          "forward_mm": 2276,
+          "lateral_mm": 39,
+          "max_tilt_deg": 9.71,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.73,
+          "pad_loads_at_arm_n": [
+            3.6176127954114197,
+            3.6174691934287933,
+            2.1955798936610202,
+            2.1955148592411877
+          ],
+          "terrain_sha256": "0ae1ca5450c076f90b82bd2cc1f5a387afa503f1ffea6039f72ce49390101aea"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73109,
+        "height": -12,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2556,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 909,
+          "lateral_mm": 91,
+          "max_tilt_deg": 14.75,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.78,
+          "pad_loads_at_arm_n": [
+            3.388957774671108,
+            3.651486210826129,
+            2.0899551474192077,
+            2.3563249704954563
+          ],
+          "terrain_sha256": "68c00e1e17cbcbcf932af62d4923502c5353f0667c76c650a6646869d7d6efb8"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2528,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 945,
+          "lateral_mm": 43,
+          "max_tilt_deg": 15.59,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.66,
+          "pad_loads_at_arm_n": [
+            3.678796023306665,
+            3.95314963390203,
+            1.7416832953120513,
+            2.03539537410383
+          ],
+          "terrain_sha256": "68c00e1e17cbcbcf932af62d4923502c5353f0667c76c650a6646869d7d6efb8"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2541,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 960,
+          "lateral_mm": 59,
+          "max_tilt_deg": 15.37,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.3,
+          "pad_loads_at_arm_n": [
+            3.6756000309641808,
+            3.9514293987046827,
+            1.7386285429964885,
+            2.033173459559854
+          ],
+          "terrain_sha256": "68c00e1e17cbcbcf932af62d4923502c5353f0667c76c650a6646869d7d6efb8"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73109,
+        "height": 16,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2383,
+            2360,
+            2116,
+            2132
+          ],
+          "seconds": 36,
+          "forward_mm": 2264,
+          "lateral_mm": 40,
+          "max_tilt_deg": 12.27,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.39,
+          "pad_loads_at_arm_n": [
+            3.6195847041284415,
+            3.619456647269076,
+            2.2499952606213287,
+            2.2499348669634367
+          ],
+          "terrain_sha256": "82bacbaa88bf27522badd262d0f959656dbaaf13b8aac0792aa2000bc50fd008"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2562,
+            2528,
+            2280,
+            2311
+          ],
+          "seconds": 36,
+          "forward_mm": 2436,
+          "lateral_mm": 43,
+          "max_tilt_deg": 13.41,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 15.88,
+          "pad_loads_at_arm_n": [
+            3.621847493829368,
+            3.621699439703881,
+            2.182286078539365,
+            2.182220155620098
+          ],
+          "terrain_sha256": "82bacbaa88bf27522badd262d0f959656dbaaf13b8aac0792aa2000bc50fd008"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2660,
+            2630,
+            2380,
+            2412
+          ],
+          "seconds": 36,
+          "forward_mm": 2536,
+          "lateral_mm": 34,
+          "max_tilt_deg": 11.67,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.38,
+          "pad_loads_at_arm_n": [
+            3.620886518578294,
+            3.6207375646996187,
+            2.180808158959764,
+            2.1807421022329523
+          ],
+          "terrain_sha256": "82bacbaa88bf27522badd262d0f959656dbaaf13b8aac0792aa2000bc50fd008"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73121,
+        "height": 20,
+        "varied": true,
+        "voltage": 11.7,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1076,
+          "final_foot_x_mm": [
+            2138,
+            2172,
+            1926,
+            1884
+          ],
+          "seconds": 36,
+          "forward_mm": 2041,
+          "lateral_mm": 69,
+          "max_tilt_deg": 11.04,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 15.74,
+          "pad_loads_at_arm_n": [
+            3.7473141320628445,
+            3.747194128676139,
+            2.38689082425563,
+            2.3868330086481535
+          ],
+          "terrain_sha256": "cca787a84d37dfe7b5c1eb5d3ae4da91809de68e2dce0c7c717ae7e45cdeb9d5"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1076,
+          "final_foot_x_mm": [
+            2256,
+            2289,
+            2042,
+            2002
+          ],
+          "seconds": 36,
+          "forward_mm": 2163,
+          "lateral_mm": 74,
+          "max_tilt_deg": 11.02,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 16.4,
+          "pad_loads_at_arm_n": [
+            3.761343949616977,
+            3.7612034108129073,
+            2.3111904155639067,
+            2.3111250349661634
+          ],
+          "terrain_sha256": "cca787a84d37dfe7b5c1eb5d3ae4da91809de68e2dce0c7c717ae7e45cdeb9d5"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1076,
+          "final_foot_x_mm": [
+            2403,
+            2372,
+            2121,
+            2154
+          ],
+          "seconds": 36,
+          "forward_mm": 2279,
+          "lateral_mm": 87,
+          "max_tilt_deg": 12.82,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 16.78,
+          "pad_loads_at_arm_n": [
+            3.759904083741866,
+            3.7597627802079367,
+            2.309355121099895,
+            2.3092895612235482
+          ],
+          "terrain_sha256": "cca787a84d37dfe7b5c1eb5d3ae4da91809de68e2dce0c7c717ae7e45cdeb9d5"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73121,
+        "height": 18,
+        "varied": true,
+        "voltage": 11.7,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 3060,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 737,
+          "lateral_mm": 155,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 4.7,
+          "pad_loads_at_arm_n": [
+            3.7471707020880274,
+            3.367806971614252,
+            2.468252903531816,
+            2.0813747832652805
+          ],
+          "terrain_sha256": "e4fdfc458c90f8d5cfc9d539927d9affa9d5f57f5b6fc0b8d1b99326cd0c79c9"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2954,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 801,
+          "lateral_mm": 110,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 5.29,
+          "pad_loads_at_arm_n": [
+            4.053347326412455,
+            3.6590393325960364,
+            2.15181062178196,
+            1.7225875869940759
+          ],
+          "terrain_sha256": "e4fdfc458c90f8d5cfc9d539927d9affa9d5f57f5b6fc0b8d1b99326cd0c79c9"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2895,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 778,
+          "lateral_mm": 84,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 5.7,
+          "pad_loads_at_arm_n": [
+            4.052462983568614,
+            3.656172853687117,
+            2.1499758942567557,
+            1.7197629059910398
+          ],
+          "terrain_sha256": "e4fdfc458c90f8d5cfc9d539927d9affa9d5f57f5b6fc0b8d1b99326cd0c79c9"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73121,
+        "height": 18,
+        "varied": true,
+        "voltage": 11.7,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2410,
+            2375,
+            2125,
+            2164
+          ],
+          "seconds": 36,
+          "forward_mm": 2275,
+          "lateral_mm": 36,
+          "max_tilt_deg": 9.41,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 17.33,
+          "pad_loads_at_arm_n": [
+            3.7652313855374944,
+            3.765105140962241,
+            2.3682841902367087,
+            2.3682236430422865
+          ],
+          "terrain_sha256": "715f646a9c9dc6500ae2feca4641a9f55bc6593d22da9a5b7cdbd6b594b47af5"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2461,
+            2432,
+            2179,
+            2221
+          ],
+          "seconds": 36,
+          "forward_mm": 2330,
+          "lateral_mm": 37,
+          "max_tilt_deg": 9.99,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 16.24,
+          "pad_loads_at_arm_n": [
+            3.767950351431209,
+            3.767804833825327,
+            2.2977937224915674,
+            2.297727109025305
+          ],
+          "terrain_sha256": "715f646a9c9dc6500ae2feca4641a9f55bc6593d22da9a5b7cdbd6b594b47af5"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2604,
+            2572,
+            2316,
+            2360
+          ],
+          "seconds": 36,
+          "forward_mm": 2470,
+          "lateral_mm": 38,
+          "max_tilt_deg": 12.02,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 16.92,
+          "pad_loads_at_arm_n": [
+            3.763281823896741,
+            3.7631353580413367,
+            2.2939200164820757,
+            2.2938533001677017
+          ],
+          "terrain_sha256": "715f646a9c9dc6500ae2feca4641a9f55bc6593d22da9a5b7cdbd6b594b47af5"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73127,
+        "height": 23,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1139,
+          "final_foot_x_mm": [
+            2125,
+            2118,
+            1868,
+            1904
+          ],
+          "seconds": 36,
+          "forward_mm": 2036,
+          "lateral_mm": 103,
+          "max_tilt_deg": 14.04,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 19.88,
+          "pad_loads_at_arm_n": [
+            3.747314132062787,
+            3.7471941286763384,
+            2.386890824255026,
+            2.3868330086487557
+          ],
+          "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1139,
+          "final_foot_x_mm": [
+            2220,
+            2220,
+            1970,
+            1974
+          ],
+          "seconds": 36,
+          "forward_mm": 2123,
+          "lateral_mm": 84,
+          "max_tilt_deg": 11.97,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 21.09,
+          "pad_loads_at_arm_n": [
+            3.7613439496105903,
+            3.7612034108192276,
+            2.3111904155727916,
+            2.3111250349571377
+          ],
+          "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+        },
+        "ring": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 21.928,
+            "error_deg": 38.89847946166992
+          },
+          "finish_mm": 1139,
+          "final_foot_x_mm": [
+            1272,
+            1305,
+            1044,
+            1106
+          ],
+          "seconds": 21.928,
+          "forward_mm": 1248,
+          "lateral_mm": 59,
+          "max_tilt_deg": 18.78,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 20.05,
+          "pad_loads_at_arm_n": [
+            3.7599040837455115,
+            3.7597627802040785,
+            2.309355121090502,
+            2.3092895612330824
+          ],
+          "terrain_sha256": "1c16ac2d3a9c07c8ef1cd0623a23ff1972359b16297928f675176444b788636d"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73127,
+        "height": -18,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 3045,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 750,
+          "lateral_mm": 175,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 4.24,
+          "pad_loads_at_arm_n": [
+            3.3676427417347856,
+            3.746538498238035,
+            2.0816947620532824,
+            2.46818578908232
+          ],
+          "terrain_sha256": "f2faec487c07fdd8bcb8a0b6a0863657021731211802e60dc239beba6b87204d"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 3029,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 815,
+          "lateral_mm": 106,
+          "max_tilt_deg": 18.18,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 5.82,
+          "pad_loads_at_arm_n": [
+            3.6586696488670194,
+            4.052615418353546,
+            1.722815282481774,
+            2.1516371670243353
+          ],
+          "terrain_sha256": "f2faec487c07fdd8bcb8a0b6a0863657021731211802e60dc239beba6b87204d"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 3054,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 837,
+          "lateral_mm": 83,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 4.99,
+          "pad_loads_at_arm_n": [
+            3.656130247659422,
+            4.052037255633973,
+            1.7201094794384078,
+            2.15000730076565
+          ],
+          "terrain_sha256": "f2faec487c07fdd8bcb8a0b6a0863657021731211802e60dc239beba6b87204d"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73127,
+        "height": 22,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2237,
+            2226,
+            1974,
+            2015
+          ],
+          "seconds": 36,
+          "forward_mm": 2131,
+          "lateral_mm": 39,
+          "max_tilt_deg": 14.72,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 24.16,
+          "pad_loads_at_arm_n": [
+            3.7652313855374944,
+            3.765105140962241,
+            2.3682841902367087,
+            2.3682236430422865
+          ],
+          "terrain_sha256": "f4eb5fabcbe158d1bc58ec5090ba5c064e93451c83d7930f442f70d16a1a9f6f"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2342,
+            2331,
+            2080,
+            2120
+          ],
+          "seconds": 36,
+          "forward_mm": 2237,
+          "lateral_mm": 42,
+          "max_tilt_deg": 12.92,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 21.48,
+          "pad_loads_at_arm_n": [
+            3.767950351431209,
+            3.767804833825327,
+            2.2977937224915674,
+            2.297727109025305
+          ],
+          "terrain_sha256": "f4eb5fabcbe158d1bc58ec5090ba5c064e93451c83d7930f442f70d16a1a9f6f"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2380,
+            2367,
+            2118,
+            2155
+          ],
+          "seconds": 36,
+          "forward_mm": 2274,
+          "lateral_mm": 42,
+          "max_tilt_deg": 14.79,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 22.73,
+          "pad_loads_at_arm_n": [
+            3.763281823896741,
+            3.7631353580413367,
+            2.2939200164820757,
+            2.2938533001677017
+          ],
+          "terrain_sha256": "f4eb5fabcbe158d1bc58ec5090ba5c064e93451c83d7930f442f70d16a1a9f6f"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73133,
+        "height": 15,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1064,
+          "final_foot_x_mm": [
+            2211,
+            2202,
+            1954,
+            1971
+          ],
+          "seconds": 36,
+          "forward_mm": 2119,
+          "lateral_mm": 58,
+          "max_tilt_deg": 10.37,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.72,
+          "pad_loads_at_arm_n": [
+            3.60440238278298,
+            3.6042808380852387,
+            2.2694561727710703,
+            2.269398336027099
+          ],
+          "terrain_sha256": "48e87cb66394833a829fc826fcfd103794133206b62da610be7e33ef6ed4aab8"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1064,
+          "final_foot_x_mm": [
+            2365,
+            2332,
+            2077,
+            2120
+          ],
+          "seconds": 36,
+          "forward_mm": 2249,
+          "lateral_mm": 44,
+          "max_tilt_deg": 11.19,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.27,
+          "pad_loads_at_arm_n": [
+            3.618922928421277,
+            3.6187801077271016,
+            2.197350534746235,
+            2.1972856700831436
+          ],
+          "terrain_sha256": "48e87cb66394833a829fc826fcfd103794133206b62da610be7e33ef6ed4aab8"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1064,
+          "final_foot_x_mm": [
+            2470,
+            2436,
+            2182,
+            2224
+          ],
+          "seconds": 36,
+          "forward_mm": 2350,
+          "lateral_mm": 54,
+          "max_tilt_deg": 10.28,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.46,
+          "pad_loads_at_arm_n": [
+            3.6176127954114325,
+            3.6174691934286427,
+            2.195579893661127,
+            2.195514859241282
+          ],
+          "terrain_sha256": "48e87cb66394833a829fc826fcfd103794133206b62da610be7e33ef6ed4aab8"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73133,
+        "height": 12,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2559,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 885,
+          "lateral_mm": 89,
+          "max_tilt_deg": 14.3,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.64,
+          "pad_loads_at_arm_n": [
+            3.649710137056209,
+            3.3876105351301824,
+            2.3565100064486013,
+            2.09078648159074
+          ],
+          "terrain_sha256": "ca90c246e39f3f397a50aaabb6b12630020c9b2729edac214353f90a5e8f036a"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2528,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 923,
+          "lateral_mm": 57,
+          "max_tilt_deg": 15.57,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.06,
+          "pad_loads_at_arm_n": [
+            3.9521355547987067,
+            3.6779254901376435,
+            2.035939684685616,
+            1.7426012643216338
+          ],
+          "terrain_sha256": "ca90c246e39f3f397a50aaabb6b12630020c9b2729edac214353f90a5e8f036a"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2526,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 944,
+          "lateral_mm": 58,
+          "max_tilt_deg": 14.43,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.92,
+          "pad_loads_at_arm_n": [
+            3.953404880966575,
+            3.677817751146608,
+            2.0354128887041116,
+            1.7410556346638164
+          ],
+          "terrain_sha256": "ca90c246e39f3f397a50aaabb6b12630020c9b2729edac214353f90a5e8f036a"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73133,
+        "height": 12,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2317,
+            2297,
+            2045,
+            2086
+          ],
+          "seconds": 36,
+          "forward_mm": 2196,
+          "lateral_mm": 35,
+          "max_tilt_deg": 9.98,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.25,
+          "pad_loads_at_arm_n": [
+            3.6195847041284415,
+            3.619456647269076,
+            2.2499952606213287,
+            2.2499348669634367
+          ],
+          "terrain_sha256": "0259ada6847d1bff02f713316e118ce8316c57f093c1dee879bc796b636b12c5"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2366,
+            2354,
+            2100,
+            2142
+          ],
+          "seconds": 36,
+          "forward_mm": 2254,
+          "lateral_mm": 46,
+          "max_tilt_deg": 11.36,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.67,
+          "pad_loads_at_arm_n": [
+            3.621847493829368,
+            3.621699439703881,
+            2.182286078539365,
+            2.182220155620098
+          ],
+          "terrain_sha256": "0259ada6847d1bff02f713316e118ce8316c57f093c1dee879bc796b636b12c5"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2535,
+            2504,
+            2249,
+            2292
+          ],
+          "seconds": 36,
+          "forward_mm": 2400,
+          "lateral_mm": 43,
+          "max_tilt_deg": 12.33,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 19.48,
+          "pad_loads_at_arm_n": [
+            3.620886518578294,
+            3.6207375646996187,
+            2.180808158959764,
+            2.1807421022329523
+          ],
+          "terrain_sha256": "0259ada6847d1bff02f713316e118ce8316c57f093c1dee879bc796b636b12c5"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73141,
+        "height": 18,
+        "varied": true,
+        "voltage": 11.7,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1134,
+          "final_foot_x_mm": [
+            1893,
+            1910,
+            1680,
+            1645
+          ],
+          "seconds": 36,
+          "forward_mm": 1800,
+          "lateral_mm": 92,
+          "max_tilt_deg": 10.74,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 15.38,
+          "pad_loads_at_arm_n": [
+            3.604402382782964,
+            3.604280838085214,
+            2.2694561727710916,
+            2.2693983360270984
+          ],
+          "terrain_sha256": "8a89703bbf5b636c39e21a636332e0437e62ccf8a3d0f266b620b09007830d97"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1134,
+          "final_foot_x_mm": [
+            2307,
+            2315,
+            2085,
+            2056
+          ],
+          "seconds": 36,
+          "forward_mm": 2215,
+          "lateral_mm": 69,
+          "max_tilt_deg": 10.63,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 15.35,
+          "pad_loads_at_arm_n": [
+            3.61892292842128,
+            3.618780107727158,
+            2.1973505347462092,
+            2.1972856700831613
+          ],
+          "terrain_sha256": "8a89703bbf5b636c39e21a636332e0437e62ccf8a3d0f266b620b09007830d97"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1134,
+          "final_foot_x_mm": [
+            2293,
+            2302,
+            2066,
+            2043
+          ],
+          "seconds": 36,
+          "forward_mm": 2202,
+          "lateral_mm": 71,
+          "max_tilt_deg": 10.79,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 15.24,
+          "pad_loads_at_arm_n": [
+            3.6176127954113158,
+            3.617469193428809,
+            2.1955798936611024,
+            2.1955148592411797
+          ],
+          "terrain_sha256": "8a89703bbf5b636c39e21a636332e0437e62ccf8a3d0f266b620b09007830d97"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73141,
+        "height": -12,
+        "varied": true,
+        "voltage": 11.7,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2557,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 892,
+          "lateral_mm": 75,
+          "max_tilt_deg": 15.28,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 16,
+          "pad_loads_at_arm_n": [
+            3.3873144060107645,
+            3.64895783363685,
+            2.091137629725308,
+            2.356497429387434
+          ],
+          "terrain_sha256": "a4c98457206b8d008ce412698e3500c3a48401f398d70424a5d6ca8886372aac"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2535,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 932,
+          "lateral_mm": 53,
+          "max_tilt_deg": 15.7,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 15.81,
+          "pad_loads_at_arm_n": [
+            3.677795757155937,
+            3.951623947386986,
+            1.7429927627744104,
+            2.0360348746655967
+          ],
+          "terrain_sha256": "a4c98457206b8d008ce412698e3500c3a48401f398d70424a5d6ca8886372aac"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2513,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 956,
+          "lateral_mm": 55,
+          "max_tilt_deg": 14.6,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 14.63,
+          "pad_loads_at_arm_n": [
+            3.6777031116018524,
+            3.9529030367089106,
+            1.7414532817424422,
+            2.0355141377291086
+          ],
+          "terrain_sha256": "a4c98457206b8d008ce412698e3500c3a48401f398d70424a5d6ca8886372aac"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73141,
+        "height": 16,
+        "varied": true,
+        "voltage": 11.7,
+        "mass": 1.3490778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2283,
+            2273,
+            2020,
+            2060
+          ],
+          "seconds": 36,
+          "forward_mm": 2175,
+          "lateral_mm": 38,
+          "max_tilt_deg": 11.65,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 15.95,
+          "pad_loads_at_arm_n": [
+            3.6195847041284415,
+            3.619456647269076,
+            2.2499952606213287,
+            2.2499348669634367
+          ],
+          "terrain_sha256": "b65e70f48ea5ccef4d43ab96a21cd4eb4a92f75fb40a97e12e3548dbc33ac3c2"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2367,
+            2359,
+            2105,
+            2146
+          ],
+          "seconds": 36,
+          "forward_mm": 2259,
+          "lateral_mm": 60,
+          "max_tilt_deg": 15,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 16.61,
+          "pad_loads_at_arm_n": [
+            3.621847493829368,
+            3.621699439703881,
+            2.182286078539365,
+            2.182220155620098
+          ],
+          "terrain_sha256": "b65e70f48ea5ccef4d43ab96a21cd4eb4a92f75fb40a97e12e3548dbc33ac3c2"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2556,
+            2534,
+            2286,
+            2323
+          ],
+          "seconds": 36,
+          "forward_mm": 2435,
+          "lateral_mm": 40,
+          "max_tilt_deg": 10.88,
+          "peak_nm": [
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78,
+            0.78
+          ],
+          "peak_limit_pct": 15.59,
+          "pad_loads_at_arm_n": [
+            3.620886518578294,
+            3.6207375646996187,
+            2.180808158959764,
+            2.1807421022329523
+          ],
+          "terrain_sha256": "b65e70f48ea5ccef4d43ab96a21cd4eb4a92f75fb40a97e12e3548dbc33ac3c2"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73147,
+        "height": 20,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1158,
+          "final_foot_x_mm": [
+            2284,
+            2258,
+            2004,
+            2048
+          ],
+          "seconds": 36,
+          "forward_mm": 2158,
+          "lateral_mm": 33,
+          "max_tilt_deg": 13.35,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 20.51,
+          "pad_loads_at_arm_n": [
+            3.7473141320628445,
+            3.747194128676139,
+            2.38689082425563,
+            2.3868330086481535
+          ],
+          "terrain_sha256": "e1775dc2d5fc2e5529af7ea7ffbac292e002a47c931242475e78211cc4bb6fb1"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1158,
+          "final_foot_x_mm": [
+            2359,
+            2329,
+            2074,
+            2118
+          ],
+          "seconds": 36,
+          "forward_mm": 2228,
+          "lateral_mm": 57,
+          "max_tilt_deg": 11.99,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 21.41,
+          "pad_loads_at_arm_n": [
+            3.761343949616977,
+            3.7612034108129073,
+            2.3111904155639067,
+            2.3111250349661634
+          ],
+          "terrain_sha256": "e1775dc2d5fc2e5529af7ea7ffbac292e002a47c931242475e78211cc4bb6fb1"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1158,
+          "final_foot_x_mm": [
+            2421,
+            2408,
+            2160,
+            2188
+          ],
+          "seconds": 36,
+          "forward_mm": 2315,
+          "lateral_mm": 40,
+          "max_tilt_deg": 11.86,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 21.8,
+          "pad_loads_at_arm_n": [
+            3.759904083741866,
+            3.7597627802079367,
+            2.309355121099895,
+            2.3092895612235482
+          ],
+          "terrain_sha256": "e1775dc2d5fc2e5529af7ea7ffbac292e002a47c931242475e78211cc4bb6fb1"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73147,
+        "height": 18,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 3052,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 728,
+          "lateral_mm": 172,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 4.02,
+          "pad_loads_at_arm_n": [
+            3.747001283077026,
+            3.368713091783266,
+            2.469722020964417,
+            2.08400635464518
+          ],
+          "terrain_sha256": "99ea55f55da6f423b47534c4acd02067e1af72e5cc88b2b1cfb1aa2ce153cac2"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2949,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 784,
+          "lateral_mm": 103,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 6.48,
+          "pad_loads_at_arm_n": [
+            4.051376805619648,
+            3.657630662734223,
+            2.1518534349071716,
+            1.7234868159918972
+          ],
+          "terrain_sha256": "99ea55f55da6f423b47534c4acd02067e1af72e5cc88b2b1cfb1aa2ce153cac2"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2875,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 801,
+          "lateral_mm": 100,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 6.19,
+          "pad_loads_at_arm_n": [
+            4.05113554044785,
+            3.655464338178114,
+            2.1503721935365787,
+            1.7209993356743558
+          ],
+          "terrain_sha256": "99ea55f55da6f423b47534c4acd02067e1af72e5cc88b2b1cfb1aa2ce153cac2"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73147,
+        "height": 18,
+        "varied": true,
+        "voltage": 10.5,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2439,
+            2421,
+            2167,
+            2198
+          ],
+          "seconds": 36,
+          "forward_mm": 2323,
+          "lateral_mm": 63,
+          "max_tilt_deg": 12.83,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 21.49,
+          "pad_loads_at_arm_n": [
+            3.7652313855374944,
+            3.765105140962241,
+            2.3682841902367087,
+            2.3682236430422865
+          ],
+          "terrain_sha256": "4763918934941cc8ebc9d72db028ffe7d8404d3ebbd0fd9ece7d88b7e493d700"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2511,
+            2479,
+            2224,
+            2266
+          ],
+          "seconds": 36,
+          "forward_mm": 2378,
+          "lateral_mm": 36,
+          "max_tilt_deg": 12.58,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 25.03,
+          "pad_loads_at_arm_n": [
+            3.767950351431209,
+            3.767804833825327,
+            2.2977937224915674,
+            2.297727109025305
+          ],
+          "terrain_sha256": "4763918934941cc8ebc9d72db028ffe7d8404d3ebbd0fd9ece7d88b7e493d700"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2571,
+            2540,
+            2293,
+            2320
+          ],
+          "seconds": 36,
+          "forward_mm": 2447,
+          "lateral_mm": 53,
+          "max_tilt_deg": 16.02,
+          "peak_nm": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "peak_limit_pct": 25.58,
+          "pad_loads_at_arm_n": [
+            3.763281823896741,
+            3.7631353580413367,
+            2.2939200164820757,
+            2.2938533001677017
+          ],
+          "terrain_sha256": "4763918934941cc8ebc9d72db028ffe7d8404d3ebbd0fd9ece7d88b7e493d700"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "home",
+        "seed": 73169,
+        "height": 23,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1127,
+          "final_foot_x_mm": [
+            2175,
+            2163,
+            1910,
+            1954
+          ],
+          "seconds": 36,
+          "forward_mm": 2079,
+          "lateral_mm": 54,
+          "max_tilt_deg": 11.94,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.02,
+          "pad_loads_at_arm_n": [
+            3.747314132062884,
+            3.747194128676354,
+            2.3868908242554774,
+            2.386833008648664
+          ],
+          "terrain_sha256": "a6dd70f988b7f6a3ab9c76e90175d21b0249807e8e205789225dea912eaa5e3b"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1127,
+          "final_foot_x_mm": [
+            2273,
+            2244,
+            1996,
+            2025
+          ],
+          "seconds": 36,
+          "forward_mm": 2163,
+          "lateral_mm": 55,
+          "max_tilt_deg": 11.75,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 16.24,
+          "pad_loads_at_arm_n": [
+            3.7613439496131003,
+            3.7612034108165444,
+            2.311190415569272,
+            2.3111250349603187
+          ],
+          "terrain_sha256": "a6dd70f988b7f6a3ab9c76e90175d21b0249807e8e205789225dea912eaa5e3b"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1127,
+          "final_foot_x_mm": [
+            2366,
+            2349,
+            2101,
+            2120
+          ],
+          "seconds": 36,
+          "forward_mm": 2263,
+          "lateral_mm": 52,
+          "max_tilt_deg": 13.45,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 17.31,
+          "pad_loads_at_arm_n": [
+            3.7599040837444164,
+            3.759762780205369,
+            2.3093551210941827,
+            2.3092895612291775
+          ],
+          "terrain_sha256": "a6dd70f988b7f6a3ab9c76e90175d21b0249807e8e205789225dea912eaa5e3b"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "incline",
+        "seed": 73169,
+        "height": -18,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 3059,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 761,
+          "lateral_mm": 165,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 3.57,
+          "pad_loads_at_arm_n": [
+            3.367814532885233,
+            3.7449916085774744,
+            2.0850445884587643,
+            2.4696245908475367
+          ],
+          "terrain_sha256": "da550639825ac289744ecbf70466efbd4f05be6ec5a9fac9e1e35598c77a7207"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 3043,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 823,
+          "lateral_mm": 96,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 4.02,
+          "pad_loads_at_arm_n": [
+            3.6571060641077517,
+            4.050101449555669,
+            1.7245783160678012,
+            2.1521187625405385
+          ],
+          "terrain_sha256": "da550639825ac289744ecbf70466efbd4f05be6ec5a9fac9e1e35598c77a7207"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "loaded_foot_samples": 2880,
+          "off_face": 0,
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 803,
+          "lateral_mm": 96,
+          "max_tilt_deg": 18,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 5.87,
+          "pad_loads_at_arm_n": [
+            3.6549789437452005,
+            4.049883947323869,
+            1.7221121445795498,
+            2.1506483012396176
+          ],
+          "terrain_sha256": "da550639825ac289744ecbf70466efbd4f05be6ec5a9fac9e1e35598c77a7207"
+        }
+      }
+    },
+    {
+      "series": "new",
+      "config": {
+        "revision": "bank-stop-v1",
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "scanMs": 5,
+        "bankStart": "surface",
+        "mode": "yard",
+        "seed": 73169,
+        "height": 22,
+        "varied": true,
+        "voltage": 11.1,
+        "mass": 1.4090778524131664
+      },
+      "runs": {
+        "sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2298,
+            2287,
+            2036,
+            2075
+          ],
+          "seconds": 36,
+          "forward_mm": 2192,
+          "lateral_mm": 40,
+          "max_tilt_deg": 14.24,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 19.97,
+          "pad_loads_at_arm_n": [
+            3.7652313855374944,
+            3.765105140962241,
+            2.3682841902367087,
+            2.3682236430422865
+          ],
+          "terrain_sha256": "987ce2fa8d96afff96b8fe047c370a6a51b9506b4540acb4272366135a8fb5a0"
+        },
+        "mesh-sphere": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2365,
+            2350,
+            2102,
+            2137
+          ],
+          "seconds": 36,
+          "forward_mm": 2255,
+          "lateral_mm": 45,
+          "max_tilt_deg": 13.16,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 19.61,
+          "pad_loads_at_arm_n": [
+            3.767950351431209,
+            3.767804833825327,
+            2.2977937224915674,
+            2.297727109025305
+          ],
+          "terrain_sha256": "987ce2fa8d96afff96b8fe047c370a6a51b9506b4540acb4272366135a8fb5a0"
+        },
+        "ring": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "finish_mm": 1102,
+          "final_foot_x_mm": [
+            2562,
+            2544,
+            2290,
+            2333
+          ],
+          "seconds": 36,
+          "forward_mm": 2443,
+          "lateral_mm": 43,
+          "max_tilt_deg": 14.5,
+          "peak_nm": [
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74,
+            0.74
+          ],
+          "peak_limit_pct": 19.36,
+          "pad_loads_at_arm_n": [
+            3.763281823896741,
+            3.7631353580413367,
+            2.2939200164820757,
+            2.2938533001677017
+          ],
+          "terrain_sha256": "987ce2fa8d96afff96b8fe047c370a6a51b9506b4540acb4272366135a8fb5a0"
+        }
+      }
+    }
+  ]
+}

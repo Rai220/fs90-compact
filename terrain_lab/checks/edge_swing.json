@@ -1,0 +1,3332 @@
+{
+  "engine": "4.0.1",
+  "physical_tests": 0,
+  "hashes": {
+    "edge-trials.mjs": "06ded94e5b14c44cacd99997a535d84a9abbef46530233bd5d855dce59e1372a",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/battery.mjs": "06e087de664091dc1d105911aba33ba0573915a77c2425be2dffaf9e22bc3678",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "src/arm-start.mjs": "bdbc4add61afca27a75cae96f6c48f07dbc636e6cbdad7b2e415cc975aa5433d",
+    "../controller/include/EdgeSwing.h": "6c4e559089d83a7391dc2c55e912fac2c4293ef879d4c1e95a1d9ef765acb171",
+    "../controller/include/TerrainController.h": "052243be5d4e0a735c014aae311f71c2ce3ec3eff8fd401d8b2b11e60691a529",
+    "../checks/battery_routes.json": "414c638b2f9b00a7a7efb16e09d76290ec8a2c6de0e378b109781835d01d7be8",
+    "arm-start.wasm": "2dc7b4fb3028252843c6cc82c5b815e96b961251b641ef27af246b45c84c2fda",
+    "swing-clearance.wasm": "a71601243678f5d4026b181daf608709f9f1863b7985aa3a6ede02fb98ff5cf7",
+    "edge-swing.wasm": "545d787795f81c61325b79570d0c7d28eea07c945cb0ebbe0c39898f37950035"
+  },
+  "rows": [
+    {
+      "series": "development",
+      "config": {
+        "mode": "home",
+        "seed": 82009,
+        "varied": true,
+        "height": 23,
+        "footProfile": "ring",
+        "voltage": 10.5,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "mass": 1.3690684453697093,
+        "packGrams": 100
+      },
+      "runs": {
+        "park": {
+          "start": "e4b6e4e96b274b094933246d29edba60f2486af74319242437eafad19a50cf29",
+          "sensor_target_sha256": "2644373d65eec00e3a906bb437547d0179a2017f6e0ddefe6d943f5938e437ad",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 1549,
+          "side_mm": 352,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.64
+        },
+        "high": {
+          "start": "e4b6e4e96b274b094933246d29edba60f2486af74319242437eafad19a50cf29",
+          "sensor_target_sha256": "1c26a4a4feb39f921eb9f2f0e0a3224e3e16040744a90b726a6fe6d72631fdee",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2034,
+          "side_mm": 133,
+          "sill_s": 25.38,
+          "cutout": null,
+          "peak_tilt_deg": 13.46
+        },
+        "auto": {
+          "start": "e4b6e4e96b274b094933246d29edba60f2486af74319242437eafad19a50cf29",
+          "sensor_target_sha256": "1c26a4a4feb39f921eb9f2f0e0a3224e3e16040744a90b726a6fe6d72631fdee",
+          "frames": 1800,
+          "active_frames": 562,
+          "switches": [
+            {
+              "time_s": 14.94,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 12.015609741210938,
+              "rise_mm": 11.07960033416748,
+              "forward_mm_s": 59.297584533691406,
+              "valid": 7
+            },
+            {
+              "time_s": 26.18,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": -5.17620849609375,
+              "rise_mm": -1.8561129570007324,
+              "forward_mm_s": 59.20858383178711,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2034,
+          "side_mm": 133,
+          "sill_s": 25.38,
+          "cutout": null,
+          "peak_tilt_deg": 13.46
+        }
+      }
+    },
+    {
+      "series": "development",
+      "config": {
+        "mode": "home",
+        "seed": 82021,
+        "varied": true,
+        "height": 18,
+        "footProfile": "ring",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "mass": 1.3690684453697093,
+        "packGrams": 100
+      },
+      "runs": {
+        "park": {
+          "start": "b4e89203762220c8bb77342aa93ce09fe95210448b4562b24064e5c25e14955c",
+          "sensor_target_sha256": "8f5f9885260e910c91b2b4e3d4465390297c004ed0d687e8ce2dcb16949785f3",
+          "frames": 952,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 1127,
+          "side_mm": 64,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 19.028,
+            "error_deg": 33.196189880371094
+          },
+          "peak_tilt_deg": 18.03
+        },
+        "high": {
+          "start": "b4e89203762220c8bb77342aa93ce09fe95210448b4562b24064e5c25e14955c",
+          "sensor_target_sha256": "d3beb14ea4f8279984fffea873592686aec5c4dd78851c1d0edf19495b03410a",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2276,
+          "side_mm": 64,
+          "sill_s": 22.02,
+          "cutout": null,
+          "peak_tilt_deg": 11.43
+        },
+        "auto": {
+          "start": "b4e89203762220c8bb77342aa93ce09fe95210448b4562b24064e5c25e14955c",
+          "sensor_target_sha256": "d3beb14ea4f8279984fffea873592686aec5c4dd78851c1d0edf19495b03410a",
+          "frames": 1800,
+          "active_frames": 689,
+          "switches": [
+            {
+              "time_s": 13.82,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 14.08807373046875,
+              "rise_mm": 9.99445915222168,
+              "forward_mm_s": 47.80522918701172,
+              "valid": 7
+            },
+            {
+              "time_s": 27.6,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": 0.413604736328125,
+              "rise_mm": 0.482696533203125,
+              "forward_mm_s": 58.80233383178711,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2276,
+          "side_mm": 64,
+          "sill_s": 22.02,
+          "cutout": null,
+          "peak_tilt_deg": 11.43
+        }
+      }
+    },
+    {
+      "series": "development",
+      "config": {
+        "mode": "yard",
+        "seed": 52237,
+        "varied": true,
+        "height": 18,
+        "footProfile": "sphere",
+        "voltage": 11.1,
+        "shoulder": "printed",
+        "revision": "bank-stop-v1",
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "bankStart": "surface",
+        "scanMs": 5,
+        "mass": 1.3690684453697093,
+        "packGrams": 100
+      },
+      "runs": {
+        "park": {
+          "start": "be5815c27aeea215d02f9eaa73013f56b12c6ceb6f86c7b9eb496169caa5691f",
+          "sensor_target_sha256": "8ec5f7de91f67ab085fee485c60a347a45219375cd97d5485f7e05085790bc31",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2363,
+          "side_mm": 36,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.61
+        },
+        "high": {
+          "start": "be5815c27aeea215d02f9eaa73013f56b12c6ceb6f86c7b9eb496169caa5691f",
+          "sensor_target_sha256": "e1530482d8a66bfe4e37ba71cb2141f9a3635115b42ec3ebda10d1f09a0b989c",
+          "frames": 639,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 772,
+          "side_mm": 73,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 12.768,
+            "error_deg": 40.50326156616211
+          },
+          "peak_tilt_deg": 23.92
+        },
+        "auto": {
+          "start": "be5815c27aeea215d02f9eaa73013f56b12c6ceb6f86c7b9eb496169caa5691f",
+          "sensor_target_sha256": "8ec5f7de91f67ab085fee485c60a347a45219375cd97d5485f7e05085790bc31",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2363,
+          "side_mm": 36,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.61
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91103,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "home",
+        "height": 15
+      },
+      "runs": {
+        "park": {
+          "start": "4e91b59e87f98b7acce0e124351c222c3416ff5413b77e182625012c65d67a2a",
+          "sensor_target_sha256": "1d1b74d1682a734807a0a026cf5a116c2e9ded95a69f3bde5cb586be687ac9ae",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2260,
+          "side_mm": 70,
+          "sill_s": 22.44,
+          "cutout": null,
+          "peak_tilt_deg": 11.42
+        },
+        "high": {
+          "start": "4e91b59e87f98b7acce0e124351c222c3416ff5413b77e182625012c65d67a2a",
+          "sensor_target_sha256": "478ecf135b95963ba8562bd86fcc2f8cfdc7eadea3e9eb2396784c29a546f153",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2382,
+          "side_mm": 70,
+          "sill_s": 21.68,
+          "cutout": null,
+          "peak_tilt_deg": 10.8
+        },
+        "auto": {
+          "start": "4e91b59e87f98b7acce0e124351c222c3416ff5413b77e182625012c65d67a2a",
+          "sensor_target_sha256": "1d1b74d1682a734807a0a026cf5a116c2e9ded95a69f3bde5cb586be687ac9ae",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2260,
+          "side_mm": 70,
+          "sill_s": 22.44,
+          "cutout": null,
+          "peak_tilt_deg": 11.42
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91103,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "yard",
+        "height": 12
+      },
+      "runs": {
+        "park": {
+          "start": "934cdd957c6cb6b72fe7d8582f0244830aea069c64df401e7f061e377241f917",
+          "sensor_target_sha256": "518a0ae8ef159e0d78f3b2162001b1e469ef8ee4ea864a6caceec30c2ac4289b",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2501,
+          "side_mm": 42,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.7
+        },
+        "high": {
+          "start": "934cdd957c6cb6b72fe7d8582f0244830aea069c64df401e7f061e377241f917",
+          "sensor_target_sha256": "63901ffa534cd65af9902d1a1e1081ebf2f7e5f2862ae5733e07b59633243c1d",
+          "frames": 440,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 576,
+          "side_mm": 54,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 8.788,
+            "error_deg": 34.54328155517578
+          },
+          "peak_tilt_deg": 19.64
+        },
+        "auto": {
+          "start": "934cdd957c6cb6b72fe7d8582f0244830aea069c64df401e7f061e377241f917",
+          "sensor_target_sha256": "518a0ae8ef159e0d78f3b2162001b1e469ef8ee4ea864a6caceec30c2ac4289b",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2501,
+          "side_mm": 42,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.7
+        }
+      }
+    },
+    {
+      "series": "approach",
+      "shift": 0.38,
+      "config": {
+        "seed": 91103,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "yard",
+        "height": 12
+      },
+      "runs": {
+        "park": {
+          "start": "c322e4aab51da46e5f0e41d26dfd2c5af522f650a948767bb67eaaf3c33581d7",
+          "sensor_target_sha256": "b924bdb4eb1cf388ab732ffe026b23e6422d3569148c5ac4e1d9ba72ea28b929",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2449,
+          "side_mm": 43,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.28
+        },
+        "high": {
+          "start": "c322e4aab51da46e5f0e41d26dfd2c5af522f650a948767bb67eaaf3c33581d7",
+          "sensor_target_sha256": "591efdfca06d695e045504e89741a8547108bb8ed570d49e955e52df9ff01a7d",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2550,
+          "side_mm": 59,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.3
+        },
+        "auto": {
+          "start": "c322e4aab51da46e5f0e41d26dfd2c5af522f650a948767bb67eaaf3c33581d7",
+          "sensor_target_sha256": "b924bdb4eb1cf388ab732ffe026b23e6422d3569148c5ac4e1d9ba72ea28b929",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2449,
+          "side_mm": 43,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.28
+        }
+      }
+    },
+    {
+      "series": "bank",
+      "config": {
+        "seed": 91103,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "incline",
+        "height": -12
+      },
+      "runs": {
+        "park": {
+          "start": "888ed55fc2f8fea36e197b92d4a15f9cfc3ecef9b3cfac21611d308e17a23e2f",
+          "sensor_target_sha256": "26051de454d38bda4e96827946f28fe388163fb71b8fc0f3d0767279ba8f264d",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 964,
+          "side_mm": 48,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.48
+        },
+        "high": {
+          "start": "888ed55fc2f8fea36e197b92d4a15f9cfc3ecef9b3cfac21611d308e17a23e2f",
+          "sensor_target_sha256": "26051de454d38bda4e96827946f28fe388163fb71b8fc0f3d0767279ba8f264d",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 964,
+          "side_mm": 48,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.48
+        },
+        "auto": {
+          "start": "888ed55fc2f8fea36e197b92d4a15f9cfc3ecef9b3cfac21611d308e17a23e2f",
+          "sensor_target_sha256": "26051de454d38bda4e96827946f28fe388163fb71b8fc0f3d0767279ba8f264d",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 964,
+          "side_mm": 48,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.48
+        }
+      }
+    },
+    {
+      "series": "fault",
+      "config": {
+        "seed": 91103,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "home",
+        "height": 20,
+        "fault": "range"
+      },
+      "runs": {
+        "park": {
+          "start": "2cb981ac8ea5ab07aaaf1bccdf3a2e9c296a277801d0e8ea1dbfbf3c04045e3d",
+          "sensor_target_sha256": "0c37393c6dda36bfe05d2fe957293e67bf911857f7a11ea491114aee155d75e2",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2273,
+          "side_mm": 82,
+          "sill_s": 22.86,
+          "cutout": null,
+          "peak_tilt_deg": 11.54
+        },
+        "high": {
+          "start": "2cb981ac8ea5ab07aaaf1bccdf3a2e9c296a277801d0e8ea1dbfbf3c04045e3d",
+          "sensor_target_sha256": "0c37393c6dda36bfe05d2fe957293e67bf911857f7a11ea491114aee155d75e2",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2273,
+          "side_mm": 82,
+          "sill_s": 22.86,
+          "cutout": null,
+          "peak_tilt_deg": 11.54
+        },
+        "auto": {
+          "start": "2cb981ac8ea5ab07aaaf1bccdf3a2e9c296a277801d0e8ea1dbfbf3c04045e3d",
+          "sensor_target_sha256": "0c37393c6dda36bfe05d2fe957293e67bf911857f7a11ea491114aee155d75e2",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2273,
+          "side_mm": 82,
+          "sill_s": 22.86,
+          "cutout": null,
+          "peak_tilt_deg": 11.54
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91117,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "home",
+        "height": 18
+      },
+      "runs": {
+        "park": {
+          "start": "9405a235d6fcf188c21355e1a3156c5658ca8248d7ee02c05f37fb89ec1c32cd",
+          "sensor_target_sha256": "67521ab341372689ff6aa855adb2605e10e0763745552ce6a752e8c6a2f72520",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2063,
+          "side_mm": 44,
+          "sill_s": 23.3,
+          "cutout": null,
+          "peak_tilt_deg": 11.82
+        },
+        "high": {
+          "start": "9405a235d6fcf188c21355e1a3156c5658ca8248d7ee02c05f37fb89ec1c32cd",
+          "sensor_target_sha256": "9d55dbe3fd0534ad2e4df6f8fbda01927454ed48ec6a69c76fc7d4e3a9eefdf3",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2154,
+          "side_mm": 64,
+          "sill_s": 21.86,
+          "cutout": null,
+          "peak_tilt_deg": 13.24
+        },
+        "auto": {
+          "start": "9405a235d6fcf188c21355e1a3156c5658ca8248d7ee02c05f37fb89ec1c32cd",
+          "sensor_target_sha256": "c1b0c0b2972e54add7cda91baeb30f30ad36f26fcbbd16a2d9c68609188e1c46",
+          "frames": 1800,
+          "active_frames": 533,
+          "switches": [
+            {
+              "time_s": 12.700000000000001,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 13.950851440429688,
+              "rise_mm": 10.684833526611328,
+              "forward_mm_s": 15.604990005493164,
+              "valid": 7
+            },
+            {
+              "time_s": 23.36,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": 0.192840576171875,
+              "rise_mm": -0.37958693504333496,
+              "forward_mm_s": 55.21661376953125,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2152,
+          "side_mm": 44,
+          "sill_s": 22.64,
+          "cutout": null,
+          "peak_tilt_deg": 11.03
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91117,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "yard",
+        "height": 16
+      },
+      "runs": {
+        "park": {
+          "start": "a51d7223b85d5942e76a496489c53b07554a68a21c3141c02c8653c81fefbda0",
+          "sensor_target_sha256": "208e8cec15be42a6fdbb5a19c287c7d5adfb5822c6eac85533959f26a27ecb8f",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2192,
+          "side_mm": 63,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.24
+        },
+        "high": {
+          "start": "a51d7223b85d5942e76a496489c53b07554a68a21c3141c02c8653c81fefbda0",
+          "sensor_target_sha256": "d1ca320dc9bcfdb9b484994c0c177068c138379278f156737bed36f4a2d1255e",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2273,
+          "side_mm": 49,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.15
+        },
+        "auto": {
+          "start": "a51d7223b85d5942e76a496489c53b07554a68a21c3141c02c8653c81fefbda0",
+          "sensor_target_sha256": "208e8cec15be42a6fdbb5a19c287c7d5adfb5822c6eac85533959f26a27ecb8f",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2192,
+          "side_mm": 63,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.24
+        }
+      }
+    },
+    {
+      "series": "approach",
+      "shift": 0.38,
+      "config": {
+        "seed": 91117,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "yard",
+        "height": 16
+      },
+      "runs": {
+        "park": {
+          "start": "e30081e1606011d368b73c9089423e0868f724f7d40d5b51449f47f95c428bba",
+          "sensor_target_sha256": "2c1434b735c8330fdb09169efe57f88ae34083bc6a9df168dd5508a5c1a3f8dd",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2174,
+          "side_mm": 49,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.28
+        },
+        "high": {
+          "start": "e30081e1606011d368b73c9089423e0868f724f7d40d5b51449f47f95c428bba",
+          "sensor_target_sha256": "a41e638192c31b762e27939d5e00d29569df6991eada437ced71f3b6bd461ce4",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2322,
+          "side_mm": 48,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.37
+        },
+        "auto": {
+          "start": "e30081e1606011d368b73c9089423e0868f724f7d40d5b51449f47f95c428bba",
+          "sensor_target_sha256": "a41e638192c31b762e27939d5e00d29569df6991eada437ced71f3b6bd461ce4",
+          "frames": 1800,
+          "active_frames": 904,
+          "switches": [
+            {
+              "time_s": 4.24,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 15.138031005859375,
+              "rise_mm": 9.465066909790039,
+              "forward_mm_s": 54.99504852294922,
+              "valid": 7
+            },
+            {
+              "time_s": 22.32,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": -8.590347290039062,
+              "rise_mm": -5.223272323608398,
+              "forward_mm_s": 81.50948333740234,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2322,
+          "side_mm": 48,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.37
+        }
+      }
+    },
+    {
+      "series": "bank",
+      "config": {
+        "seed": 91117,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "incline",
+        "height": 12
+      },
+      "runs": {
+        "park": {
+          "start": "4772941dd8f18c38eb4c117f81269f9998afcd6357d72d2fdb54c0ff65291640",
+          "sensor_target_sha256": "6dab87b4a3a5b4b13dd199d6fe7b094c4f319dca09bce4cd79e84669da1aad3a",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 898,
+          "side_mm": 83,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.49
+        },
+        "high": {
+          "start": "4772941dd8f18c38eb4c117f81269f9998afcd6357d72d2fdb54c0ff65291640",
+          "sensor_target_sha256": "6dab87b4a3a5b4b13dd199d6fe7b094c4f319dca09bce4cd79e84669da1aad3a",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 898,
+          "side_mm": 83,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.49
+        },
+        "auto": {
+          "start": "4772941dd8f18c38eb4c117f81269f9998afcd6357d72d2fdb54c0ff65291640",
+          "sensor_target_sha256": "6dab87b4a3a5b4b13dd199d6fe7b094c4f319dca09bce4cd79e84669da1aad3a",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 898,
+          "side_mm": 83,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.49
+        }
+      }
+    },
+    {
+      "series": "fault",
+      "config": {
+        "seed": 91117,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "home",
+        "height": 20,
+        "fault": "imu"
+      },
+      "runs": {
+        "park": {
+          "start": "64f3be80731c835c17f9e0eac61c160138754a653930c50f0cd0becde567eff2",
+          "sensor_target_sha256": "de47d98b18fee30461eb93ee418b50469e8e2f529f6ea6f27835ac7b0b6b8aef",
+          "frames": 152,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по IMU",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 127,
+          "side_mm": 36,
+          "sill_s": null,
+          "cutout": {
+            "reason": "imu",
+            "time_s": 3.028
+          },
+          "peak_tilt_deg": 10.04
+        },
+        "high": {
+          "start": "64f3be80731c835c17f9e0eac61c160138754a653930c50f0cd0becde567eff2",
+          "sensor_target_sha256": "4e991e3fcd4b51e0b0b02ecc8bd6f017c6473b33fc7cd7ad691e35082e4f154d",
+          "frames": 152,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по IMU",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 140,
+          "side_mm": 33,
+          "sill_s": null,
+          "cutout": {
+            "reason": "imu",
+            "time_s": 3.028
+          },
+          "peak_tilt_deg": 10.63
+        },
+        "auto": {
+          "start": "64f3be80731c835c17f9e0eac61c160138754a653930c50f0cd0becde567eff2",
+          "sensor_target_sha256": "de47d98b18fee30461eb93ee418b50469e8e2f529f6ea6f27835ac7b0b6b8aef",
+          "frames": 152,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по IMU",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 127,
+          "side_mm": 36,
+          "sill_s": null,
+          "cutout": {
+            "reason": "imu",
+            "time_s": 3.028
+          },
+          "peak_tilt_deg": 10.04
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91121,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "home",
+        "height": 20
+      },
+      "runs": {
+        "park": {
+          "start": "9eebe0eaa52cd79537918c9bedbdf6dfe862af2e012be0e5cac3fe0ff5b87987",
+          "sensor_target_sha256": "b030a8dd8a45178bafa0a75fcf471d38c3abb3d1669427383a1c5acd4583878a",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2300,
+          "side_mm": 65,
+          "sill_s": 21.26,
+          "cutout": null,
+          "peak_tilt_deg": 11.06
+        },
+        "high": {
+          "start": "9eebe0eaa52cd79537918c9bedbdf6dfe862af2e012be0e5cac3fe0ff5b87987",
+          "sensor_target_sha256": "74e64e0f00a82c24ed951b9326a0ddf946649590725790b4ab39c906225c4f54",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2306,
+          "side_mm": 51,
+          "sill_s": 21.88,
+          "cutout": null,
+          "peak_tilt_deg": 12.49
+        },
+        "auto": {
+          "start": "9eebe0eaa52cd79537918c9bedbdf6dfe862af2e012be0e5cac3fe0ff5b87987",
+          "sensor_target_sha256": "98b11aa9523ca786d53d5d8c328e5cb50f473bac0b009664baf02a35be04152d",
+          "frames": 1800,
+          "active_frames": 672,
+          "switches": [
+            {
+              "time_s": 12.120000000000001,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 13.319854736328125,
+              "rise_mm": 9.688053131103516,
+              "forward_mm_s": 13.13362979888916,
+              "valid": 7
+            },
+            {
+              "time_s": 25.560000000000002,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": -1.888092041015625,
+              "rise_mm": -1.091480016708374,
+              "forward_mm_s": 62.949825286865234,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2273,
+          "side_mm": 72,
+          "sill_s": 21.94,
+          "cutout": null,
+          "peak_tilt_deg": 11.76
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91121,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "yard",
+        "height": 18
+      },
+      "runs": {
+        "park": {
+          "start": "c9f10fb3cc678c56ef0a6638bbd0a745b4b66a21a7830a398f55578a8eef490e",
+          "sensor_target_sha256": "04544323bd14130785edc1a22df4060e563b32dc08b4586afa41f74748160bc5",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2439,
+          "side_mm": 36,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.75
+        },
+        "high": {
+          "start": "c9f10fb3cc678c56ef0a6638bbd0a745b4b66a21a7830a398f55578a8eef490e",
+          "sensor_target_sha256": "36f9a48b066ee4937bd224c99849654459b0d89fa5526d4ae69f2731b2e28af6",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2431,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 18.94
+        },
+        "auto": {
+          "start": "c9f10fb3cc678c56ef0a6638bbd0a745b4b66a21a7830a398f55578a8eef490e",
+          "sensor_target_sha256": "04544323bd14130785edc1a22df4060e563b32dc08b4586afa41f74748160bc5",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2439,
+          "side_mm": 36,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.75
+        }
+      }
+    },
+    {
+      "series": "approach",
+      "shift": 0.38,
+      "config": {
+        "seed": 91121,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "yard",
+        "height": 18
+      },
+      "runs": {
+        "park": {
+          "start": "06562cc6c55756afa5049834f0a1600a7a03da2e23fa898ef2e034c82b07c349",
+          "sensor_target_sha256": "99632528edd44eec039dbe6ce237522b86c5c8d6721494735b30eb61c91ba075",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2263,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.7
+        },
+        "high": {
+          "start": "06562cc6c55756afa5049834f0a1600a7a03da2e23fa898ef2e034c82b07c349",
+          "sensor_target_sha256": "e31004ec12170ae076c1364300a487ece6555a2dbd5aa9acf6c2d7faa7326f3f",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2455,
+          "side_mm": 53,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.96
+        },
+        "auto": {
+          "start": "06562cc6c55756afa5049834f0a1600a7a03da2e23fa898ef2e034c82b07c349",
+          "sensor_target_sha256": "99632528edd44eec039dbe6ce237522b86c5c8d6721494735b30eb61c91ba075",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2263,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.7
+        }
+      }
+    },
+    {
+      "series": "bank",
+      "config": {
+        "seed": 91121,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "incline",
+        "height": -18
+      },
+      "runs": {
+        "park": {
+          "start": "33424ac1bd39d91022592418ee27f416d8f3598f292f182d1954b59c018f3df0",
+          "sensor_target_sha256": "371d8973b1e1e26c0a3c20e99007599b0d312ff5427bf7176422f4759a65c885",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 785,
+          "side_mm": 92,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 18
+        },
+        "high": {
+          "start": "33424ac1bd39d91022592418ee27f416d8f3598f292f182d1954b59c018f3df0",
+          "sensor_target_sha256": "4457e2d3c3da1c7581ec69dcba7b895ca1c78b072c40d466da8fd3456fe9b9d7",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 849,
+          "side_mm": 95,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 18
+        },
+        "auto": {
+          "start": "33424ac1bd39d91022592418ee27f416d8f3598f292f182d1954b59c018f3df0",
+          "sensor_target_sha256": "371d8973b1e1e26c0a3c20e99007599b0d312ff5427bf7176422f4759a65c885",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 785,
+          "side_mm": 92,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 18
+        }
+      }
+    },
+    {
+      "series": "fault",
+      "config": {
+        "seed": 91121,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "home",
+        "height": 20,
+        "fault": "flow"
+      },
+      "runs": {
+        "park": {
+          "start": "9eebe0eaa52cd79537918c9bedbdf6dfe862af2e012be0e5cac3fe0ff5b87987",
+          "sensor_target_sha256": "1c7cf639fa454a07f452347791f7bc4e3898ff36e94d79cc6b0ba88479a2ff83",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 1053,
+          "side_mm": 260,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.27
+        },
+        "high": {
+          "start": "9eebe0eaa52cd79537918c9bedbdf6dfe862af2e012be0e5cac3fe0ff5b87987",
+          "sensor_target_sha256": "cdc1757f2bd403f688bde53eee43f52f02b694f60a912160eec7bc75e86efd87",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2219,
+          "side_mm": 47,
+          "sill_s": 22.1,
+          "cutout": null,
+          "peak_tilt_deg": 14.31
+        },
+        "auto": {
+          "start": "9eebe0eaa52cd79537918c9bedbdf6dfe862af2e012be0e5cac3fe0ff5b87987",
+          "sensor_target_sha256": "1c7cf639fa454a07f452347791f7bc4e3898ff36e94d79cc6b0ba88479a2ff83",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 1053,
+          "side_mm": 260,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.27
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91129,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "home",
+        "height": 23
+      },
+      "runs": {
+        "park": {
+          "start": "d4dfa763b97125bb6304fb4d19959357ee4dbcff1a04617653b4883c2e697928",
+          "sensor_target_sha256": "d50749ad78e0bfa33b4a6722cb7a0b0577f9f6c7921cc8636bdae5a62f0ac77b",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1906,
+          "side_mm": 53,
+          "sill_s": 26.16,
+          "cutout": null,
+          "peak_tilt_deg": 12.35
+        },
+        "high": {
+          "start": "d4dfa763b97125bb6304fb4d19959357ee4dbcff1a04617653b4883c2e697928",
+          "sensor_target_sha256": "4b463742fadbe6748f992ff93e78ff42abdc4ca33a2421c8dfbac0246646c80a",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2049,
+          "side_mm": 56,
+          "sill_s": 24.900000000000002,
+          "cutout": null,
+          "peak_tilt_deg": 12.57
+        },
+        "auto": {
+          "start": "d4dfa763b97125bb6304fb4d19959357ee4dbcff1a04617653b4883c2e697928",
+          "sensor_target_sha256": "d50749ad78e0bfa33b4a6722cb7a0b0577f9f6c7921cc8636bdae5a62f0ac77b",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1906,
+          "side_mm": 53,
+          "sill_s": 26.16,
+          "cutout": null,
+          "peak_tilt_deg": 12.35
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91129,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "yard",
+        "height": 22
+      },
+      "runs": {
+        "park": {
+          "start": "f9da657eb4394501a0b3bb63ff2f17d0739cfc516143cd185c60e0fc0413e884",
+          "sensor_target_sha256": "dd821c820920b686733ac888e3c91e67da3cce1d68fb24ed88425fe1dbe8d4d0",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2142,
+          "side_mm": 59,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.69
+        },
+        "high": {
+          "start": "f9da657eb4394501a0b3bb63ff2f17d0739cfc516143cd185c60e0fc0413e884",
+          "sensor_target_sha256": "426d121f0711b5e768bfab53822a0a041b64172a92cc46482ed5f7b080691ac6",
+          "frames": 1744,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава"
+          ],
+          "forward_mm": 2321,
+          "side_mm": 59,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 34.868,
+            "error_deg": 23.648502349853516
+          },
+          "peak_tilt_deg": 18.37
+        },
+        "auto": {
+          "start": "f9da657eb4394501a0b3bb63ff2f17d0739cfc516143cd185c60e0fc0413e884",
+          "sensor_target_sha256": "dd821c820920b686733ac888e3c91e67da3cce1d68fb24ed88425fe1dbe8d4d0",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2142,
+          "side_mm": 59,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.69
+        }
+      }
+    },
+    {
+      "series": "approach",
+      "shift": 0.38,
+      "config": {
+        "seed": 91129,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "yard",
+        "height": 22
+      },
+      "runs": {
+        "park": {
+          "start": "b9b84c19246e33c48035ac2115f9bc10638fd6455cbc1590bb219efbeb9064a7",
+          "sensor_target_sha256": "f7c01cb4f12fd31a5b88f72898a2726fab4ceebdfd9d088d40da534f3247e929",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2070,
+          "side_mm": 37,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.4
+        },
+        "high": {
+          "start": "b9b84c19246e33c48035ac2115f9bc10638fd6455cbc1590bb219efbeb9064a7",
+          "sensor_target_sha256": "115b9adf3488b783d47d2d685340468fe5a9bd61ff82fed4c89a39dfb831bdfc",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2414,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 16.61
+        },
+        "auto": {
+          "start": "b9b84c19246e33c48035ac2115f9bc10638fd6455cbc1590bb219efbeb9064a7",
+          "sensor_target_sha256": "f7c01cb4f12fd31a5b88f72898a2726fab4ceebdfd9d088d40da534f3247e929",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2070,
+          "side_mm": 37,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.4
+        }
+      }
+    },
+    {
+      "series": "bank",
+      "config": {
+        "seed": 91129,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "incline",
+        "height": 18
+      },
+      "runs": {
+        "park": {
+          "start": "81771b532ecd26ad4c665e60892ddb00603472a669b8d56b2721449fb918e5b3",
+          "sensor_target_sha256": "ef0597c7b8ef1f064d87580e28092e8187cc9b29372c7e89e3e9642e4cce5edd",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 744,
+          "side_mm": 158,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 18
+        },
+        "high": {
+          "start": "81771b532ecd26ad4c665e60892ddb00603472a669b8d56b2721449fb918e5b3",
+          "sensor_target_sha256": "ef0597c7b8ef1f064d87580e28092e8187cc9b29372c7e89e3e9642e4cce5edd",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 744,
+          "side_mm": 158,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 18
+        },
+        "auto": {
+          "start": "81771b532ecd26ad4c665e60892ddb00603472a669b8d56b2721449fb918e5b3",
+          "sensor_target_sha256": "ef0597c7b8ef1f064d87580e28092e8187cc9b29372c7e89e3e9642e4cce5edd",
+          "frames": 900,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 744,
+          "side_mm": 158,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 18
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91139,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "home",
+        "height": 25
+      },
+      "runs": {
+        "park": {
+          "start": "db1d0aa689989733d642db47cd4f000c7c2177a9f3554d0a7be8c6f5a7208e36",
+          "sensor_target_sha256": "0c321b661332ff7d83a6100b7e3442dd8a3aa1c3ff678b87647be3080b73853f",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2227,
+          "side_mm": 62,
+          "sill_s": 23.42,
+          "cutout": null,
+          "peak_tilt_deg": 12.24
+        },
+        "high": {
+          "start": "db1d0aa689989733d642db47cd4f000c7c2177a9f3554d0a7be8c6f5a7208e36",
+          "sensor_target_sha256": "f4fcb4eb11198be3028e5acd0612bc83ed6303d64266953e09973092bc7a290c",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2206,
+          "side_mm": 60,
+          "sill_s": 23.46,
+          "cutout": null,
+          "peak_tilt_deg": 13.07
+        },
+        "auto": {
+          "start": "db1d0aa689989733d642db47cd4f000c7c2177a9f3554d0a7be8c6f5a7208e36",
+          "sensor_target_sha256": "f4fcb4eb11198be3028e5acd0612bc83ed6303d64266953e09973092bc7a290c",
+          "frames": 1800,
+          "active_frames": 635,
+          "switches": [
+            {
+              "time_s": 13.14,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 13.271759033203125,
+              "rise_mm": 10.196381568908691,
+              "forward_mm_s": 50.27854537963867,
+              "valid": 7
+            },
+            {
+              "time_s": 25.84,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": -1.963531494140625,
+              "rise_mm": -2.416090965270996,
+              "forward_mm_s": 77.15396118164062,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2206,
+          "side_mm": 60,
+          "sill_s": 23.46,
+          "cutout": null,
+          "peak_tilt_deg": 13.07
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91139,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "yard",
+        "height": 25
+      },
+      "runs": {
+        "park": {
+          "start": "742e2244671131659b8e4bef7bbeb71d9ac629cc5f991c0300f1aebedf4fdef9",
+          "sensor_target_sha256": "1266fd086fca40a9bd492c256d4c393aa3953ab41dab08eff602d9dc4cd0c637",
+          "frames": 506,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 600,
+          "side_mm": 47,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 10.108,
+            "error_deg": 32.078880310058594
+          },
+          "peak_tilt_deg": 18.82
+        },
+        "high": {
+          "start": "742e2244671131659b8e4bef7bbeb71d9ac629cc5f991c0300f1aebedf4fdef9",
+          "sensor_target_sha256": "2ff28749a7b11b1ede38871d36ea81369786d34fbbcf90bf661a2fb2c71c1b61",
+          "frames": 642,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 745,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 12.828,
+            "error_deg": 41.4478874206543
+          },
+          "peak_tilt_deg": 23.69
+        },
+        "auto": {
+          "start": "742e2244671131659b8e4bef7bbeb71d9ac629cc5f991c0300f1aebedf4fdef9",
+          "sensor_target_sha256": "1266fd086fca40a9bd492c256d4c393aa3953ab41dab08eff602d9dc4cd0c637",
+          "frames": 506,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 600,
+          "side_mm": 47,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 10.108,
+            "error_deg": 32.078880310058594
+          },
+          "peak_tilt_deg": 18.82
+        }
+      }
+    },
+    {
+      "series": "approach",
+      "shift": 0.38,
+      "config": {
+        "seed": 91139,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "yard",
+        "height": 25
+      },
+      "runs": {
+        "park": {
+          "start": "e04d75e1f8a7cc5e397b7f21f0a88d2b2217af93b08cfdbaa95c51dc0247b875",
+          "sensor_target_sha256": "e8633f95bea9807544289d34e94909216fee08011d5f835d722f5843f09d3cbb",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2274,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.22
+        },
+        "high": {
+          "start": "e04d75e1f8a7cc5e397b7f21f0a88d2b2217af93b08cfdbaa95c51dc0247b875",
+          "sensor_target_sha256": "c97ba3f7d49e842f8e7024dfb1bc44902318013d96d8a86f3c795cfb7abbf61d",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2641,
+          "side_mm": 52,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 16.95
+        },
+        "auto": {
+          "start": "e04d75e1f8a7cc5e397b7f21f0a88d2b2217af93b08cfdbaa95c51dc0247b875",
+          "sensor_target_sha256": "c97ba3f7d49e842f8e7024dfb1bc44902318013d96d8a86f3c795cfb7abbf61d",
+          "frames": 1800,
+          "active_frames": 1462,
+          "switches": [
+            {
+              "time_s": 3.64,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 13.265884399414062,
+              "rise_mm": 10.167746543884277,
+              "forward_mm_s": 64.53504180908203,
+              "valid": 7
+            },
+            {
+              "time_s": 20.44,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": -32.788543701171875,
+              "rise_mm": -24.91319465637207,
+              "forward_mm_s": 44.79879379272461,
+              "valid": 7
+            },
+            {
+              "time_s": 23.56,
+              "delayed": true,
+              "state": 2,
+              "reason": 8,
+              "relief_mm": -1.0100860595703125,
+              "rise_mm": 12.717220306396484,
+              "forward_mm_s": 78.24497985839844,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2641,
+          "side_mm": 52,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 16.95
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91141,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "home",
+        "height": 15
+      },
+      "runs": {
+        "park": {
+          "start": "305bfab90a70d77d3310bd189536760e220ec0807733c744cda58ebe0c5631a3",
+          "sensor_target_sha256": "fce57dd939e369ee12f7978a1deb2a2d568e6cc1861f20689a8322075b24cab2",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2078,
+          "side_mm": 40,
+          "sill_s": 23.26,
+          "cutout": null,
+          "peak_tilt_deg": 10.11
+        },
+        "high": {
+          "start": "305bfab90a70d77d3310bd189536760e220ec0807733c744cda58ebe0c5631a3",
+          "sensor_target_sha256": "1f2b787e3b778936a90c386dd7d69577b3c1afbe0a56205441d0a8f7466bd089",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1986,
+          "side_mm": 69,
+          "sill_s": 24.48,
+          "cutout": null,
+          "peak_tilt_deg": 11.71
+        },
+        "auto": {
+          "start": "305bfab90a70d77d3310bd189536760e220ec0807733c744cda58ebe0c5631a3",
+          "sensor_target_sha256": "fce57dd939e369ee12f7978a1deb2a2d568e6cc1861f20689a8322075b24cab2",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2078,
+          "side_mm": 40,
+          "sill_s": 23.26,
+          "cutout": null,
+          "peak_tilt_deg": 10.11
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91141,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "yard",
+        "height": 12
+      },
+      "runs": {
+        "park": {
+          "start": "36944caf92a96b18538082258e21b5b5e65890c37bcd4bb78e66e63a52121e0e",
+          "sensor_target_sha256": "62c438b54e03912f183d85470631d1e221ab277fc97e5752e379e1d65bf96dbb",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2175,
+          "side_mm": 51,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.94
+        },
+        "high": {
+          "start": "36944caf92a96b18538082258e21b5b5e65890c37bcd4bb78e66e63a52121e0e",
+          "sensor_target_sha256": "caf1c8ec0423807b1e11b1a273045ef889ce2876c8c0c7d56c9b7d0265885fb1",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2207,
+          "side_mm": 62,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.25
+        },
+        "auto": {
+          "start": "36944caf92a96b18538082258e21b5b5e65890c37bcd4bb78e66e63a52121e0e",
+          "sensor_target_sha256": "62c438b54e03912f183d85470631d1e221ab277fc97e5752e379e1d65bf96dbb",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2175,
+          "side_mm": 51,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.94
+        }
+      }
+    },
+    {
+      "series": "approach",
+      "shift": 0.38,
+      "config": {
+        "seed": 91141,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "yard",
+        "height": 12
+      },
+      "runs": {
+        "park": {
+          "start": "4fce244ba9393e2766c4a58f8cb0e69d755a0d047cfb9b29b1af9c8f1fa40c81",
+          "sensor_target_sha256": "3cb74008eb1e0eeb74773ae6c5dfb299c8a581c78fe36d99cc1d66ecc2e99e2e",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2145,
+          "side_mm": 46,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 14.05
+        },
+        "high": {
+          "start": "4fce244ba9393e2766c4a58f8cb0e69d755a0d047cfb9b29b1af9c8f1fa40c81",
+          "sensor_target_sha256": "6d6515e07542a1b5aa8d0a60873a6001629e446e952bf1e5adf9a02aa2d886bf",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2256,
+          "side_mm": 40,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.63
+        },
+        "auto": {
+          "start": "4fce244ba9393e2766c4a58f8cb0e69d755a0d047cfb9b29b1af9c8f1fa40c81",
+          "sensor_target_sha256": "3cb74008eb1e0eeb74773ae6c5dfb299c8a581c78fe36d99cc1d66ecc2e99e2e",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2145,
+          "side_mm": 46,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 14.05
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91153,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "home",
+        "height": 18
+      },
+      "runs": {
+        "park": {
+          "start": "90a5875eef43912340ec9f1d6b9dfa0b9a0ed6bf8fd95d7ab27e6b61c43153e3",
+          "sensor_target_sha256": "1b35a383848cb0ba04518061de27b46c6b40209a7f09fe784c0a0bf31f34eb51",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2333,
+          "side_mm": 68,
+          "sill_s": 22.740000000000002,
+          "cutout": null,
+          "peak_tilt_deg": 11.57
+        },
+        "high": {
+          "start": "90a5875eef43912340ec9f1d6b9dfa0b9a0ed6bf8fd95d7ab27e6b61c43153e3",
+          "sensor_target_sha256": "9ade153cbc7e21f59d3bce769e093c73f220b565bda9898e068284a10e586e84",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2430,
+          "side_mm": 63,
+          "sill_s": 21.46,
+          "cutout": null,
+          "peak_tilt_deg": 12.09
+        },
+        "auto": {
+          "start": "90a5875eef43912340ec9f1d6b9dfa0b9a0ed6bf8fd95d7ab27e6b61c43153e3",
+          "sensor_target_sha256": "9ade153cbc7e21f59d3bce769e093c73f220b565bda9898e068284a10e586e84",
+          "frames": 1800,
+          "active_frames": 471,
+          "switches": [
+            {
+              "time_s": 12.82,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 25.675994873046875,
+              "rise_mm": 13.157098770141602,
+              "forward_mm_s": 50.72194290161133,
+              "valid": 7
+            },
+            {
+              "time_s": 22.240000000000002,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": -1.2217864990234375,
+              "rise_mm": -2.598484754562378,
+              "forward_mm_s": 63.07529067993164,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2430,
+          "side_mm": 63,
+          "sill_s": 21.46,
+          "cutout": null,
+          "peak_tilt_deg": 12.09
+        }
+      }
+    },
+    {
+      "series": "range_bias",
+      "config": {
+        "seed": 91153,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "home",
+        "height": 18,
+        "frontBias": -3,
+        "downBias": 2
+      },
+      "runs": {
+        "park": {
+          "start": "90a5875eef43912340ec9f1d6b9dfa0b9a0ed6bf8fd95d7ab27e6b61c43153e3",
+          "sensor_target_sha256": "60fa58b4e258d7029a648bba8dec0c0ea2c5d73287643780e2c9f3d948ce85c8",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2170,
+          "side_mm": 67,
+          "sill_s": 22.32,
+          "cutout": null,
+          "peak_tilt_deg": 11.39
+        },
+        "high": {
+          "start": "90a5875eef43912340ec9f1d6b9dfa0b9a0ed6bf8fd95d7ab27e6b61c43153e3",
+          "sensor_target_sha256": "1ffddda07acdc901c58bbee0beb27dc877670ba3e105a467eb2d35639cace332",
+          "frames": 977,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 1245,
+          "side_mm": 47,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 19.528,
+            "error_deg": 46.58258819580078
+          },
+          "peak_tilt_deg": 24.79
+        },
+        "auto": {
+          "start": "90a5875eef43912340ec9f1d6b9dfa0b9a0ed6bf8fd95d7ab27e6b61c43153e3",
+          "sensor_target_sha256": "cd92718c4f08748ab30a4e9aec2de786e55593bfa3de2c902125f64f657ea0a4",
+          "frames": 1002,
+          "active_frames": 347,
+          "switches": [
+            {
+              "time_s": 13.1,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 22.810867309570312,
+              "rise_mm": 12.369632720947266,
+              "forward_mm_s": 23.86671257019043,
+              "valid": 7
+            }
+          ],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 1245,
+          "side_mm": 67,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 20.028,
+            "error_deg": 44.62892150878906
+          },
+          "peak_tilt_deg": 24.55
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91153,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "yard",
+        "height": 16
+      },
+      "runs": {
+        "park": {
+          "start": "dc08e35d5e2bf094e992724d9473e38d074856bff5ea4bc3ace6058eb724035c",
+          "sensor_target_sha256": "c51b8dfb5af9c55c1a87499ebcae7480846833f82f8315385f1ca0251b1dc8c8",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2406,
+          "side_mm": 42,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.23
+        },
+        "high": {
+          "start": "dc08e35d5e2bf094e992724d9473e38d074856bff5ea4bc3ace6058eb724035c",
+          "sensor_target_sha256": "82bc9d9066b8b624a5016d03f70a02ac4e2e02221a36e68e7680f8a5d8f18a12",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2621,
+          "side_mm": 47,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 16.37
+        },
+        "auto": {
+          "start": "dc08e35d5e2bf094e992724d9473e38d074856bff5ea4bc3ace6058eb724035c",
+          "sensor_target_sha256": "c51b8dfb5af9c55c1a87499ebcae7480846833f82f8315385f1ca0251b1dc8c8",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2406,
+          "side_mm": 42,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.23
+        }
+      }
+    },
+    {
+      "series": "range_bias",
+      "config": {
+        "seed": 91153,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "yard",
+        "height": 16,
+        "frontBias": -3,
+        "downBias": 2
+      },
+      "runs": {
+        "park": {
+          "start": "dc08e35d5e2bf094e992724d9473e38d074856bff5ea4bc3ace6058eb724035c",
+          "sensor_target_sha256": "8011de70668410f6910fe75036845e4fdbb377a8dcc6f4e97ad18e04981c434d",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2469,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.26
+        },
+        "high": {
+          "start": "dc08e35d5e2bf094e992724d9473e38d074856bff5ea4bc3ace6058eb724035c",
+          "sensor_target_sha256": "29c73a8ef9121f5c44dab6e63369587690186fc7d53763acf51dd02fef0cf8ed",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2654,
+          "side_mm": 39,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.04
+        },
+        "auto": {
+          "start": "dc08e35d5e2bf094e992724d9473e38d074856bff5ea4bc3ace6058eb724035c",
+          "sensor_target_sha256": "8011de70668410f6910fe75036845e4fdbb377a8dcc6f4e97ad18e04981c434d",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2469,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 15.26
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91159,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "home",
+        "height": 20
+      },
+      "runs": {
+        "park": {
+          "start": "b81e35d4ec5a30f3a127601b7ee9bd965c47ce1bfb44079aae861f81572697b8",
+          "sensor_target_sha256": "a260535768bc02722702196804d42db67d3b6b4ff538b01c78bb7e4b13f92912",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2120,
+          "side_mm": 82,
+          "sill_s": 22.68,
+          "cutout": null,
+          "peak_tilt_deg": 11.8
+        },
+        "high": {
+          "start": "b81e35d4ec5a30f3a127601b7ee9bd965c47ce1bfb44079aae861f81572697b8",
+          "sensor_target_sha256": "99ebdfabdb5f073851e4cab3b786c49e50673879d202530ed73258f48774532c",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2158,
+          "side_mm": 34,
+          "sill_s": 21.98,
+          "cutout": null,
+          "peak_tilt_deg": 11.04
+        },
+        "auto": {
+          "start": "b81e35d4ec5a30f3a127601b7ee9bd965c47ce1bfb44079aae861f81572697b8",
+          "sensor_target_sha256": "a260535768bc02722702196804d42db67d3b6b4ff538b01c78bb7e4b13f92912",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2120,
+          "side_mm": 82,
+          "sill_s": 22.68,
+          "cutout": null,
+          "peak_tilt_deg": 11.8
+        }
+      }
+    },
+    {
+      "series": "range_bias",
+      "config": {
+        "seed": 91159,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "home",
+        "height": 20,
+        "frontBias": 3,
+        "downBias": -2
+      },
+      "runs": {
+        "park": {
+          "start": "b81e35d4ec5a30f3a127601b7ee9bd965c47ce1bfb44079aae861f81572697b8",
+          "sensor_target_sha256": "ecff017be0ec8566ccee10c180df9c6b059d86d805485cfae37dfe9420161e82",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2117,
+          "side_mm": 39,
+          "sill_s": 23.14,
+          "cutout": null,
+          "peak_tilt_deg": 10.84
+        },
+        "high": {
+          "start": "b81e35d4ec5a30f3a127601b7ee9bd965c47ce1bfb44079aae861f81572697b8",
+          "sensor_target_sha256": "c0beed13d92783aa499bdabb7113622d2b333ae2980203f12d1a81c5f13aff83",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2121,
+          "side_mm": 66,
+          "sill_s": 23.14,
+          "cutout": null,
+          "peak_tilt_deg": 13.13
+        },
+        "auto": {
+          "start": "b81e35d4ec5a30f3a127601b7ee9bd965c47ce1bfb44079aae861f81572697b8",
+          "sensor_target_sha256": "c0beed13d92783aa499bdabb7113622d2b333ae2980203f12d1a81c5f13aff83",
+          "frames": 1800,
+          "active_frames": 624,
+          "switches": [
+            {
+              "time_s": 11.38,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 15.960357666015625,
+              "rise_mm": 12.693303108215332,
+              "forward_mm_s": 106.68248748779297,
+              "valid": 7
+            },
+            {
+              "time_s": 23.86,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": 1.60198974609375,
+              "rise_mm": 0.3971192240715027,
+              "forward_mm_s": 58.51203536987305,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2121,
+          "side_mm": 66,
+          "sill_s": 23.14,
+          "cutout": null,
+          "peak_tilt_deg": 13.13
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91159,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "yard",
+        "height": 18
+      },
+      "runs": {
+        "park": {
+          "start": "500a8a1102ea6d9586611a65420eb7b97a5a6f8f52327eb34a509374baf11bdc",
+          "sensor_target_sha256": "428803b263729da76a93273f30c8c025ce2e295ce8575b603856f972453dc6b8",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2367,
+          "side_mm": 54,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.37
+        },
+        "high": {
+          "start": "500a8a1102ea6d9586611a65420eb7b97a5a6f8f52327eb34a509374baf11bdc",
+          "sensor_target_sha256": "49de5dbfc4b45de767582703f368383491f6440af2c8955765bcb31bf99814fe",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2426,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 11.63
+        },
+        "auto": {
+          "start": "500a8a1102ea6d9586611a65420eb7b97a5a6f8f52327eb34a509374baf11bdc",
+          "sensor_target_sha256": "428803b263729da76a93273f30c8c025ce2e295ce8575b603856f972453dc6b8",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2367,
+          "side_mm": 54,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 10.37
+        }
+      }
+    },
+    {
+      "series": "range_bias",
+      "config": {
+        "seed": 91159,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "yard",
+        "height": 18,
+        "frontBias": 3,
+        "downBias": -2
+      },
+      "runs": {
+        "park": {
+          "start": "500a8a1102ea6d9586611a65420eb7b97a5a6f8f52327eb34a509374baf11bdc",
+          "sensor_target_sha256": "4901896a431f386d1c60840aee80972f0277f6faec0c21ec9db86232d08e6748",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2378,
+          "side_mm": 39,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.15
+        },
+        "high": {
+          "start": "500a8a1102ea6d9586611a65420eb7b97a5a6f8f52327eb34a509374baf11bdc",
+          "sensor_target_sha256": "1ae0c13a8e342293cb7ed9fc68149214cbd4ded17acf5ddb49f73050dc9e7291",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2376,
+          "side_mm": 45,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.12
+        },
+        "auto": {
+          "start": "500a8a1102ea6d9586611a65420eb7b97a5a6f8f52327eb34a509374baf11bdc",
+          "sensor_target_sha256": "4901896a431f386d1c60840aee80972f0277f6faec0c21ec9db86232d08e6748",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2378,
+          "side_mm": 39,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.15
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91163,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "home",
+        "height": 23
+      },
+      "runs": {
+        "park": {
+          "start": "8b66096fba023fd1892fb323ed3dca57589e6f4a2f54b663df8410859fb72cfc",
+          "sensor_target_sha256": "73b05c4ba1c470757bbf0840cde22f014ba8f32deea2cb5daac21644e8c1c6c1",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1975,
+          "side_mm": 144,
+          "sill_s": 25.64,
+          "cutout": null,
+          "peak_tilt_deg": 17.25
+        },
+        "high": {
+          "start": "8b66096fba023fd1892fb323ed3dca57589e6f4a2f54b663df8410859fb72cfc",
+          "sensor_target_sha256": "46247a1f854816c7ba7a8a40bab8aa891f822f855ce445e75efdcd5f326b54ea",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2304,
+          "side_mm": 99,
+          "sill_s": 21.580000000000002,
+          "cutout": null,
+          "peak_tilt_deg": 19.73
+        },
+        "auto": {
+          "start": "8b66096fba023fd1892fb323ed3dca57589e6f4a2f54b663df8410859fb72cfc",
+          "sensor_target_sha256": "46247a1f854816c7ba7a8a40bab8aa891f822f855ce445e75efdcd5f326b54ea",
+          "frames": 1800,
+          "active_frames": 694,
+          "switches": [
+            {
+              "time_s": 10.98,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 23.86846923828125,
+              "rise_mm": 13.737165451049805,
+              "forward_mm_s": 19.252588272094727,
+              "valid": 7
+            },
+            {
+              "time_s": 24.86,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": 1.9590301513671875,
+              "rise_mm": 0.8637068271636963,
+              "forward_mm_s": 82.4720458984375,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2304,
+          "side_mm": 99,
+          "sill_s": 21.580000000000002,
+          "cutout": null,
+          "peak_tilt_deg": 19.73
+        }
+      }
+    },
+    {
+      "series": "range_bias",
+      "config": {
+        "seed": 91163,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "home",
+        "height": 23,
+        "frontBias": -3,
+        "downBias": 2
+      },
+      "runs": {
+        "park": {
+          "start": "8b66096fba023fd1892fb323ed3dca57589e6f4a2f54b663df8410859fb72cfc",
+          "sensor_target_sha256": "5640abf14264c71c4063657ce104f40c99cc89d2873815f3a89574b82c1b2d42",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "forward_mm": 1730,
+          "side_mm": 464,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 16.79
+        },
+        "high": {
+          "start": "8b66096fba023fd1892fb323ed3dca57589e6f4a2f54b663df8410859fb72cfc",
+          "sensor_target_sha256": "bdb8aaa7303352deaca2509d7c74b408c66545d2ad738c452739ec5fc739ecbd",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2303,
+          "side_mm": 47,
+          "sill_s": 19.94,
+          "cutout": null,
+          "peak_tilt_deg": 17.85
+        },
+        "auto": {
+          "start": "8b66096fba023fd1892fb323ed3dca57589e6f4a2f54b663df8410859fb72cfc",
+          "sensor_target_sha256": "bdb8aaa7303352deaca2509d7c74b408c66545d2ad738c452739ec5fc739ecbd",
+          "frames": 1800,
+          "active_frames": 1252,
+          "switches": [
+            {
+              "time_s": 10.96,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 26.706329345703125,
+              "rise_mm": 12.54652214050293,
+              "forward_mm_s": 27.576885223388672,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2303,
+          "side_mm": 47,
+          "sill_s": 19.94,
+          "cutout": null,
+          "peak_tilt_deg": 17.85
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91163,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "yard",
+        "height": 22
+      },
+      "runs": {
+        "park": {
+          "start": "c45cd8fe7159de827e66f1ed1cd9e5c4f20e75ebe68f7cf27e5fceb5f2f22d7b",
+          "sensor_target_sha256": "f475827d4ed547adbbfd13a595abed12d7173394d96899ab140eb9b1ce8f988e",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2437,
+          "side_mm": 35,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.38
+        },
+        "high": {
+          "start": "c45cd8fe7159de827e66f1ed1cd9e5c4f20e75ebe68f7cf27e5fceb5f2f22d7b",
+          "sensor_target_sha256": "063b18b200859fb7f8d461c9aa427c2c9b557845255066fb6f020d5e1070006d",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2492,
+          "side_mm": 78,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 20.63
+        },
+        "auto": {
+          "start": "c45cd8fe7159de827e66f1ed1cd9e5c4f20e75ebe68f7cf27e5fceb5f2f22d7b",
+          "sensor_target_sha256": "f475827d4ed547adbbfd13a595abed12d7173394d96899ab140eb9b1ce8f988e",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2437,
+          "side_mm": 35,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.38
+        }
+      }
+    },
+    {
+      "series": "range_bias",
+      "config": {
+        "seed": 91163,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "yard",
+        "height": 22,
+        "frontBias": -3,
+        "downBias": 2
+      },
+      "runs": {
+        "park": {
+          "start": "c45cd8fe7159de827e66f1ed1cd9e5c4f20e75ebe68f7cf27e5fceb5f2f22d7b",
+          "sensor_target_sha256": "6aa8574e3d8d6038c4c0e4a1fbce1d0559a08bdb40848ee64d0d154df21efcf6",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2537,
+          "side_mm": 58,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 19.21
+        },
+        "high": {
+          "start": "c45cd8fe7159de827e66f1ed1cd9e5c4f20e75ebe68f7cf27e5fceb5f2f22d7b",
+          "sensor_target_sha256": "a271e68dec56e8da9460636cefc17eb543a823581377952498f0379eef718ee0",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2645,
+          "side_mm": 48,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 14.12
+        },
+        "auto": {
+          "start": "c45cd8fe7159de827e66f1ed1cd9e5c4f20e75ebe68f7cf27e5fceb5f2f22d7b",
+          "sensor_target_sha256": "6aa8574e3d8d6038c4c0e4a1fbce1d0559a08bdb40848ee64d0d154df21efcf6",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2537,
+          "side_mm": 58,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 19.21
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91183,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "home",
+        "height": 25
+      },
+      "runs": {
+        "park": {
+          "start": "52864d3b3fec48c946185273c22f8cbad1b11882875bae00acba5fe5702a63c4",
+          "sensor_target_sha256": "9c8d949dba1514790c0ececd3dbeb2b6fb25d3aa29c1f7dab726b69e442f3f48",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2020,
+          "side_mm": 48,
+          "sill_s": 24.740000000000002,
+          "cutout": null,
+          "peak_tilt_deg": 12.9
+        },
+        "high": {
+          "start": "52864d3b3fec48c946185273c22f8cbad1b11882875bae00acba5fe5702a63c4",
+          "sensor_target_sha256": "2793c9a11aa28c5f55b23161dd0e76c2134c6bf19b0ef2191d9e05801320c370",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2020,
+          "side_mm": 40,
+          "sill_s": 24.26,
+          "cutout": null,
+          "peak_tilt_deg": 14.33
+        },
+        "auto": {
+          "start": "52864d3b3fec48c946185273c22f8cbad1b11882875bae00acba5fe5702a63c4",
+          "sensor_target_sha256": "2793c9a11aa28c5f55b23161dd0e76c2134c6bf19b0ef2191d9e05801320c370",
+          "frames": 1800,
+          "active_frames": 700,
+          "switches": [
+            {
+              "time_s": 12.32,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 11.900588989257812,
+              "rise_mm": 8.15302562713623,
+              "forward_mm_s": 103.49070739746094,
+              "valid": 7
+            },
+            {
+              "time_s": 26.32,
+              "delayed": false,
+              "state": 1,
+              "reason": 6,
+              "relief_mm": -2.8861541748046875,
+              "rise_mm": 0.03261995315551758,
+              "forward_mm_s": 59.06587219238281,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2020,
+          "side_mm": 40,
+          "sill_s": 24.26,
+          "cutout": null,
+          "peak_tilt_deg": 14.33
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91183,
+        "varied": true,
+        "mass": 1.3490684453697093,
+        "packGrams": 80,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 10.5,
+        "mode": "yard",
+        "height": 25
+      },
+      "runs": {
+        "park": {
+          "start": "c7a436bc5a5e2be80904afe2b3a545e8530050feaef7311872e6406f6437a9ce",
+          "sensor_target_sha256": "6377478af232c7e1fba0cacc420236311c362d58dfb64e92b57fcd21d3b25f5f",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1934,
+          "side_mm": 91,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 19.15
+        },
+        "high": {
+          "start": "c7a436bc5a5e2be80904afe2b3a545e8530050feaef7311872e6406f6437a9ce",
+          "sensor_target_sha256": "0bf64f189c4d407d51b75a2ddee82f39575d3e841dad5d4f3926ad8b13f12ad5",
+          "frames": 573,
+          "active_frames": 0,
+          "switches": [],
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "forward_mm": 631,
+          "side_mm": 112,
+          "sill_s": null,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 11.448,
+            "error_deg": 36.74525833129883
+          },
+          "peak_tilt_deg": 24.41
+        },
+        "auto": {
+          "start": "c7a436bc5a5e2be80904afe2b3a545e8530050feaef7311872e6406f6437a9ce",
+          "sensor_target_sha256": "6377478af232c7e1fba0cacc420236311c362d58dfb64e92b57fcd21d3b25f5f",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1934,
+          "side_mm": 91,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 19.15
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91193,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "home",
+        "height": 15
+      },
+      "runs": {
+        "park": {
+          "start": "974a0a431d1d2deed5bbbb176563de3855b7d3df6be529f2c74804eb0a30e85f",
+          "sensor_target_sha256": "78eca7348516a4a8178150f9fb773dcf09bfe2ef8e8e26991ef5b1a77b986f19",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2318,
+          "side_mm": 100,
+          "sill_s": 23.3,
+          "cutout": null,
+          "peak_tilt_deg": 11.06
+        },
+        "high": {
+          "start": "974a0a431d1d2deed5bbbb176563de3855b7d3df6be529f2c74804eb0a30e85f",
+          "sensor_target_sha256": "c58d87fd10c97b8a8d2ea2917d26206364abc8ec3fafa8d10d2d5b3b6e6bca2e",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2276,
+          "side_mm": 100,
+          "sill_s": 22.84,
+          "cutout": null,
+          "peak_tilt_deg": 11.37
+        },
+        "auto": {
+          "start": "974a0a431d1d2deed5bbbb176563de3855b7d3df6be529f2c74804eb0a30e85f",
+          "sensor_target_sha256": "78eca7348516a4a8178150f9fb773dcf09bfe2ef8e8e26991ef5b1a77b986f19",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2318,
+          "side_mm": 100,
+          "sill_s": 23.3,
+          "cutout": null,
+          "peak_tilt_deg": 11.06
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91193,
+        "varied": true,
+        "mass": 1.3290684453697093,
+        "packGrams": 60,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "ring",
+        "scanMs": 5,
+        "voltage": 11.1,
+        "mode": "yard",
+        "height": 12
+      },
+      "runs": {
+        "park": {
+          "start": "5b84be1cee9a1ad666a6d0a9209dd0a5c2c6c1bf841f996f2275631e4da41443",
+          "sensor_target_sha256": "d52c362f9106e6f9be8a749e73d13b064d71f6f35cf36ac0987faae334aefb24",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2348,
+          "side_mm": 41,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.85
+        },
+        "high": {
+          "start": "5b84be1cee9a1ad666a6d0a9209dd0a5c2c6c1bf841f996f2275631e4da41443",
+          "sensor_target_sha256": "bb1d901390abd549a78b17f94927adcac77e0cdcce4f214cd192989c1297557f",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2509,
+          "side_mm": 38,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.25
+        },
+        "auto": {
+          "start": "5b84be1cee9a1ad666a6d0a9209dd0a5c2c6c1bf841f996f2275631e4da41443",
+          "sensor_target_sha256": "d52c362f9106e6f9be8a749e73d13b064d71f6f35cf36ac0987faae334aefb24",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2348,
+          "side_mm": 41,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 12.85
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91199,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "home",
+        "height": 18
+      },
+      "runs": {
+        "park": {
+          "start": "12bd9900d6bd61dec5ce09b950e3ecb3b4b58ab04e60bb7ebfba56ec0f2b4f1c",
+          "sensor_target_sha256": "3045179bb7e1b2b6ff18708e7d360ad4440d241836829ea0795c036a537b1c21",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2069,
+          "side_mm": 38,
+          "sill_s": 23.42,
+          "cutout": null,
+          "peak_tilt_deg": 10.41
+        },
+        "high": {
+          "start": "12bd9900d6bd61dec5ce09b950e3ecb3b4b58ab04e60bb7ebfba56ec0f2b4f1c",
+          "sensor_target_sha256": "4e33ac8977e5e1ea76e0af7559391ad867fa7cf6d135a86a56b540ab30831108",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2082,
+          "side_mm": 48,
+          "sill_s": 21.76,
+          "cutout": null,
+          "peak_tilt_deg": 13.9
+        },
+        "auto": {
+          "start": "12bd9900d6bd61dec5ce09b950e3ecb3b4b58ab04e60bb7ebfba56ec0f2b4f1c",
+          "sensor_target_sha256": "4e33ac8977e5e1ea76e0af7559391ad867fa7cf6d135a86a56b540ab30831108",
+          "frames": 1800,
+          "active_frames": 1188,
+          "switches": [
+            {
+              "time_s": 12.24,
+              "delayed": true,
+              "state": 2,
+              "reason": 1,
+              "relief_mm": 17.042800903320312,
+              "rise_mm": 12.068784713745117,
+              "forward_mm_s": 39.706092834472656,
+              "valid": 7
+            }
+          ],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2082,
+          "side_mm": 48,
+          "sill_s": 21.76,
+          "cutout": null,
+          "peak_tilt_deg": 13.9
+        }
+      }
+    },
+    {
+      "series": "validation",
+      "config": {
+        "seed": 91199,
+        "varied": true,
+        "mass": 1.3690684453697093,
+        "packGrams": 100,
+        "shoulder": "printed",
+        "armStart": "checked",
+        "armRelease": "gentle",
+        "armSupport": "feet",
+        "bankStart": "surface",
+        "footProfile": "sphere",
+        "scanMs": 5,
+        "voltage": 11.7,
+        "mode": "yard",
+        "height": 16
+      },
+      "runs": {
+        "park": {
+          "start": "51b1843787db621335486bbe63e3ba32144a998d892173acd5e43179a0c7624a",
+          "sensor_target_sha256": "bb2013eddbca2542886b2b94083f0ccce20f864964a17c403e4697a417526847",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2319,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.12
+        },
+        "high": {
+          "start": "51b1843787db621335486bbe63e3ba32144a998d892173acd5e43179a0c7624a",
+          "sensor_target_sha256": "5eee52627c495d73ce62f669b8661b1b50c9b0bd4f9eb12975eda3e5b5d72ac9",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2395,
+          "side_mm": 52,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 17.46
+        },
+        "auto": {
+          "start": "51b1843787db621335486bbe63e3ba32144a998d892173acd5e43179a0c7624a",
+          "sensor_target_sha256": "bb2013eddbca2542886b2b94083f0ccce20f864964a17c403e4697a417526847",
+          "frames": 1800,
+          "active_frames": 0,
+          "switches": [],
+          "passed": true,
+          "issues": [],
+          "forward_mm": 2319,
+          "side_mm": 44,
+          "sill_s": null,
+          "cutout": null,
+          "peak_tilt_deg": 13.12
+        }
+      }
+    }
+  ]
+}

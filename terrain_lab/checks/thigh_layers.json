@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Thigh_Left",
+    "screw_sections": 80,
+    "connector_sections": 202,
+    "minimum_gcode_gauge_margin_mm": 0.199,
+    "support_segments_touching_gauges": {
+      "screw": 444,
+      "connector": 6603,
+      "tie": 0
+    },
+    "tie_insertion_layers": 143,
+    "printed_part_g": 18.68,
+    "sacrificial_support_g": 1.645
+  },
+  {
+    "name": "Thigh_Right",
+    "screw_sections": 80,
+    "connector_sections": 202,
+    "minimum_gcode_gauge_margin_mm": 0.199,
+    "support_segments_touching_gauges": {
+      "screw": 446,
+      "connector": 5936,
+      "tie": 0
+    },
+    "tie_insertion_layers": 143,
+    "printed_part_g": 18.68,
+    "sacrificial_support_g": 1.746
+  }
+]

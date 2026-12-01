@@ -1,0 +1,37 @@
+{
+  "physical_tests": 0,
+  "pages": [
+    {
+      "leg": "FL",
+      "horizontal_scale_mm": 50.0,
+      "vertical_scale_mm": 20.0,
+      "max_landmark_error_mm": 0.0068
+    },
+    {
+      "leg": "FR",
+      "horizontal_scale_mm": 50.0,
+      "vertical_scale_mm": 20.0,
+      "max_landmark_error_mm": 0.0068
+    },
+    {
+      "leg": "RL",
+      "horizontal_scale_mm": 50.0,
+      "vertical_scale_mm": 20.0,
+      "max_landmark_error_mm": 0.0068
+    },
+    {
+      "leg": "RR",
+      "horizontal_scale_mm": 50.0,
+      "vertical_scale_mm": 20.0,
+      "max_landmark_error_mm": 0.0068
+    }
+  ],
+  "hashes": {
+    "mechanics/neutral_template.pdf": "51071d991c78845e155ef985bd69b25562711010e0a312d22e9f04227aae276d",
+    "mechanics/neutral_template.py": "340526c18142a5a4dae51a0d06d8b415eeae798b4ec9d7071904210bad080441",
+    "mechanics/assembly.glb": "b88208e2114865d2804b81c69c78b18dae9d46cac2229f750e0b3d4cd2882e10",
+    "mechanics/shoulder_fixture.glb": "0adad3294c3c01f7aa86975f39783d75603e30d5fadf22a82a5f477f7f99c490",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "checks/check_neutral_template.py": "d024d3c312ac039a9207b5f8bda3b756675def79019111b9026d18bdd9d84d7d"
+  }
+}

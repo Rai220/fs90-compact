@@ -1,0 +1,2798 @@
+{
+  "engine": "4.0.1",
+  "physical_tests": 0,
+  "hashes": {
+    "descent-trials.mjs": "a1658644fdf972c1579d55c0f3ad7cc1ca5e3a56d2945d7e25106ba9405c6c96",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/battery.mjs": "06e087de664091dc1d105911aba33ba0573915a77c2425be2dffaf9e22bc3678",
+    "src/arm-start.mjs": "bdbc4add61afca27a75cae96f6c48f07dbc636e6cbdad7b2e415cc975aa5433d",
+    "src/crossing.mjs": "08f5cd7ad0a750d47d106ec234b7aa053eadc07ca847a69f4b6db6a73c2f9f1b",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "traverse.wasm": "7f0192cd2b76ffec6135c9add0193fbbbdcf73cf5deaca05e4e57397186a533f",
+    "descent.wasm": "1dfe9a060e75c6ce42272700f4224397a5fc1e4b6ef096e2f2d8033f4b922547",
+    "../controller/include/Descent.h": "ac38eb298070a0531fe19f9394e60b97791ea1d87871ece81b0daf79b145b2f7",
+    "../controller/include/AutoGait.h": "72a4d6c1bd8567df1259e460f986c2848a94781ebe2d1b6e6fc91947298dfe8b",
+    "../controller/include/TerrainController.h": "052243be5d4e0a735c014aae311f71c2ce3ec3eff8fd401d8b2b11e60691a529",
+    "../controller/policy.cpp": "0468cf197e39f597ea5f64aecccd8acaae8151e6894fa95fab190553e7d24fbf"
+  },
+  "rows": [
+    {
+      "group": "development",
+      "config": {
+        "seed": 193478,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 14
+      },
+      "runs": {
+        "traverse": {
+          "start": "ae4ad80ece5261d3769cb0bfd1547fd7478d57102fce6b6af6613304d91f4951",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 1992,
+          "max_lateral_mm": 64,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 40.048,
+            "error_deg": 40.75217819213867
+          },
+          "exit_s": null,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 2003
+        },
+        "descent": {
+          "start": "ae4ad80ece5261d3769cb0bfd1547fd7478d57102fce6b6af6613304d91f4951",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3687,
+          "max_lateral_mm": 179,
+          "cutout": null,
+          "exit_s": 48.482,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 37,
+            "fore": -0.037260763347148895,
+            "pitch": -3.376047247295059,
+            "knee_lag_deg": [
+              0.9366378784179688,
+              11.857444763183594
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "development",
+      "config": {
+        "seed": 193891,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -15
+      },
+      "runs": {
+        "traverse": {
+          "start": "6bda9a777b449d7ec7171d518df801e5198fff0739fcfd6519895186f255602f",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 2152,
+          "max_lateral_mm": 151,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 49.228,
+            "error_deg": 31.807106018066406
+          },
+          "exit_s": null,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 2462
+        },
+        "descent": {
+          "start": "6bda9a777b449d7ec7171d518df801e5198fff0739fcfd6519895186f255602f",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3648,
+          "max_lateral_mm": 206,
+          "cutout": null,
+          "exit_s": 53.762,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 40.06,
+            "fore": -0.05160215124487877,
+            "pitch": -5.920157390001878,
+            "knee_lag_deg": [
+              0.8669357299804688,
+              10.523193359375
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "development",
+      "config": {
+        "seed": 193537,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 15
+      },
+      "runs": {
+        "traverse": {
+          "start": "65855c84ca25b9ede833643c9dc34e0c625b0e83049d66d439876b58631e21b7",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3543,
+          "max_lateral_mm": 168,
+          "cutout": null,
+          "exit_s": 53.982,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "65855c84ca25b9ede833643c9dc34e0c625b0e83049d66d439876b58631e21b7",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3593,
+          "max_lateral_mm": 197,
+          "cutout": null,
+          "exit_s": 53.842,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 43.74,
+            "fore": -0.15586255490779877,
+            "pitch": -6.172249853870117,
+            "knee_lag_deg": [
+              1.0488815307617188,
+              10.325180053710938
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "development",
+      "config": {
+        "seed": 193773,
+        "packGrams": 60,
+        "voltage": 10.5,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 12
+      },
+      "runs": {
+        "traverse": {
+          "start": "d78fc117872e68ac1116e0ee312584dcf88dc45985447f951196a81dfa4eb296",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3242,
+          "max_lateral_mm": 195,
+          "cutout": null,
+          "exit_s": 60.842,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "d78fc117872e68ac1116e0ee312584dcf88dc45985447f951196a81dfa4eb296",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3155,
+          "max_lateral_mm": 218,
+          "cutout": null,
+          "exit_s": 61.882,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 47.300000000000004,
+            "fore": -0.04098546504974365,
+            "pitch": -3.7383226153066507,
+            "knee_lag_deg": [
+              0.5530776977539062,
+              14.796875
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "development",
+      "config": {
+        "seed": 193478,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -14
+      },
+      "runs": {
+        "traverse": {
+          "start": "2f66e09e27362c8cda8f01ae1cb3b0aa9c09020ae4df487d40693797495fb6a5",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "forward_mm": 3655,
+          "max_lateral_mm": 246,
+          "cutout": null,
+          "exit_s": 49.002,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "2f66e09e27362c8cda8f01ae1cb3b0aa9c09020ae4df487d40693797495fb6a5",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3634,
+          "max_lateral_mm": 214,
+          "cutout": null,
+          "exit_s": 50.482,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 37.7,
+            "fore": -0.054373983293771744,
+            "pitch": -6.2928803861226505,
+            "knee_lag_deg": [
+              1.09033203125,
+              10.41512680053711
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "development",
+      "config": {
+        "seed": 134089,
+        "packGrams": 60,
+        "mass": 1.3290684453697093,
+        "voltage": 11.1,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse": {
+          "start": "1e982691f80d8ddaf6d9a28fb09a624fd391e7c15402447c4a9da3a365e53854",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "не все четыре стопы опирались на косогор",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 1995,
+          "max_lateral_mm": 231,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 53.588,
+            "error_deg": 40.9312744140625
+          },
+          "exit_s": null,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 2680
+        },
+        "descent": {
+          "start": "1e982691f80d8ddaf6d9a28fb09a624fd391e7c15402447c4a9da3a365e53854",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "не все четыре стопы опирались на косогор"
+          ],
+          "forward_mm": 3119,
+          "max_lateral_mm": 231,
+          "cutout": null,
+          "exit_s": 59.282000000000004,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 51.94,
+            "fore": -0.04324372485280037,
+            "pitch": -6.530105662601887,
+            "knee_lag_deg": [
+              0.507843017578125,
+              17.157562255859375
+            ]
+          },
+          "max_shift_mm": 12.077600479125977,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "development",
+      "config": {
+        "seed": 134093,
+        "packGrams": 80,
+        "mass": 1.3490684453697093,
+        "voltage": 11.7,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "87267f3dcb995ca52308066a584d7093a0ca28cfa491a6608f85c95e9b6e301c",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "не все четыре стопы опирались на косогор"
+          ],
+          "forward_mm": 2471,
+          "max_lateral_mm": 318,
+          "cutout": null,
+          "exit_s": 76.842,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "87267f3dcb995ca52308066a584d7093a0ca28cfa491a6608f85c95e9b6e301c",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "не все четыре стопы опирались на косогор"
+          ],
+          "forward_mm": 2489,
+          "max_lateral_mm": 318,
+          "cutout": null,
+          "exit_s": 76.342,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 70.08,
+            "fore": -0.08906261622905731,
+            "pitch": -7.164773670468642,
+            "knee_lag_deg": [
+              10.460052490234375,
+              0.8049545288085938
+            ]
+          },
+          "max_shift_mm": 8.400001525878906,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247601,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -10
+      },
+      "runs": {
+        "traverse": {
+          "start": "13232c1d7b319788740dbe6930bdb420872876d3139c71307f43bd16dc6f461f",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3765,
+          "max_lateral_mm": 100,
+          "cutout": null,
+          "exit_s": 48.182,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "13232c1d7b319788740dbe6930bdb420872876d3139c71307f43bd16dc6f461f",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3894,
+          "max_lateral_mm": 94,
+          "cutout": null,
+          "exit_s": 47.862,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 35.300000000000004,
+            "fore": -0.038696203380823135,
+            "pitch": -5.709953195652858,
+            "knee_lag_deg": [
+              1.2905426025390625,
+              15.964385986328125
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247601,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 10
+      },
+      "runs": {
+        "traverse": {
+          "start": "b2813aabf76c10275353f3c08820f1215087879bc1ff66e42254a9d7d1141eac",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3842,
+          "max_lateral_mm": 71,
+          "cutout": null,
+          "exit_s": 48.122,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "b2813aabf76c10275353f3c08820f1215087879bc1ff66e42254a9d7d1141eac",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3894,
+          "max_lateral_mm": 78,
+          "cutout": null,
+          "exit_s": 48.582,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 36.980000000000004,
+            "fore": -0.05167547985911369,
+            "pitch": -5.531219524791495,
+            "knee_lag_deg": [
+              17.800086975097656,
+              1.7398605346679688
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247601,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 15
+      },
+      "runs": {
+        "traverse": {
+          "start": "b35583822666fc7df351973ced710678bb111ae989ac2c51714bacc92e454267",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1634,
+          "max_lateral_mm": 55,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "b35583822666fc7df351973ced710678bb111ae989ac2c51714bacc92e454267",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1634,
+          "max_lateral_mm": 55,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247601,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 15
+      },
+      "runs": {
+        "traverse": {
+          "start": "8fce77289f03cf4e4f7f0525b573136d69d1a5db0ddb17f7369e809661219977",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1457,
+          "max_lateral_mm": 41,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "8fce77289f03cf4e4f7f0525b573136d69d1a5db0ddb17f7369e809661219977",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1457,
+          "max_lateral_mm": 41,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247702,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -12
+      },
+      "runs": {
+        "traverse": {
+          "start": "35eb8eda682d5ac29b985787b6241135775a189b4ae5b15b5c574c3770a16635",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3718,
+          "max_lateral_mm": 163,
+          "cutout": null,
+          "exit_s": 48.262,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "35eb8eda682d5ac29b985787b6241135775a189b4ae5b15b5c574c3770a16635",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3735,
+          "max_lateral_mm": 143,
+          "cutout": null,
+          "exit_s": 47.802,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 36.02,
+            "fore": -0.04695115610957146,
+            "pitch": -5.083956112937434,
+            "knee_lag_deg": [
+              1.1937103271484375,
+              10.822708129882812
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247702,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 12
+      },
+      "runs": {
+        "traverse": {
+          "start": "d4c3bd1fccf7b8dac2df6ba7d2d63a86497b5df5bd88891219347e9b31ff9b21",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3553,
+          "max_lateral_mm": 110,
+          "cutout": null,
+          "exit_s": 49.282000000000004,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "d4c3bd1fccf7b8dac2df6ba7d2d63a86497b5df5bd88891219347e9b31ff9b21",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3717,
+          "max_lateral_mm": 131,
+          "cutout": null,
+          "exit_s": 48.162,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 36.5,
+            "fore": -0.044796887785196304,
+            "pitch": -4.540373373407854,
+            "knee_lag_deg": [
+              1.700775146484375,
+              11.404371500015259
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247702,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "3efbe953f71eec8abc4c42af4b9eb5dff27bc4ba4e7284f2df2e75977c9a0522",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1479,
+          "max_lateral_mm": 55,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "3efbe953f71eec8abc4c42af4b9eb5dff27bc4ba4e7284f2df2e75977c9a0522",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1479,
+          "max_lateral_mm": 55,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247702,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "1a62fe14079e6f9d1c1733eff02daf0fcad5da3789b86c2ab79b1f3296cc19a8",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1523,
+          "max_lateral_mm": 36,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "1a62fe14079e6f9d1c1733eff02daf0fcad5da3789b86c2ab79b1f3296cc19a8",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1523,
+          "max_lateral_mm": 36,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247803,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -14
+      },
+      "runs": {
+        "traverse": {
+          "start": "c70d928d22954e2212de8422aea9459b93755059c3d8162d4f0d9c24d6598520",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "forward_mm": 3712,
+          "max_lateral_mm": 233,
+          "cutout": null,
+          "exit_s": 52.082,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "c70d928d22954e2212de8422aea9459b93755059c3d8162d4f0d9c24d6598520",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "forward_mm": 3693,
+          "max_lateral_mm": 235,
+          "cutout": null,
+          "exit_s": 52.242000000000004,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 40.28,
+            "fore": -0.07578282058238983,
+            "pitch": -4.551808817625748,
+            "knee_lag_deg": [
+              10.151145935058594,
+              0.75213623046875
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247803,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 14
+      },
+      "runs": {
+        "traverse": {
+          "start": "66132071b446a046b732e01005fd9128091ef89b46e6ecc0c283448b03f96d54",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3644,
+          "max_lateral_mm": 148,
+          "cutout": null,
+          "exit_s": 53.022,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "66132071b446a046b732e01005fd9128091ef89b46e6ecc0c283448b03f96d54",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 2039,
+          "max_lateral_mm": 77,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 44.548,
+            "error_deg": 36.07695770263672
+          },
+          "exit_s": null,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 41.14,
+            "fore": -0.060067761689424515,
+            "pitch": -6.574500184659677,
+            "knee_lag_deg": [
+              10.324966430664062,
+              0.9941940307617188
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 2228
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247803,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 20
+      },
+      "runs": {
+        "traverse": {
+          "start": "e756fbdce87441f0d9c623829078d36482a288a522e9d263e1df09f2da60dc83",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1602,
+          "max_lateral_mm": 38,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "e756fbdce87441f0d9c623829078d36482a288a522e9d263e1df09f2da60dc83",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1602,
+          "max_lateral_mm": 38,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247803,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 20
+      },
+      "runs": {
+        "traverse": {
+          "start": "43e175115dd8ffd0b769f009d10d6f9467f24f35458297441666099e95f9fb6e",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1671,
+          "max_lateral_mm": 36,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "43e175115dd8ffd0b769f009d10d6f9467f24f35458297441666099e95f9fb6e",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1671,
+          "max_lateral_mm": 36,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247904,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -15
+      },
+      "runs": {
+        "traverse": {
+          "start": "1994458751021ec1a9b0a69032438f7b3a367e5d39e35c231d0b7636b1bfae23",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3484,
+          "max_lateral_mm": 153,
+          "cutout": null,
+          "exit_s": 53.242000000000004,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "1994458751021ec1a9b0a69032438f7b3a367e5d39e35c231d0b7636b1bfae23",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3509,
+          "max_lateral_mm": 131,
+          "cutout": null,
+          "exit_s": 53.122,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 41.86,
+            "fore": -0.10588833689689636,
+            "pitch": -7.751451061679594,
+            "knee_lag_deg": [
+              0.8756484985351562,
+              11.964530944824219
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247904,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 15
+      },
+      "runs": {
+        "traverse": {
+          "start": "9e74248bd4d98393e118c74169d317a961a6fef5b988ef3fa881aeb29bf7a333",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "forward_mm": 3583,
+          "max_lateral_mm": 248,
+          "cutout": null,
+          "exit_s": 50.402,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "9e74248bd4d98393e118c74169d317a961a6fef5b988ef3fa881aeb29bf7a333",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 2122,
+          "max_lateral_mm": 194,
+          "cutout": {
+            "reason": "imu",
+            "time_s": 47.608000000000004
+          },
+          "exit_s": null,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 40.6,
+            "fore": -0.16420623660087585,
+            "pitch": -6.249144550432943,
+            "knee_lag_deg": [
+              1.1619491577148438,
+              10.716728210449219
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 2381
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247904,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 23
+      },
+      "runs": {
+        "traverse": {
+          "start": "e442a4c9cf8427401bc4de8b1083edeefa7861cab83f0fab3e28b981f967df0d",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1506,
+          "max_lateral_mm": 96,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "e442a4c9cf8427401bc4de8b1083edeefa7861cab83f0fab3e28b981f967df0d",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1506,
+          "max_lateral_mm": 96,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 247904,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 23
+      },
+      "runs": {
+        "traverse": {
+          "start": "a9f1d26d522c78121d1f764f26dd4d0da7ec63fe808799bb76c54bad5ceae9a5",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1471,
+          "max_lateral_mm": 36,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "a9f1d26d522c78121d1f764f26dd4d0da7ec63fe808799bb76c54bad5ceae9a5",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1471,
+          "max_lateral_mm": 36,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248005,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse": {
+          "start": "14487ff4a39a0abacfcfe81cc1833c92509caea5234eec6ea82a9c005392ad74",
+          "passed": false,
+          "issues": [
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2795,
+          "max_lateral_mm": 227,
+          "cutout": null,
+          "exit_s": 70.182,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "14487ff4a39a0abacfcfe81cc1833c92509caea5234eec6ea82a9c005392ad74",
+          "passed": false,
+          "issues": [
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2842,
+          "max_lateral_mm": 227,
+          "cutout": null,
+          "exit_s": 68.542,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 59.76,
+            "fore": -0.046012431383132935,
+            "pitch": -7.208639706639403,
+            "knee_lag_deg": [
+              0.6411666870117188,
+              17.597251892089844
+            ]
+          },
+          "max_shift_mm": 10.982316017150879,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248005,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "0dde4f1334817befd776d3de136e17d767ff9f4da382b58f6883e98e186d6ddb",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 1893,
+          "max_lateral_mm": 271,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 67.808,
+            "error_deg": 48.390010833740234
+          },
+          "exit_s": null,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 3391
+        },
+        "descent": {
+          "start": "0dde4f1334817befd776d3de136e17d767ff9f4da382b58f6883e98e186d6ddb",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 1893,
+          "max_lateral_mm": 271,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 67.808,
+            "error_deg": 48.390010833740234
+          },
+          "exit_s": null,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 3391
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248005,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 25
+      },
+      "runs": {
+        "traverse": {
+          "start": "c53ab53502cc05f96471862517215a27662fa43ab1546a4e91308c395e4fb17a",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1539,
+          "max_lateral_mm": 65,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "c53ab53502cc05f96471862517215a27662fa43ab1546a4e91308c395e4fb17a",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1539,
+          "max_lateral_mm": 65,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248005,
+        "packGrams": 100,
+        "voltage": 11.7,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 25
+      },
+      "runs": {
+        "traverse": {
+          "start": "18a0e9d215600d2bb51e88a587dcec9198763f472e2380093f8da248e2eafc8f",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1491,
+          "max_lateral_mm": 41,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "18a0e9d215600d2bb51e88a587dcec9198763f472e2380093f8da248e2eafc8f",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1491,
+          "max_lateral_mm": 41,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248106,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -10
+      },
+      "runs": {
+        "traverse": {
+          "start": "ddacff5e80c1d9739dfbec873c8be6b48f0961fd1fa0b0fab39e3e897bbd7d26",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3630,
+          "max_lateral_mm": 78,
+          "cutout": null,
+          "exit_s": 49.182,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "ddacff5e80c1d9739dfbec873c8be6b48f0961fd1fa0b0fab39e3e897bbd7d26",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3726,
+          "max_lateral_mm": 63,
+          "cutout": null,
+          "exit_s": 47.862,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 35.88,
+            "fore": -0.035459715873003006,
+            "pitch": -4.749860397894023,
+            "knee_lag_deg": [
+              11.683052062988281,
+              0.8967666625976562
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248106,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 10
+      },
+      "runs": {
+        "traverse": {
+          "start": "8ef85eb776f4f66ccc9c75badb5ee2d4b4b767708c252342442df084fc315ef4",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3698,
+          "max_lateral_mm": 108,
+          "cutout": null,
+          "exit_s": 49.042,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "8ef85eb776f4f66ccc9c75badb5ee2d4b4b767708c252342442df084fc315ef4",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3717,
+          "max_lateral_mm": 103,
+          "cutout": null,
+          "exit_s": 48.562,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 37.14,
+            "fore": -0.03937864303588867,
+            "pitch": -4.40946340645445,
+            "knee_lag_deg": [
+              0.7108993530273438,
+              11.463279724121094
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248106,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "0c3c11014fbaaef134b4f8ab487e41159277a89cb7b5b3f9ac8d15d57eaeedb2",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1448,
+          "max_lateral_mm": 70,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "0c3c11014fbaaef134b4f8ab487e41159277a89cb7b5b3f9ac8d15d57eaeedb2",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1448,
+          "max_lateral_mm": 70,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248106,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "f8d05e13e36a123ac18311191829c0652b91a44764702235fa94dbcd508d5ed0",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1391,
+          "max_lateral_mm": 42,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        },
+        "descent": {
+          "start": "f8d05e13e36a123ac18311191829c0652b91a44764702235fa94dbcd508d5ed0",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 1391,
+          "max_lateral_mm": 42,
+          "cutout": null,
+          "exit_s": null,
+          "off_side": null,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 1800
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248207,
+        "packGrams": 80,
+        "voltage": 11.7,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -12
+      },
+      "runs": {
+        "traverse": {
+          "start": "a4597f6e61b5c77d04744ad86028537f4557256048dfef7b92a95495e5f9d097",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3587,
+          "max_lateral_mm": 110,
+          "cutout": null,
+          "exit_s": 53.862,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "a4597f6e61b5c77d04744ad86028537f4557256048dfef7b92a95495e5f9d097",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3559,
+          "max_lateral_mm": 106,
+          "cutout": null,
+          "exit_s": 54.382,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 39.58,
+            "fore": -0.05924480780959129,
+            "pitch": -5.4120118063204385,
+            "knee_lag_deg": [
+              1.0321044921875,
+              10.529556274414062
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248207,
+        "packGrams": 80,
+        "voltage": 11.7,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 12
+      },
+      "runs": {
+        "traverse": {
+          "start": "2ff1619508126742eeb716713ae60b097b53d9a12d9d885f5af694a8ed64365a",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 1902,
+          "max_lateral_mm": 97,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 43.128,
+            "error_deg": 25.250808715820312
+          },
+          "exit_s": null,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 2157
+        },
+        "descent": {
+          "start": "2ff1619508126742eeb716713ae60b097b53d9a12d9d885f5af694a8ed64365a",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3606,
+          "max_lateral_mm": 97,
+          "cutout": null,
+          "exit_s": 53.042,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 41.44,
+            "fore": -0.035160131752491,
+            "pitch": -7.800297159528941,
+            "knee_lag_deg": [
+              14.018077850341797,
+              0.8108978271484375
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248308,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -14
+      },
+      "runs": {
+        "traverse": {
+          "start": "bf03bce5b1dc15ef3eb2853375abba08da97d5226b5db351384402b516be40b3",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 1982,
+          "max_lateral_mm": 87,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 45.088,
+            "error_deg": 34.50559997558594
+          },
+          "exit_s": null,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 2255
+        },
+        "descent": {
+          "start": "bf03bce5b1dc15ef3eb2853375abba08da97d5226b5db351384402b516be40b3",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3530,
+          "max_lateral_mm": 64,
+          "cutout": null,
+          "exit_s": 51.222,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 40.96,
+            "fore": -0.04948041960597038,
+            "pitch": -4.849786919224955,
+            "knee_lag_deg": [
+              10.276930332183838,
+              1.4300689697265625
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248308,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 14
+      },
+      "runs": {
+        "traverse": {
+          "start": "3478ae50363ef856998f61027f57c420fa3412dae0439f4dbb90281f33598b08",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3543,
+          "max_lateral_mm": 124,
+          "cutout": null,
+          "exit_s": 50.882,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "3478ae50363ef856998f61027f57c420fa3412dae0439f4dbb90281f33598b08",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3484,
+          "max_lateral_mm": 125,
+          "cutout": null,
+          "exit_s": 52.702,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 39.660000000000004,
+            "fore": -0.042612962424755096,
+            "pitch": -4.683109386022311,
+            "knee_lag_deg": [
+              10.528923034667969,
+              1.2877044677734375
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248409,
+        "packGrams": 60,
+        "voltage": 10.5,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -15
+      },
+      "runs": {
+        "traverse": {
+          "start": "73ff4a23923167228796a4f1e718c979a3a2e1b91f21998073386581e3995912",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3504,
+          "max_lateral_mm": 104,
+          "cutout": null,
+          "exit_s": 55.882,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "73ff4a23923167228796a4f1e718c979a3a2e1b91f21998073386581e3995912",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3526,
+          "max_lateral_mm": 104,
+          "cutout": null,
+          "exit_s": 55.802,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 43.46,
+            "fore": -0.040852781385183334,
+            "pitch": -6.283310010434993,
+            "knee_lag_deg": [
+              0.7576217651367188,
+              10.079063415527344
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248409,
+        "packGrams": 60,
+        "voltage": 10.5,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 15
+      },
+      "runs": {
+        "traverse": {
+          "start": "c1d5768a8c27c9477a3f7ea3a89be723b80eb535b390bf10b575260554abedb7",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3642,
+          "max_lateral_mm": 118,
+          "cutout": null,
+          "exit_s": 53.442,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "c1d5768a8c27c9477a3f7ea3a89be723b80eb535b390bf10b575260554abedb7",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3577,
+          "max_lateral_mm": 89,
+          "cutout": null,
+          "exit_s": 53.582,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 40.12,
+            "fore": -0.044741131365299225,
+            "pitch": -6.078054715026471,
+            "knee_lag_deg": [
+              15.079833984375,
+              0.8777999877929688
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248510,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse": {
+          "start": "a1319a988102db90e057df23a0d71e809d4a56f8c880bc10b712ac1ff80016b8",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2912,
+          "max_lateral_mm": 230,
+          "cutout": null,
+          "exit_s": 66.802,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "a1319a988102db90e057df23a0d71e809d4a56f8c880bc10b712ac1ff80016b8",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 2071,
+          "max_lateral_mm": 230,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 60.908,
+            "error_deg": 45.754920959472656
+          },
+          "exit_s": null,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 59.06,
+            "fore": -0.06638221442699432,
+            "pitch": -8.014035122999795,
+            "knee_lag_deg": [
+              0.9235458374023438,
+              12.575752258300781
+            ]
+          },
+          "max_shift_mm": 13.811912536621094,
+          "frames": 3046
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248510,
+        "packGrams": 80,
+        "voltage": 10.5,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "7c735a3092582815868a786f29245da51e4c8c5851171cf7270ba91704a3b1a7",
+          "passed": false,
+          "issues": [
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2875,
+          "max_lateral_mm": 229,
+          "cutout": null,
+          "exit_s": 67.762,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "7c735a3092582815868a786f29245da51e4c8c5851171cf7270ba91704a3b1a7",
+          "passed": false,
+          "issues": [
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2841,
+          "max_lateral_mm": 230,
+          "cutout": null,
+          "exit_s": 68.58200000000001,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 55.660000000000004,
+            "fore": -0.04610984027385712,
+            "pitch": -7.064134675029912,
+            "knee_lag_deg": [
+              15.917388916015625,
+              1.2006378173828125
+            ]
+          },
+          "max_shift_mm": 10.433021545410156,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248611,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -10
+      },
+      "runs": {
+        "traverse": {
+          "start": "ace9cdaff76f143c3ac6c8c47e7077ae98f4d9520b9fee21e7b0fa351e3d1f72",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3646,
+          "max_lateral_mm": 74,
+          "cutout": null,
+          "exit_s": 50.782000000000004,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "ace9cdaff76f143c3ac6c8c47e7077ae98f4d9520b9fee21e7b0fa351e3d1f72",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3719,
+          "max_lateral_mm": 120,
+          "cutout": null,
+          "exit_s": 51.722,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 37.18,
+            "fore": -0.036818843334913254,
+            "pitch": -3.0728747868320565,
+            "knee_lag_deg": [
+              12.132095336914062,
+              1.285614013671875
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248611,
+        "packGrams": 100,
+        "voltage": 10.5,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 10
+      },
+      "runs": {
+        "traverse": {
+          "start": "9327239eb8dbded9da4dc087647fcf16f142d313b10bcfec5882c31f64d06768",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3686,
+          "max_lateral_mm": 63,
+          "cutout": null,
+          "exit_s": 51.342,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "9327239eb8dbded9da4dc087647fcf16f142d313b10bcfec5882c31f64d06768",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3625,
+          "max_lateral_mm": 76,
+          "cutout": null,
+          "exit_s": 50.902,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 37.1,
+            "fore": -0.04342116042971611,
+            "pitch": -5.227473755325034,
+            "knee_lag_deg": [
+              14.071144104003906,
+              1.42132568359375
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248712,
+        "packGrams": 60,
+        "voltage": 11.1,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -12
+      },
+      "runs": {
+        "traverse": {
+          "start": "e3e6cb6a5e487ba6a2179ec1eb02d3ecb8087d26f7e5446783975701f6ca2443",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3554,
+          "max_lateral_mm": 86,
+          "cutout": null,
+          "exit_s": 52.202,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "e3e6cb6a5e487ba6a2179ec1eb02d3ecb8087d26f7e5446783975701f6ca2443",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3506,
+          "max_lateral_mm": 97,
+          "cutout": null,
+          "exit_s": 52.802,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 37.76,
+            "fore": -0.038316234946250916,
+            "pitch": -2.5999892009671624,
+            "knee_lag_deg": [
+              10.916175842285156,
+              0.7594680786132812
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248712,
+        "packGrams": 60,
+        "voltage": 11.1,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 12
+      },
+      "runs": {
+        "traverse": {
+          "start": "d0ee76b1c0d8cc1e4177c3f4434dcc0a2c2bf5c89e97aee669cf199c9fe888f8",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3539,
+          "max_lateral_mm": 154,
+          "cutout": null,
+          "exit_s": 51.802,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "d0ee76b1c0d8cc1e4177c3f4434dcc0a2c2bf5c89e97aee669cf199c9fe888f8",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3542,
+          "max_lateral_mm": 171,
+          "cutout": null,
+          "exit_s": 51.942,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 38.4,
+            "fore": -0.04970609024167061,
+            "pitch": -5.244252968794817,
+            "knee_lag_deg": [
+              1.4979019165039062,
+              10.109256029129028
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248813,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -14
+      },
+      "runs": {
+        "traverse": {
+          "start": "137c60149eefa9116bee378da21891cd74c97663a795c777f8ae9a18c6115528",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3549,
+          "max_lateral_mm": 92,
+          "cutout": null,
+          "exit_s": 54.542,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "137c60149eefa9116bee378da21891cd74c97663a795c777f8ae9a18c6115528",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3545,
+          "max_lateral_mm": 105,
+          "cutout": null,
+          "exit_s": 54.922000000000004,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 41.46,
+            "fore": -0.05867419391870499,
+            "pitch": -5.621048892095033,
+            "knee_lag_deg": [
+              0.5908050537109375,
+              10.758872985839844
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248813,
+        "packGrams": 80,
+        "voltage": 11.1,
+        "mass": 1.3490684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 14
+      },
+      "runs": {
+        "traverse": {
+          "start": "7340bf5119b3633d8cf9eed7256c804163da9e7d1988a054e5c4e0481cbd21a0",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3509,
+          "max_lateral_mm": 107,
+          "cutout": null,
+          "exit_s": 55.442,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "7340bf5119b3633d8cf9eed7256c804163da9e7d1988a054e5c4e0481cbd21a0",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3495,
+          "max_lateral_mm": 137,
+          "cutout": null,
+          "exit_s": 55.322,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 43.22,
+            "fore": -0.0402500294148922,
+            "pitch": -3.6353528178136543,
+            "knee_lag_deg": [
+              1.046478271484375,
+              11.822563171386719
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248914,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -15
+      },
+      "runs": {
+        "traverse": {
+          "start": "82afcd6ae0e1f1ada7168a2598b8d17dc70ef6a67486e1fb5165bf7979811d78",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3310,
+          "max_lateral_mm": 120,
+          "cutout": null,
+          "exit_s": 56.562000000000005,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "82afcd6ae0e1f1ada7168a2598b8d17dc70ef6a67486e1fb5165bf7979811d78",
+          "passed": false,
+          "issues": [
+            "отключение приводов",
+            "четыре стопы не вышли на ровный пол"
+          ],
+          "forward_mm": 2060,
+          "max_lateral_mm": 121,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 48.268,
+            "error_deg": 41.24964141845703
+          },
+          "exit_s": null,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 43.62,
+            "fore": -0.06147294491529465,
+            "pitch": -7.554783448491894,
+            "knee_lag_deg": [
+              1.1632919311523438,
+              13.546085357666016
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 2414
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 248914,
+        "packGrams": 100,
+        "voltage": 11.1,
+        "mass": 1.3690684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "sphere",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 15
+      },
+      "runs": {
+        "traverse": {
+          "start": "5341deabb6474f3057adb3af9ee4540aea6db3dc045c722ffefc22064f804b9b",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3388,
+          "max_lateral_mm": 101,
+          "cutout": null,
+          "exit_s": 55.882,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "5341deabb6474f3057adb3af9ee4540aea6db3dc045c722ffefc22064f804b9b",
+          "passed": true,
+          "issues": [],
+          "forward_mm": 3401,
+          "max_lateral_mm": 102,
+          "cutout": null,
+          "exit_s": 54.542,
+          "off_side": false,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 42.28,
+            "fore": -0.043191585689783096,
+            "pitch": -5.174690053419176,
+            "knee_lag_deg": [
+              1.6228561401367188,
+              10.75124979019165
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 249015,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": -18
+      },
+      "runs": {
+        "traverse": {
+          "start": "061c097a9b7a7f7a12e87af0b0403a32f7bd73b6b622d4bbb839478d998737e3",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2508,
+          "max_lateral_mm": 240,
+          "cutout": null,
+          "exit_s": 76.902,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "061c097a9b7a7f7a12e87af0b0403a32f7bd73b6b622d4bbb839478d998737e3",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2552,
+          "max_lateral_mm": 240,
+          "cutout": null,
+          "exit_s": 75.422,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 67.34,
+            "fore": -0.03882301226258278,
+            "pitch": -4.990426917537865,
+            "knee_lag_deg": [
+              0.9739227294921875,
+              11.882850646972656
+            ]
+          },
+          "max_shift_mm": 14,
+          "frames": 4000
+        }
+      }
+    },
+    {
+      "group": "fresh",
+      "config": {
+        "seed": 249015,
+        "packGrams": 60,
+        "voltage": 11.7,
+        "mass": 1.3290684453697093,
+        "armStart": "checked",
+        "armSupport": "feet",
+        "armRelease": "gentle",
+        "shoulder": "printed",
+        "footProfile": "ring",
+        "varied": true,
+        "scanMs": 5,
+        "mode": "crossing",
+        "height": 18
+      },
+      "runs": {
+        "traverse": {
+          "start": "4c209e70c2e6b17caa76162dd32772bf46ee921903849517214dc80e6bca7235",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2468,
+          "max_lateral_mm": 231,
+          "cutout": null,
+          "exit_s": 76.742,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": null,
+          "max_shift_mm": 0,
+          "frames": 4000
+        },
+        "descent": {
+          "start": "4c209e70c2e6b17caa76162dd32772bf46ee921903849517214dc80e6bca7235",
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "нагруженная стопа вышла за боковую кромку"
+          ],
+          "forward_mm": 2471,
+          "max_lateral_mm": 231,
+          "cutout": null,
+          "exit_s": 77.22200000000001,
+          "off_side": true,
+          "max_slew_deg": 3.200000762939453,
+          "first_shift": {
+            "s": 71.8,
+            "fore": -0.04870525002479553,
+            "pitch": -7.715021393967685,
+            "knee_lag_deg": [
+              12.019134521484375,
+              0.5793609619140625
+            ]
+          },
+          "max_shift_mm": 13.13386344909668,
+          "frames": 4000
+        }
+      }
+    }
+  ]
+}

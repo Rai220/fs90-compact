@@ -1,0 +1,1894 @@
+{
+  "engine": "4.0.1",
+  "policy_sha256": "0e6d0ac8b6e52b525145a4be24bc6c88c6b1744789fad9de3c81daa4159a0773",
+  "inertia_sha256": "74b7c68e1962bd35d67d1caa0d518d98a5ad577f89693d0baeb368682c0dcd76",
+  "geometry_sha256": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+  "runs": [
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1009,
+        "height": 15,
+        "mass": 1.29,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": 1
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2266,
+      "lateral_mm": 18,
+      "max_lateral_mm": 41,
+      "max_tilt_deg": 8.52,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 21.740000000000002,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.22,
+        13.74,
+        0.01,
+        1.58,
+        13.94,
+        0.01,
+        0.17,
+        0.48,
+        0.01,
+        0.12,
+        0.34
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1117,
+      "final_foot_x_mm": [
+        2404,
+        2369,
+        2115,
+        2157
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1031,
+        "height": 18,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": 0
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2153,
+      "lateral_mm": 75,
+      "max_lateral_mm": 80,
+      "max_tilt_deg": 9.88,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 23.080000000000002,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 11.1,
+          "state": 2,
+          "reason": 8
+        },
+        {
+          "time": 22.66,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.49,
+        14.32,
+        0.01,
+        2.22,
+        15.29,
+        0.01,
+        0.31,
+        1.04,
+        0.01,
+        0.66,
+        1.02
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1077,
+      "final_foot_x_mm": [
+        2270,
+        2262,
+        2007,
+        2045
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1061,
+        "height": 20,
+        "mass": 1.37,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": -2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2105,
+      "lateral_mm": 2,
+      "max_lateral_mm": 37,
+      "max_tilt_deg": 10.78,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 23.78,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.98,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 4,
+          "state": 1,
+          "reason": 6
+        },
+        {
+          "time": 12.5,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 23.1,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.53,
+        15.11,
+        0.01,
+        2.34,
+        15.94,
+        0.01,
+        0.14,
+        0.87,
+        0.01,
+        0.27,
+        0.91
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1088,
+      "final_foot_x_mm": [
+        2214,
+        2231,
+        1983,
+        1966
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1093,
+        "height": 22,
+        "mass": 1.29,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": 2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2281,
+      "lateral_mm": 32,
+      "max_lateral_mm": 49,
+      "max_tilt_deg": 10.73,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 22.18,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 12.46,
+          "state": 2,
+          "reason": 8
+        },
+        {
+          "time": 22.02,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.719,
+        0.74,
+        0.74,
+        0.719,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74
+      ],
+      "at_limit_pct": [
+        0,
+        0.18,
+        13.1,
+        0,
+        0.52,
+        12.67,
+        0.01,
+        0.18,
+        1.18,
+        0.01,
+        0.13,
+        1.21
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1167,
+      "final_foot_x_mm": [
+        2416,
+        2386,
+        2127,
+        2173
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1151,
+        "height": 15,
+        "mass": 1.33,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": 1
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2243,
+      "lateral_mm": 20,
+      "max_lateral_mm": 54,
+      "max_tilt_deg": 11.65,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 21.7,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 11.38,
+          "state": 2,
+          "reason": 8
+        },
+        {
+          "time": 21.16,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.722,
+        0.74,
+        0.74,
+        0.722,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74
+      ],
+      "at_limit_pct": [
+        0,
+        0.13,
+        12.53,
+        0,
+        1.47,
+        13.64,
+        0.01,
+        0.09,
+        0.93,
+        0.01,
+        0.11,
+        0.92
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1071,
+      "final_foot_x_mm": [
+        2378,
+        2343,
+        2090,
+        2130
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1171,
+        "height": 18,
+        "mass": 1.37,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": 0
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2265,
+      "lateral_mm": 34,
+      "max_lateral_mm": 52,
+      "max_tilt_deg": 9.22,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 22.04,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 11.58,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 20.26,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.709,
+        0.74,
+        0.74,
+        0.709,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74
+      ],
+      "at_limit_pct": [
+        0,
+        0.15,
+        12.73,
+        0,
+        0.58,
+        12.92,
+        0.01,
+        0.08,
+        0.68,
+        0.01,
+        0.11,
+        0.73
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1129,
+      "final_foot_x_mm": [
+        2393,
+        2365,
+        2115,
+        2146
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1213,
+        "height": 20,
+        "mass": 1.29,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": -2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 1997,
+      "lateral_mm": -9,
+      "max_lateral_mm": 105,
+      "max_tilt_deg": 12.43,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 25.580000000000002,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 14.1,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 24.740000000000002,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.727,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78
+      ],
+      "at_limit_pct": [
+        0,
+        2.56,
+        12.18,
+        0.01,
+        1.73,
+        10.96,
+        0.03,
+        0.44,
+        1.53,
+        0.01,
+        0.09,
+        1.34
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1107,
+      "final_foot_x_mm": [
+        2125,
+        2105,
+        1857,
+        1888
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1237,
+        "height": 22,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": 2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2101,
+      "lateral_mm": -12,
+      "max_lateral_mm": 39,
+      "max_tilt_deg": 10.08,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 24,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 11.620000000000001,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 22.02,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.745,
+        0.78,
+        0.78,
+        0.722,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78
+      ],
+      "at_limit_pct": [
+        0,
+        0.21,
+        10.67,
+        0,
+        1.58,
+        12.77,
+        0.01,
+        0.09,
+        1.33,
+        0.03,
+        0.07,
+        1.42
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1116,
+      "final_foot_x_mm": [
+        2244,
+        2205,
+        1956,
+        1992
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1279,
+        "height": 15,
+        "mass": 1.37,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": 1
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2196,
+      "lateral_mm": 85,
+      "max_lateral_mm": 95,
+      "max_tilt_deg": 12.43,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 22.42,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 11.74,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 16.4,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.717,
+        0.78,
+        0.78,
+        0.717,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78
+      ],
+      "at_limit_pct": [
+        0,
+        0.24,
+        11.44,
+        0,
+        1.82,
+        12.79,
+        0.01,
+        0.06,
+        0.95,
+        0.01,
+        0.03,
+        1.04
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1092,
+      "final_foot_x_mm": [
+        2292,
+        2332,
+        2077,
+        2048
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1301,
+        "height": 18,
+        "mass": 1.29,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": 0
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2209,
+      "lateral_mm": -59,
+      "max_lateral_mm": 68,
+      "max_tilt_deg": 10.58,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 23.26,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 13.38,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 21.48,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.32,
+        14.21,
+        0.01,
+        0.23,
+        12.68,
+        0.01,
+        0.37,
+        0.67,
+        0.01,
+        0.16,
+        0.72
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1150,
+      "final_foot_x_mm": [
+        2323,
+        2320,
+        2074,
+        2072
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1327,
+        "height": 20,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": -2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 1216,
+      "lateral_mm": 262,
+      "max_lateral_mm": 288,
+      "max_tilt_deg": 12.23,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": true,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9400000000000001,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 3.96,
+          "state": 1,
+          "reason": 6
+        },
+        {
+          "time": 12.42,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 33.1,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        4.38,
+        4.43,
+        15.67,
+        13.79,
+        1.16,
+        10.24,
+        0.16,
+        2.57,
+        2.76,
+        0.01,
+        0.44,
+        1.89
+      ],
+      "passed": false,
+      "issues": [
+        "боковой снос ≥ 230 мм",
+        "задние или передние стопы до финиша",
+        "проход порога четырьмя лапами не подтверждён"
+      ],
+      "finish_mm": 1089,
+      "final_foot_x_mm": [
+        1278,
+        1352,
+        1077,
+        1091
+      ]
+    },
+    {
+      "settings": {
+        "mode": "home",
+        "seed": 1361,
+        "height": 22,
+        "mass": 1.37,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": 2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2194,
+      "lateral_mm": 27,
+      "max_lateral_mm": 62,
+      "max_tilt_deg": 10.43,
+      "fallen": false,
+      "sill_top_contact": true,
+      "sill_went_around": false,
+      "sill_cleared_s": 22.06,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 12.6,
+          "state": 2,
+          "reason": 8
+        },
+        {
+          "time": 21.52,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.49,
+        15.48,
+        0.01,
+        1.81,
+        15.58,
+        0.01,
+        0.32,
+        1.04,
+        0.01,
+        0.33,
+        0.81
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1072,
+      "final_foot_x_mm": [
+        2321,
+        2300,
+        2054,
+        2072
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1009,
+        "height": 10,
+        "mass": 1.29,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": 1
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2318,
+      "lateral_mm": 34,
+      "max_lateral_mm": 43,
+      "max_tilt_deg": 13.09,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 10.700000000000001,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.09,
+        0.24,
+        12.4,
+        0.01,
+        0.61,
+        15.56,
+        0.01,
+        0.09,
+        0.4,
+        0.01,
+        0.03,
+        0.52
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2425,
+        2464,
+        2212,
+        2177
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1031,
+        "height": 14,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": 0
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2289,
+      "lateral_mm": 9,
+      "max_lateral_mm": 28,
+      "max_tilt_deg": 10.6,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 10.96,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.66,
+        14.94,
+        0.01,
+        0.16,
+        16.29,
+        0.01,
+        0.16,
+        0.53,
+        0.01,
+        0.08,
+        0.54
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2401,
+        2435,
+        2188,
+        2148
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1061,
+        "height": 16,
+        "mass": 1.37,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": -2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2377,
+      "lateral_mm": 20,
+      "max_lateral_mm": 32,
+      "max_tilt_deg": 10.12,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 10.6,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.77,
+        14.44,
+        0.01,
+        0.29,
+        14.61,
+        0.01,
+        0.03,
+        0.54,
+        0.01,
+        0.09,
+        0.69
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2485,
+        2522,
+        2272,
+        2234
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1093,
+        "height": 18,
+        "mass": 1.29,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": 2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2258,
+      "lateral_mm": 19,
+      "max_lateral_mm": 34,
+      "max_tilt_deg": 11.53,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 10.1,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.73,
+        0.74,
+        0.74,
+        0.73,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74
+      ],
+      "at_limit_pct": [
+        0,
+        0.47,
+        11.51,
+        0,
+        0.95,
+        15.31,
+        0.01,
+        0.16,
+        0.3,
+        0.01,
+        0.02,
+        0.46
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2357,
+        2394,
+        2144,
+        2107
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1151,
+        "height": 10,
+        "mass": 1.33,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": 1
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2371,
+      "lateral_mm": 32,
+      "max_lateral_mm": 43,
+      "max_tilt_deg": 12.91,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.96,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 9.16,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.725,
+        0.74,
+        0.74,
+        0.725,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74
+      ],
+      "at_limit_pct": [
+        0,
+        0.3,
+        11.59,
+        0,
+        0.26,
+        14.62,
+        0.01,
+        0.08,
+        0.3,
+        0.01,
+        0.04,
+        0.46
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2477,
+        2500,
+        2247,
+        2235
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1171,
+        "height": 14,
+        "mass": 1.37,
+        "voltage": 11.1,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": 0
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2281,
+      "lateral_mm": 32,
+      "max_lateral_mm": 63,
+      "max_tilt_deg": 9.87,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 12.44,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.72,
+        0.74,
+        0.74,
+        0.72,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74,
+        0.74
+      ],
+      "at_limit_pct": [
+        0,
+        0.49,
+        13,
+        0,
+        1.67,
+        16.1,
+        0.01,
+        0.09,
+        0.35,
+        0.01,
+        0.07,
+        0.36
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2384,
+        2400,
+        2160,
+        2138
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1213,
+        "height": 16,
+        "mass": 1.29,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": -2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2322,
+      "lateral_mm": 83,
+      "max_lateral_mm": 97,
+      "max_tilt_deg": 11.46,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 14.26,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.755,
+        0.78,
+        0.78,
+        0.73,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78
+      ],
+      "at_limit_pct": [
+        0,
+        0.07,
+        8.5,
+        0,
+        0.85,
+        13.62,
+        0.01,
+        0.04,
+        0.87,
+        0.01,
+        0.03,
+        1.17
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2448,
+        2430,
+        2175,
+        2206
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1237,
+        "height": 18,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": 2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2280,
+      "lateral_mm": -2,
+      "max_lateral_mm": 38,
+      "max_tilt_deg": 11.46,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 3.3000000000000003,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 11.88,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.725,
+        0.78,
+        0.78,
+        0.725,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78
+      ],
+      "at_limit_pct": [
+        0,
+        0.43,
+        10.14,
+        0,
+        0.63,
+        12.87,
+        0.01,
+        0.02,
+        0.46,
+        0.01,
+        0.03,
+        0.52
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2383,
+        2412,
+        2163,
+        2135
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1279,
+        "height": 10,
+        "mass": 1.37,
+        "voltage": 11.7,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": 1
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2415,
+      "lateral_mm": 10,
+      "max_lateral_mm": 57,
+      "max_tilt_deg": 11.95,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 10.38,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.72,
+        0.78,
+        0.78,
+        0.72,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78,
+        0.78
+      ],
+      "at_limit_pct": [
+        0,
+        0.12,
+        11.26,
+        0,
+        0.33,
+        12.7,
+        0.01,
+        0.09,
+        0.73,
+        0.01,
+        0.02,
+        0.81
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2517,
+        2554,
+        2304,
+        2265
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1301,
+        "height": 14,
+        "mass": 1.29,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 0,
+        "frontBias": 0
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2295,
+      "lateral_mm": 24,
+      "max_lateral_mm": 37,
+      "max_tilt_deg": 12.72,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 10.4,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.62,
+        12.99,
+        0.01,
+        0.76,
+        15.45,
+        0.01,
+        0.11,
+        0.47,
+        0.01,
+        0.03,
+        0.54
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2398,
+        2435,
+        2185,
+        2147
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1327,
+        "height": 16,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": -2,
+        "frontBias": -2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2188,
+      "lateral_mm": 25,
+      "max_lateral_mm": 45,
+      "max_tilt_deg": 11.54,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 14.4,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.01,
+        0.83,
+        14.09,
+        0.01,
+        1.19,
+        17.23,
+        0.01,
+        0.25,
+        0.59,
+        0.01,
+        0.06,
+        0.76
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2318,
+        2293,
+        2042,
+        2072
+      ]
+    },
+    {
+      "settings": {
+        "mode": "yard",
+        "seed": 1361,
+        "height": 18,
+        "mass": 1.37,
+        "voltage": 10.5,
+        "noise": true,
+        "fault": "none",
+        "varied": true,
+        "downBias": 2,
+        "frontBias": 2
+      },
+      "seconds": 36,
+      "cutout": null,
+      "forward_mm": 2308,
+      "lateral_mm": 7,
+      "max_lateral_mm": 36,
+      "max_tilt_deg": 14.6,
+      "fallen": false,
+      "sill_top_contact": false,
+      "sill_went_around": false,
+      "sill_cleared_s": null,
+      "events": [
+        {
+          "time": 0,
+          "state": 1,
+          "reason": 0
+        },
+        {
+          "time": 0.9,
+          "state": 2,
+          "reason": 1
+        },
+        {
+          "time": 14.3,
+          "state": 1,
+          "reason": 6
+        }
+      ],
+      "peak_Nm": [
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "at_limit_pct": [
+        0.05,
+        0.56,
+        14.72,
+        0.03,
+        0.33,
+        17.33,
+        0.01,
+        0.26,
+        1.03,
+        0.01,
+        0.26,
+        1
+      ],
+      "passed": true,
+      "issues": [],
+      "finish_mm": 1102,
+      "final_foot_x_mm": [
+        2439,
+        2412,
+        2166,
+        2189
+      ]
+    }
+  ]
+}

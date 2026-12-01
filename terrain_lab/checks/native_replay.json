@@ -1,0 +1,12 @@
+{
+  "revision": "support-step-v2",
+  "frames": 1800,
+  "seed": 269,
+  "decision_differences": 0,
+  "max_angle_difference_deg": 0.00025177001953125,
+  "relative_edge_frames": 623,
+  "max_reference_difference_mm": 0.0000171661376953125,
+  "surface_frames": 1768,
+  "max_surface_difference_deg": 0.0000018137415435104387,
+  "max_heading_difference_deg": 0.0000062965806411074965
+}

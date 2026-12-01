@@ -1,0 +1,27 @@
+{
+  "physical_tests": 0,
+  "transports": [
+    "usb",
+    "wifi"
+  ],
+  "rejected_wrong_run": true,
+  "synthetic_math": {
+    "auto_shift_s": -1.32,
+    "matching_score": 0.9999888632947685,
+    "common_seconds": 9.32,
+    "gap_segments": 3,
+    "max_injected_drift_mm": 56.78465414238216
+  },
+  "demo": "Синтетическое видео заезда MuJoCo. Общее время 8,40 с · камера 7,56 с · камера и оптика 5,98 с · непрерывных участков 3. Синхронизация по указанному общему событию · время ESP32 минус время видео 0,00 с. Наибольшее расхождение поперёк трассы 4,5 мм.",
+  "hashes": {
+    "Terrain_Lab.html": "8b5d6f85b41224663debcce7ebcbbeaeff7d0ecf0e86b3b5e016046964dc675b",
+    "lab/src/app.mjs": "6ba246ac12c8fb7dfb236292a4e83a0137be7a47fa1af1e1e7da35ad7eb0e321",
+    "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
+    "lab/src/video-panel.mjs": "34c80ec7c532541ba861d1d845a33f68dd2744ff5f4c1a6abac4350dc51ec12a",
+    "controller/include/Estimator.h": "673ebc0d91fc0b861b1863c49cf3c634b2e5b8e3271e353d23d61aca1950306d",
+    "checks/video_example.json": "4dcad4f556b64aa6bf3ddeea70fe838b957309a142656aef8c464a93024b3cac",
+    "checks/video_example_trace.json": "455100595a3e32185f71bda84456920d7ae5da7cb7c5a8cd61b93a2acabbc11f",
+    "checks/check_video_math.mjs": "e8aad2fd4859e41e6038e5fec24fa28bbbfcc435627018e53668cb45f9f48a53",
+    "checks/check_video_browser.py": "b995ad893c632883ed7532a5a729984c93eef9a8ce8ab428bd4a2a998e40f3bb"
+  }
+}

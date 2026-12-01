@@ -1,0 +1,52 @@
+{
+  "pack_max_mm": [
+    65.0,
+    32.0,
+    25.0
+  ],
+  "pocket_mm": [
+    67.0,
+    34.0
+  ],
+  "centred_clearance_per_side_mm": [
+    1.0,
+    1.0
+  ],
+  "checked_xy_offset_mm": 0.4,
+  "checked_yaw_deg": 0.5,
+  "vertical_removal_mm": 100,
+  "rigid_parts_checked": 34,
+  "pack_and_strap_intersections": false,
+  "strap_mm": [
+    10,
+    1.2
+  ],
+  "guide_exit_gauge_mm": [
+    8,
+    5
+  ],
+  "cad_carrier_gap_centered_mm": 15.5,
+  "glb_to_printed_deck_error_mm": 4.549143917311658e-06,
+  "nominal_pack_center_chassis_m": [
+    -0.05500000063329935,
+    0.0,
+    0.034311000257730484
+  ],
+  "slot_layers": 18,
+  "pocket_layers": 35,
+  "minimum_slot_gcode_gap_mm": 0.8,
+  "minimum_pocket_gcode_gap_mm": 0.316,
+  "extruded_part_g": 40.51,
+  "physical_tests": 0,
+  "sha256": {
+    "mechanics/print/ST3215_Service_Deck.stl": "e261d7fd460ba3e1918edcc88095d08ed4c7d8caf426dc8d6f58d66b80006e54",
+    "mechanics/print/ST3215_Service_Deck_P1S.3mf": "41f63d3e0169916b226b590d18b54b50b980660d1887b53976fffd1fdfc3d57c",
+    "mechanics/print/ST3215_Service_Deck_P1S.gcode.3mf": "c10e5c28ca655f44b90e3d6c1808c807fca353df46e0231c0c9d58498efd42b3",
+    "mechanics/assembly.glb": "b88208e2114865d2804b81c69c78b18dae9d46cac2229f750e0b3d4cd2882e10",
+    "mechanics/shoulder_fixture.glb": "0adad3294c3c01f7aa86975f39783d75603e30d5fadf22a82a5f477f7f99c490",
+    "checks/cad_inertia.json": "d735c077e93ceeb3c87924265be3015596b4ba3ee9301c71106631aac5f7561b",
+    "mechanics/service_deck.py": "5a60f909f6cd02d2fc6cd48a95d0a61d47998535fb42f773538e40f60103448e",
+    "mechanics/check_battery_fit.py": "7fe97eb0f6f30d33fb22d9e60eeef63c340dcf843e11d2b3a1b2b82b84fe53a7",
+    "mechanics/check_thigh_layers.py": "f76996c62b9290fb94bd74e177e618e47d2f7c2d3478ba3e08caaf1c99225e19"
+  }
+}

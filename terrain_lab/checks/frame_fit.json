@@ -1,0 +1,22 @@
+{
+  "maximum_hole_centre_error_mm": 0.001,
+  "drive_thread_mm": 2,
+  "idler_thread_mm": 1.8,
+  "drive_tip_reserve_mm": 0.5,
+  "idler_tip_reserve_mm": 0.4,
+  "deck_full_nut_engagement_mm": 2,
+  "deck_nominal_protrusion_mm": 0.6,
+  "roll_interval_deg": [
+    -15,
+    25
+  ],
+  "pose_spacing_deg": 1,
+  "cap_sweep_gap_lower_bound_mm": 0.777,
+  "roll_to_frame_axial_min_mm": 1.18,
+  "opposed_roll_assemblies_gap_lower_bound_mm": 5.505,
+  "drive_key_paths": 16,
+  "nut_insertion_paths": 16,
+  "static_tangential_force_per_M3_N": 25,
+  "force_basis": "0.70 Nm divided equally among four screws at a 7 mm radius; no credit for clamp friction",
+  "physical_fit": false
+}

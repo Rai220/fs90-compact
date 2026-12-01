@@ -1,0 +1,203 @@
+{
+  "walking": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "same_angles_zero_speed": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    },
+    {
+      "time": 2.02,
+      "state": 2,
+      "reason": 2
+    },
+    {
+      "time": 5.44,
+      "state": 3,
+      "reason": 2
+    }
+  ],
+  "same_angles_no_optics": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    },
+    {
+      "time": 1.8,
+      "state": 2,
+      "reason": 3
+    },
+    {
+      "time": 3.8200000000000003,
+      "state": 1,
+      "reason": 7
+    }
+  ],
+  "no_optics_following_targets": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "swing_encoder_lag": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    },
+    {
+      "time": 1.6400000000000001,
+      "state": 2,
+      "reason": 3
+    },
+    {
+      "time": 4.66,
+      "state": 1,
+      "reason": 6
+    }
+  ],
+  "early_obstacle": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    },
+    {
+      "time": 2.12,
+      "state": 2,
+      "reason": 1
+    }
+  ],
+  "slow_ledge": {
+    "peak_mm": 456.66571044921875,
+    "exit_s": 14,
+    "events": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2.1,
+        2,
+        1
+      ],
+      [
+        14,
+        1,
+        6
+      ]
+    ]
+  },
+  "fast_ledge": {
+    "peak_mm": 457.4656982421875,
+    "exit_s": 8.28,
+    "events": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2.1,
+        2,
+        1
+      ],
+      [
+        8.28,
+        1,
+        6
+      ]
+    ]
+  },
+  "driver_reverse": {
+    "peak_mm": 456.66571044921875,
+    "exit_s": 3,
+    "events": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2.1,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        0
+      ]
+    ]
+  },
+  "biased_ledge": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    },
+    {
+      "time": 3.2600000000000002,
+      "state": 2,
+      "reason": 8
+    }
+  ],
+  "biased_flat": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "brief_flash": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "return_from_deep_trough": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "slow_drift": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "range_returns_on_new_floor": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "reverse_with_rise": [
+    {
+      "time": 0,
+      "state": 1,
+      "reason": 0
+    }
+  ],
+  "support_observer": {
+    "slope_10_body_-4": 9.992246672829985,
+    "slope_-10_body_4": -9.992246672829985,
+    "slope_0_body_4": -0.04458492125710169,
+    "disagreement_expired": true,
+    "imu_loss_invalidated": true
+  }
+}

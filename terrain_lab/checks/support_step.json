@@ -1,0 +1,6925 @@
+{
+  "engine": "4.0.1",
+  "hashes": {
+    "before": "0e6d0ac8b6e52b525145a4be24bc6c88c6b1744789fad9de3c81daa4159a0773",
+    "current": "2d12aa69637f928d1fe6d813956466bad5e3455e13f9830ac92fffa2b3f0467f",
+    "run": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "world": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "geometry": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "inertia": "74b7c68e1962bd35d67d1caa0d518d98a5ad577f89693d0baeb368682c0dcd76",
+    "cadence": "3e103c0b7b110e1a44fea1d6500a8262cae4a2e4813def71de54c80fd1331d9f"
+  },
+  "cadence_reference_sha256": "d67b6bd0ce57c284f2182f8b3e4d52e654523dcb6397ae1391212cf43976d8de",
+  "summary": {
+    "reference": {
+      "home": {
+        "n": 8,
+        "before": 7,
+        "current": 8
+      },
+      "yard": {
+        "n": 8,
+        "before": 7,
+        "current": 8
+      },
+      "incline": {
+        "n": 16,
+        "before": 15,
+        "current": 16
+      }
+    },
+    "diagnosis": {
+      "home": {
+        "n": 8,
+        "before": 8,
+        "current": 8
+      },
+      "yard": {
+        "n": 8,
+        "before": 7,
+        "current": 8
+      },
+      "incline": {
+        "n": 16,
+        "before": 15,
+        "current": 16
+      }
+    },
+    "fresh_single": {
+      "home": {
+        "n": 8,
+        "before": 8,
+        "current": 8
+      },
+      "yard": {
+        "n": 8,
+        "before": 6,
+        "current": 8
+      },
+      "incline": {
+        "n": 16,
+        "before": 14,
+        "current": 16
+      }
+    },
+    "fresh_group": {
+      "home": {
+        "n": 8,
+        "before": 8,
+        "current": 8
+      },
+      "yard": {
+        "n": 8,
+        "before": 7,
+        "current": 8
+      },
+      "incline": {
+        "n": 16,
+        "before": 15,
+        "current": 16
+      }
+    },
+    "extended": {
+      "home": {
+        "n": 4,
+        "before": 3,
+        "current": 2
+      },
+      "yard": {
+        "n": 4,
+        "before": 2,
+        "current": 2
+      },
+      "incline": {
+        "n": 8,
+        "before": 0,
+        "current": 0
+      }
+    }
+  },
+  "pairs": [
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 12007,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 896,
+        "max_lateral_mm": 43,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.08,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.323859712656722
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 872,
+        "max_lateral_mm": 45,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.58,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.323859712656722
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 12007,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 906,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.23,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.323813461737167
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 876,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.83,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.323813461737167
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 12007,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1887,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": 27.32,
+        "peak_saturation_pct": 19.03
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2027,
+        "max_lateral_mm": 73,
+        "sill_cleared_s": 25.34,
+        "peak_saturation_pct": 16.3
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 12007,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 19.886,
+          "error_deg": 48.392120361328125
+        },
+        "seconds": 19.886,
+        "forward_mm": 1265,
+        "max_lateral_mm": 61,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.35
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2326,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.34
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 12041,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 1.466,
+          "error_deg": 46.311214447021484
+        },
+        "seconds": 1.466,
+        "forward_mm": 112,
+        "max_lateral_mm": 34,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 45.57,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.627796914488695
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 847,
+        "max_lateral_mm": 113,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.08,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.627796914488695
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 12041,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 808,
+        "max_lateral_mm": 192,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 30.77,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.627743382286369
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 838,
+        "max_lateral_mm": 128,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.74,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.627743382286369
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 12041,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 22.946,
+          "error_deg": 28.588966369628906
+        },
+        "seconds": 22.946,
+        "forward_mm": 1159,
+        "max_lateral_mm": 67,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 25.97
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2071,
+        "max_lateral_mm": 57,
+        "sill_cleared_s": 24,
+        "peak_saturation_pct": 20.58
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 12041,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2304,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 27.38
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2254,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.68
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 12073,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 978,
+        "max_lateral_mm": 64,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.49,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.212896791098496
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1140,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.07,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.212896791098496
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 12073,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1145,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.24,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.212853809759267
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1151,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.93,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.212853809759267
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 12073,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1796,
+        "max_lateral_mm": 47,
+        "sill_cleared_s": 27.7,
+        "peak_saturation_pct": 14.46
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1796,
+        "max_lateral_mm": 47,
+        "sill_cleared_s": 27.7,
+        "peak_saturation_pct": 14.46
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 12073,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2195,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.99
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2198,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.17
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 12113,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 867,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.91,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.407779385037955
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 860,
+        "max_lateral_mm": 65,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 14.77,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.407779385037955
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 12113,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 846,
+        "max_lateral_mm": 65,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.32,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.407732951661744
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 829,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.04,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.407732951661744
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 12113,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2217,
+        "max_lateral_mm": 65,
+        "sill_cleared_s": 21.580000000000002,
+        "peak_saturation_pct": 14.68
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2195,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": 21.78,
+        "peak_saturation_pct": 13.43
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 12113,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2193,
+        "max_lateral_mm": 36,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.36
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2199,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 13.31
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 12149,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 888,
+        "max_lateral_mm": 43,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.12,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.376168159522067
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 865,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.87,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.376168159522067
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 12149,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 899,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.46,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.376122675795743
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 875,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.97,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.376122675795743
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 12149,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2160,
+        "max_lateral_mm": 45,
+        "sill_cleared_s": 23.2,
+        "peak_saturation_pct": 16.36
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2169,
+        "max_lateral_mm": 45,
+        "sill_cleared_s": 23.04,
+        "peak_saturation_pct": 14.92
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 12149,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2351,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.38
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2252,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.63
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 12197,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 796,
+        "max_lateral_mm": 107,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 10.99,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.452775816009046
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 784,
+        "max_lateral_mm": 111,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 10.5,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.452775816009046
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 12197,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 803,
+        "max_lateral_mm": 107,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 10.56,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.452729017503824
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 790,
+        "max_lateral_mm": 111,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 10.09,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.452729017503824
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 12197,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2097,
+        "max_lateral_mm": 35,
+        "sill_cleared_s": 23.580000000000002,
+        "peak_saturation_pct": 11.66
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2127,
+        "max_lateral_mm": 34,
+        "sill_cleared_s": 22.96,
+        "peak_saturation_pct": 11.02
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 12197,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2102,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 14.3
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2199,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 13.05
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 12227,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1095,
+        "max_lateral_mm": 58,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.12,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.260154603395279
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 947,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.44,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.260154603395279
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 12227,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1123,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.68,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.260111021169322
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1126,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.67,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.260111021169322
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 12227,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2088,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": 24.12,
+        "peak_saturation_pct": 15.22
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2088,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": 24.12,
+        "peak_saturation_pct": 15.22
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 12227,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2224,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.54
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2174,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.48
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 12263,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 849,
+        "max_lateral_mm": 65,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.46,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.457660554642601
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 862,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.72,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.457660554642601
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 12263,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 866,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.76,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.457611620620202
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 842,
+        "max_lateral_mm": 57,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.31,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.457611620620202
+        }
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 12263,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2136,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": 22.88,
+        "peak_saturation_pct": 16.53
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2132,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": 22.66,
+        "peak_saturation_pct": 16.61
+      }
+    },
+    {
+      "series": "reference",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 12263,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2373,
+        "max_lateral_mm": 68,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 26.57
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2304,
+        "max_lateral_mm": 33,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.17
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 14011,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 873,
+        "max_lateral_mm": 118,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 7.21,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.450556096199023
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 868,
+        "max_lateral_mm": 111,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 6.72,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.450556096199023
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 14011,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 859,
+        "max_lateral_mm": 117,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 7.17,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.450506105366548
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 852,
+        "max_lateral_mm": 123,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 6.14,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.450506105366548
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 14011,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2076,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": 24.1,
+        "peak_saturation_pct": 12.58
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2124,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": 23.46,
+        "peak_saturation_pct": 12.29
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 14011,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2255,
+        "max_lateral_mm": 76,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.41
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2105,
+        "max_lateral_mm": 48,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 12.02
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 14057,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 910,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.76,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.362677046585604
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 891,
+        "max_lateral_mm": 45,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.99,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.362677046585604
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 14057,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 924,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.36,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.362633327306765
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 877,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.48,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.362633327306765
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 14057,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2219,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": 22.1,
+        "peak_saturation_pct": 15.49
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2177,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": 22.14,
+        "peak_saturation_pct": 15.16
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 14057,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2361,
+        "max_lateral_mm": 31,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.48
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2360,
+        "max_lateral_mm": 33,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.58
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 14087,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 885,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.23,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.401190222634485
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 886,
+        "max_lateral_mm": 66,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 14.08,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.401190222634485
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 14087,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 867,
+        "max_lateral_mm": 64,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 14.93,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.401144204628235
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 863,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 14.19,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.401144204628235
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 14087,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2135,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": 23.32,
+        "peak_saturation_pct": 13.47
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2156,
+        "max_lateral_mm": 58,
+        "sill_cleared_s": 22.92,
+        "peak_saturation_pct": 12.89
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 14087,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2152,
+        "max_lateral_mm": 45,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.42
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2133,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.45
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 14143,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1000,
+        "max_lateral_mm": 71,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.2,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.208333995468745
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1171,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.23,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.208333995468745
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 14143,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1167,
+        "max_lateral_mm": 58,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.56,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.208290752462275
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1175,
+        "max_lateral_mm": 61,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.32,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.208290752462275
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 14143,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1934,
+        "max_lateral_mm": 108,
+        "sill_cleared_s": 26.38,
+        "peak_saturation_pct": 16.07
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2123,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": 23.3,
+        "peak_saturation_pct": 14.56
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 14143,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2110,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.43
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2177,
+        "max_lateral_mm": 62,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.7
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 14177,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 1.466,
+          "error_deg": 39.309669494628906
+        },
+        "seconds": 1.466,
+        "forward_mm": 103,
+        "max_lateral_mm": 26,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 44.07,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.644378736426384
+        },
+        "pre_cutout": [
+          {
+            "time": 1.08,
+            "contact_n": 7.795821261024534,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -17.841796875,
+            "target_deg": 5.5311431884765625,
+            "state": 1
+          },
+          {
+            "time": 1.1,
+            "contact_n": 7.899792570936744,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -18.193359375,
+            "target_deg": 7.909698486328125,
+            "state": 1
+          },
+          {
+            "time": 1.12,
+            "contact_n": 7.727338649877898,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -18.45703125,
+            "target_deg": 9.800117492675781,
+            "state": 1
+          },
+          {
+            "time": 1.1400000000000001,
+            "contact_n": 7.814870413125075,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -18.984375,
+            "target_deg": 10.946025848388672,
+            "state": 1
+          },
+          {
+            "time": 1.16,
+            "contact_n": 7.46937906755368,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -19.3359375,
+            "target_deg": 11.268096923828125,
+            "state": 1
+          },
+          {
+            "time": 1.18,
+            "contact_n": 7.341681853348227,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -19.6875,
+            "target_deg": 11.27346420288086,
+            "state": 1
+          },
+          {
+            "time": 1.2,
+            "contact_n": 7.244629877271603,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -20.21484375,
+            "target_deg": 11.315666198730469,
+            "state": 1
+          },
+          {
+            "time": 1.22,
+            "contact_n": 6.884993883580258,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -20.478515625,
+            "target_deg": 11.32706069946289,
+            "state": 1
+          },
+          {
+            "time": 1.24,
+            "contact_n": 6.962124060671174,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -20.478515625,
+            "target_deg": 11.366287231445312,
+            "state": 1
+          },
+          {
+            "time": 1.26,
+            "contact_n": 6.883450217740436,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -20.830078125,
+            "target_deg": 11.444068908691406,
+            "state": 1
+          },
+          {
+            "time": 1.28,
+            "contact_n": 6.789339349118738,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -20.7421875,
+            "target_deg": 11.516597747802734,
+            "state": 1
+          },
+          {
+            "time": 1.3,
+            "contact_n": 7.043974067611677,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -20.91796875,
+            "target_deg": 11.638912200927734,
+            "state": 1
+          },
+          {
+            "time": 1.32,
+            "contact_n": 6.761207782717607,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -21.26953125,
+            "target_deg": 11.743484497070312,
+            "state": 1
+          },
+          {
+            "time": 1.34,
+            "contact_n": 6.906682712560845,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -21.4453125,
+            "target_deg": 11.873489379882812,
+            "state": 1
+          },
+          {
+            "time": 1.36,
+            "contact_n": 7.033558033375408,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -21.796875,
+            "target_deg": 12.038658142089844,
+            "state": 1
+          },
+          {
+            "time": 1.3800000000000001,
+            "contact_n": 7.260774494396259,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -22.32421875,
+            "target_deg": 12.227813720703125,
+            "state": 1
+          },
+          {
+            "time": 1.4000000000000001,
+            "contact_n": 7.480170400903392,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -23.291015625,
+            "target_deg": 12.427486419677734,
+            "state": 1
+          },
+          {
+            "time": 1.42,
+            "contact_n": 7.624732430125655,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -24.2578125,
+            "target_deg": 12.587661743164062,
+            "state": 1
+          },
+          {
+            "time": 1.44,
+            "contact_n": 7.6852614077081185,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -25.13671875,
+            "target_deg": 12.760021209716797,
+            "state": 1
+          },
+          {
+            "time": 1.46,
+            "contact_n": 7.4986772995734405,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -26.3671875,
+            "target_deg": 12.942481994628906,
+            "state": 1
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 855,
+        "max_lateral_mm": 133,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.94,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563
+          ],
+          "settled_tilt_deg": 15.644378736426384
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 14177,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 840,
+        "max_lateral_mm": 167,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.08,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.644325539489019
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 843,
+        "max_lateral_mm": 158,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.63,
+        "placement": {
+          "pad_gap_mm": [
+            -5.705659666367563,
+            -5.705659666367492,
+            -5.705659666367563,
+            -5.705659666367492
+          ],
+          "settled_tilt_deg": 15.644325539489019
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 14177,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1981,
+        "max_lateral_mm": 81,
+        "sill_cleared_s": 25.52,
+        "peak_saturation_pct": 22.07
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2068,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": 24.04,
+        "peak_saturation_pct": 21.14
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 14177,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 4.806,
+          "error_deg": 30.012863159179688
+        },
+        "seconds": 4.806,
+        "forward_mm": 239,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 28.3,
+        "pre_cutout": [
+          {
+            "time": 4.42,
+            "contact_n": 7.840266997972548,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -35.5078125,
+            "target_deg": -11.977380752563477,
+            "state": 2
+          },
+          {
+            "time": 4.44,
+            "contact_n": 7.576713584967118,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -34.453125,
+            "target_deg": -8.77738094329834,
+            "state": 2
+          },
+          {
+            "time": 4.46,
+            "contact_n": 7.592103278973107,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -33.22265625,
+            "target_deg": -5.577381134033203,
+            "state": 2
+          },
+          {
+            "time": 4.48,
+            "contact_n": 7.2688023859413295,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -31.9921875,
+            "target_deg": -2.3773810863494873,
+            "state": 2
+          },
+          {
+            "time": 4.5,
+            "contact_n": 7.080311656045372,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -30.849609375,
+            "target_deg": 0.8226189613342285,
+            "state": 2
+          },
+          {
+            "time": 4.5200000000000005,
+            "contact_n": 2.688154276926004,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -30.146484375,
+            "target_deg": 4.022619247436523,
+            "state": 2
+          },
+          {
+            "time": 4.54,
+            "contact_n": 3.6866667781889593,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -29.443359375,
+            "target_deg": 7.22261905670166,
+            "state": 2
+          },
+          {
+            "time": 4.5600000000000005,
+            "contact_n": 5.764436885081167,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -28.828125,
+            "target_deg": 10.422618865966797,
+            "state": 2
+          },
+          {
+            "time": 4.58,
+            "contact_n": 6.518518480815957,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -28.212890625,
+            "target_deg": 11.879280090332031,
+            "state": 2
+          },
+          {
+            "time": 4.6000000000000005,
+            "contact_n": 7.217005119697387,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -27.333984375,
+            "target_deg": 11.86928939819336,
+            "state": 2
+          },
+          {
+            "time": 4.62,
+            "contact_n": 7.2379267607931155,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -26.3671875,
+            "target_deg": 11.864200592041016,
+            "state": 2
+          },
+          {
+            "time": 4.64,
+            "contact_n": 7.198146295660732,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -25.6640625,
+            "target_deg": 11.871295928955078,
+            "state": 2
+          },
+          {
+            "time": 4.66,
+            "contact_n": 6.972040114411173,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -24.609375,
+            "target_deg": 11.883838653564453,
+            "state": 2
+          },
+          {
+            "time": 4.68,
+            "contact_n": 6.78233712482149,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -23.642578125,
+            "target_deg": 11.896324157714844,
+            "state": 2
+          },
+          {
+            "time": 4.7,
+            "contact_n": 6.659349817471022,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -22.5,
+            "target_deg": 11.905094146728516,
+            "state": 2
+          },
+          {
+            "time": 4.72,
+            "contact_n": 6.623955539197885,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -21.4453125,
+            "target_deg": 11.921676635742188,
+            "state": 2
+          },
+          {
+            "time": 4.74,
+            "contact_n": 6.760278089704903,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -20.390625,
+            "target_deg": 11.94778823852539,
+            "state": 2
+          },
+          {
+            "time": 4.76,
+            "contact_n": 6.710055589889543,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -19.599609375,
+            "target_deg": 11.979358673095703,
+            "state": 2
+          },
+          {
+            "time": 4.78,
+            "contact_n": 6.759587246742459,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -18.80859375,
+            "target_deg": 11.996932983398438,
+            "state": 2
+          },
+          {
+            "time": 4.8,
+            "contact_n": 6.918356257469875,
+            "torque_nm": 0.7000000000000001,
+            "measured_deg": -18.017578125,
+            "target_deg": 11.995285034179688,
+            "state": 2
+          }
+        ]
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2182,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 24.77
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 14221,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 907,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.81,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.320177758478625
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 891,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.91,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019
+          ],
+          "settled_tilt_deg": 10.320177758478625
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 14221,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 904,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.77,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.32013369927439
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 877,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.7,
+        "placement": {
+          "pad_gap_mm": [
+            -1.9897993543514019,
+            -1.9897993543514418,
+            -1.9897993543514019,
+            -1.9897993543514418
+          ],
+          "settled_tilt_deg": 10.32013369927439
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 14221,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2110,
+        "max_lateral_mm": 62,
+        "sill_cleared_s": 23.740000000000002,
+        "peak_saturation_pct": 16.65
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2111,
+        "max_lateral_mm": 61,
+        "sill_cleared_s": 23.38,
+        "peak_saturation_pct": 16.97
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 14221,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2309,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.61
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2273,
+        "max_lateral_mm": 35,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.09
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 14251,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 858,
+        "max_lateral_mm": 86,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 12.83,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.328412726396204
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 846,
+        "max_lateral_mm": 96,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 12.67,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804
+          ],
+          "settled_tilt_deg": 12.328412726396204
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 14251,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 850,
+        "max_lateral_mm": 92,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 13.07,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.328366329769244
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 815,
+        "max_lateral_mm": 92,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 12.27,
+        "placement": {
+          "pad_gap_mm": [
+            -3.3004810388095804,
+            -3.3004810388095183,
+            -3.3004810388095804,
+            -3.3004810388095183
+          ],
+          "settled_tilt_deg": 12.328366329769244
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 14251,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1866,
+        "max_lateral_mm": 133,
+        "sill_cleared_s": 27.22,
+        "peak_saturation_pct": 13.7
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2094,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": 24.38,
+        "peak_saturation_pct": 13.18
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 14251,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2259,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 13.36
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2239,
+        "max_lateral_mm": 30,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 12.19
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 14293,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1009,
+        "max_lateral_mm": 45,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.81,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.286893992388883
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1124,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.87,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139
+          ],
+          "settled_tilt_deg": 8.286893992388883
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 14293,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1155,
+        "max_lateral_mm": 43,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.5,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.28685023196849
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 990,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.9,
+        "placement": {
+          "pad_gap_mm": [
+            -0.9152389661390139,
+            -0.9152389661390417,
+            -0.9152389661390139,
+            -0.9152389661390417
+          ],
+          "settled_tilt_deg": 8.28685023196849
+        }
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 14293,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1853,
+        "max_lateral_mm": 85,
+        "sill_cleared_s": 26.92,
+        "peak_saturation_pct": 18.33
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2135,
+        "max_lateral_mm": 47,
+        "sill_cleared_s": 22.84,
+        "peak_saturation_pct": 15.73
+      }
+    },
+    {
+      "series": "diagnosis",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 14293,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2244,
+        "max_lateral_mm": 56,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.59
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2278,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.72
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -12,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 1.468,
+          "error_deg": 31.099475860595703
+        },
+        "seconds": 1.468,
+        "forward_mm": 89,
+        "max_lateral_mm": 21,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 45.78,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.464034687002625
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 918,
+        "max_lateral_mm": 110,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.99,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.464034687002625
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 12,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 921,
+        "max_lateral_mm": 136,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 26.8,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.463988169442773
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 896,
+        "max_lateral_mm": 122,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 24.3,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.463988169442773
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2069,
+        "max_lateral_mm": 62,
+        "sill_cleared_s": 24.080000000000002,
+        "peak_saturation_pct": 25.94
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1993,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": 23.6,
+        "peak_saturation_pct": 21.91
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 4.848,
+          "error_deg": 30.21485137939453
+        },
+        "seconds": 4.848,
+        "forward_mm": 271,
+        "max_lateral_mm": 24,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 29.83
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1913,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 30.7
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -12,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 910,
+        "max_lateral_mm": 136,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 31.59,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.464034687002625
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 918,
+        "max_lateral_mm": 88,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.21,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.464034687002625
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 12,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 2.066,
+          "error_deg": 26.797061920166016
+        },
+        "seconds": 2.066,
+        "forward_mm": 108,
+        "max_lateral_mm": 28,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 49.56,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.463988169442773
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 901,
+        "max_lateral_mm": 93,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.88,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.463988169442773
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2119,
+        "max_lateral_mm": 78,
+        "sill_cleared_s": 23.5,
+        "peak_saturation_pct": 24.1
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2101,
+        "max_lateral_mm": 65,
+        "sill_cleared_s": 23.38,
+        "peak_saturation_pct": 21.61
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 16411,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 7.466,
+          "error_deg": 32.29301452636719
+        },
+        "seconds": 7.466,
+        "forward_mm": 391,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 23.25
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2211,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 24.51
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -15,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 1.468,
+          "error_deg": 24.59137725830078
+        },
+        "seconds": 1.468,
+        "forward_mm": 79,
+        "max_lateral_mm": 26,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 39.92,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.52408325250338
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 854,
+        "max_lateral_mm": 136,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.83,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.52408325250338
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 15,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 831,
+        "max_lateral_mm": 184,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.54,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.524090774031208
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 833,
+        "max_lateral_mm": 174,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.89,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.524090774031208
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2074,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": 23.240000000000002,
+        "peak_saturation_pct": 18.79
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2072,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": 23.26,
+        "peak_saturation_pct": 16.94
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2387,
+        "max_lateral_mm": 43,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.07
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2338,
+        "max_lateral_mm": 61,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -15,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 852,
+        "max_lateral_mm": 162,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.62,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.52408325250338
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 854,
+        "max_lateral_mm": 132,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.69,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.52408325250338
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 15,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 828,
+        "max_lateral_mm": 224,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.31,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.524090774031208
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 844,
+        "max_lateral_mm": 150,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.27,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.524090774031208
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2037,
+        "max_lateral_mm": 62,
+        "sill_cleared_s": 24.22,
+        "peak_saturation_pct": 17.58
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2159,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": 22.28,
+        "peak_saturation_pct": 17.01
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 16447,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2338,
+        "max_lateral_mm": 48,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.52
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2399,
+        "max_lateral_mm": 35,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.88
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -10,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 912,
+        "max_lateral_mm": 100,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.29,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.268985223749121
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 874,
+        "max_lateral_mm": 98,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.29,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.268985223749121
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 10,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 907,
+        "max_lateral_mm": 88,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.93,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.268941954605827
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 855,
+        "max_lateral_mm": 97,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.42,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.268941954605827
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1933,
+        "max_lateral_mm": 64,
+        "sill_cleared_s": 26.080000000000002,
+        "peak_saturation_pct": 14.9
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1981,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": 24.8,
+        "peak_saturation_pct": 15.96
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2296,
+        "max_lateral_mm": 68,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.22
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2338,
+        "max_lateral_mm": 35,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.86
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -10,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 908,
+        "max_lateral_mm": 85,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.41,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.268985223749121
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 888,
+        "max_lateral_mm": 92,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.09,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.268985223749121
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 10,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 896,
+        "max_lateral_mm": 86,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.89,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.268941954605827
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 861,
+        "max_lateral_mm": 86,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.56,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.268941954605827
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2040,
+        "max_lateral_mm": 78,
+        "sill_cleared_s": 24.04,
+        "peak_saturation_pct": 16.81
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2042,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": 24.16,
+        "peak_saturation_pct": 15.03
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 16481,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2383,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.33
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2376,
+        "max_lateral_mm": 67,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.22
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -8,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 958,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.62,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.297250545866765
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 939,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.51,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.297250545866765
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 8,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1101,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.39,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.297206235001052
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1100,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 23.26,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.297206235001052
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2050,
+        "max_lateral_mm": 43,
+        "sill_cleared_s": 24.7,
+        "peak_saturation_pct": 17.61
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2066,
+        "max_lateral_mm": 53,
+        "sill_cleared_s": 24.22,
+        "peak_saturation_pct": 16.05
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2375,
+        "max_lateral_mm": 78,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.34
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2334,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.93
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -8,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1177,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 23.37,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.297250545866765
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1178,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 22.4,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.297250545866765
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 8,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1181,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.22,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.297206235001052
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1176,
+        "max_lateral_mm": 45,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.91,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.297206235001052
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2034,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": 24.72,
+        "peak_saturation_pct": 17.02
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2093,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": 24.2,
+        "peak_saturation_pct": 15.32
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 16519,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2274,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.21
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2299,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.18
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -12,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 889,
+        "max_lateral_mm": 72,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.93,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.397384973592365
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 867,
+        "max_lateral_mm": 74,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.49,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.397384973592365
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 12,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 880,
+        "max_lateral_mm": 76,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.92,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.397338425632269
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 846,
+        "max_lateral_mm": 76,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.88,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.397338425632269
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2031,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": 24.84,
+        "peak_saturation_pct": 16.02
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2050,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": 24.82,
+        "peak_saturation_pct": 15.76
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2249,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.24
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2250,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.78
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -12,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 898,
+        "max_lateral_mm": 69,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.7,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.397384973592365
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 899,
+        "max_lateral_mm": 70,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 14.97,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 12.397384973592365
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 12,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 876,
+        "max_lateral_mm": 72,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.37,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.397338425632269
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 860,
+        "max_lateral_mm": 68,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.17,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032444,
+            0.9999520868031819,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 12.397338425632269
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2123,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": 23.580000000000002,
+        "peak_saturation_pct": 15.04
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2131,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": 23.6,
+        "peak_saturation_pct": 14.41
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 16553,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2224,
+        "max_lateral_mm": 62,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.15
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2283,
+        "max_lateral_mm": 51,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.21
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -15,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 844,
+        "max_lateral_mm": 142,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 9.92,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.431997607116523
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 862,
+        "max_lateral_mm": 129,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 7.52,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.431997607116523
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 15,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 839,
+        "max_lateral_mm": 154,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 10.22,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.431956179806832
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 825,
+        "max_lateral_mm": 144,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 8.81,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.431956179806832
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2029,
+        "max_lateral_mm": 71,
+        "sill_cleared_s": 24.44,
+        "peak_saturation_pct": 13.88
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2019,
+        "max_lateral_mm": 70,
+        "sill_cleared_s": 23.78,
+        "peak_saturation_pct": 12.44
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2061,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.18
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2146,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.07
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -15,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 865,
+        "max_lateral_mm": 131,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 8.77,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.431997607116523
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 865,
+        "max_lateral_mm": 123,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 7.38,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062
+          ],
+          "settled_tilt_deg": 15.431997607116523
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 15,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 846,
+        "max_lateral_mm": 144,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 8.92,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.431956179806832
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 839,
+        "max_lateral_mm": 133,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 8.17,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032062,
+            0.9999520868032722,
+            0.9999520868032062,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 15.431956179806832
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1940,
+        "max_lateral_mm": 71,
+        "sill_cleared_s": 25.78,
+        "peak_saturation_pct": 12.7
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2025,
+        "max_lateral_mm": 58,
+        "sill_cleared_s": 24.44,
+        "peak_saturation_pct": 12.48
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 16573,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2066,
+        "max_lateral_mm": 43,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.47
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2071,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 13.51
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -10,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 908,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.06,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.374737209952267
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 893,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.62,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.374737209952267
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 10,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 918,
+        "max_lateral_mm": 55,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.08,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.37469047452615
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 873,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.38,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.37469047452615
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2109,
+        "max_lateral_mm": 42,
+        "sill_cleared_s": 24.080000000000002,
+        "peak_saturation_pct": 15.92
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1823,
+        "max_lateral_mm": 154,
+        "sill_cleared_s": 28.22,
+        "peak_saturation_pct": 16.29
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 12.808,
+          "error_deg": 36.50858688354492
+        },
+        "seconds": 12.808,
+        "forward_mm": 670,
+        "max_lateral_mm": 56,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 28.37
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2166,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.21
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -10,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 912,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.17,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.374737209952267
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 889,
+        "max_lateral_mm": 43,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.86,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444
+          ],
+          "settled_tilt_deg": 10.374737209952267
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 10,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 921,
+        "max_lateral_mm": 40,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.4,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.37469047452615
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 876,
+        "max_lateral_mm": 35,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.37,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032444,
+            0.9999520868032028,
+            0.9999520868032444,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 10.37469047452615
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2088,
+        "max_lateral_mm": 65,
+        "sill_cleared_s": 24.72,
+        "peak_saturation_pct": 16.36
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2074,
+        "max_lateral_mm": 58,
+        "sill_cleared_s": 24.84,
+        "peak_saturation_pct": 14.25
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 16607,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2174,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.23
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2185,
+        "max_lateral_mm": 34,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.41
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -8,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1157,
+        "max_lateral_mm": 66,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.29,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.261057247192866
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1155,
+        "max_lateral_mm": 67,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.19,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.261057247192866
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 8,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1156,
+        "max_lateral_mm": 68,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.8,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.261010259344323
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1157,
+        "max_lateral_mm": 60,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.23,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.261010259344323
+        }
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2054,
+        "max_lateral_mm": 64,
+        "sill_cleared_s": 24.26,
+        "peak_saturation_pct": 16.14
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1976,
+        "max_lateral_mm": 73,
+        "sill_cleared_s": 24.78,
+        "peak_saturation_pct": 13.56
+      }
+    },
+    {
+      "series": "fresh_single",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2173,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.41
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2232,
+        "max_lateral_mm": 69,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.58
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -8,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1159,
+        "max_lateral_mm": 66,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.64,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.261057247192866
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1170,
+        "max_lateral_mm": 66,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.14,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 8.261057247192866
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 8,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 1165,
+        "max_lateral_mm": 62,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.14,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.261010259344323
+        }
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 18,
+        "forward_mm": 920,
+        "max_lateral_mm": 54,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.4,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868031819,
+            0.9999520868032132,
+            0.9999520868031819
+          ],
+          "settled_tilt_deg": 8.261010259344323
+        }
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2104,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": 23.84,
+        "peak_saturation_pct": 14.89
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2085,
+        "max_lateral_mm": 39,
+        "sill_cleared_s": 24.04,
+        "peak_saturation_pct": 13.46
+      }
+    },
+    {
+      "series": "fresh_group",
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 16649,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 2.5,
+        "groupSample": "reply"
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2262,
+        "max_lateral_mm": 50,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.16
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2206,
+        "max_lateral_mm": 38,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.55
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19001,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -18
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 1.468,
+          "error_deg": 43.21495819091797
+        },
+        "seconds": 1.468,
+        "forward_mm": 106,
+        "max_lateral_mm": 48,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 43.6,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 18.687610362280516
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 7.6080000000000005
+        },
+        "seconds": 7.6080000000000005,
+        "forward_mm": 438,
+        "max_lateral_mm": 247,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.19,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 18.687610362280516
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 7.648000000000001
+        },
+        "seconds": 7.648000000000001,
+        "forward_mm": 435,
+        "max_lateral_mm": 235,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.77,
+        "placement": {
+          "pad_gap_mm": [
+            -8.631858866459803,
+            -8.631858866459876,
+            -8.631858866459803,
+            -8.631858866459876
+          ],
+          "settled_tilt_deg": 19.95389132013457
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19001,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 18
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 6.428
+        },
+        "seconds": 6.428,
+        "forward_mm": 395,
+        "max_lateral_mm": 242,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 27.6,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 18.687469679919108
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 7.0680000000000005
+        },
+        "seconds": 7.0680000000000005,
+        "forward_mm": 411,
+        "max_lateral_mm": 215,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 20.57,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 18.687469679919108
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 8.428
+        },
+        "seconds": 8.428,
+        "forward_mm": 464,
+        "max_lateral_mm": 228,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.6,
+        "placement": {
+          "pad_gap_mm": [
+            -8.631858866459876,
+            -8.631858866459803,
+            -8.631858866459876,
+            -8.631858866459803
+          ],
+          "settled_tilt_deg": 19.950030635473386
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19001,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 25
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2125,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": 22.26,
+        "peak_saturation_pct": 18.23
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2115,
+        "max_lateral_mm": 46,
+        "sill_cleared_s": 22.3,
+        "peak_saturation_pct": 16.99
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19001,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 24
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2331,
+        "max_lateral_mm": 49,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 21.85
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2282,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.64
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19037,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -20
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 1.488,
+          "error_deg": 45.732948303222656
+        },
+        "seconds": 1.488,
+        "forward_mm": 131,
+        "max_lateral_mm": 59,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 58.33,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236
+          ],
+          "settled_tilt_deg": 20.897767775251754
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 4.5680000000000005
+        },
+        "seconds": 4.5680000000000005,
+        "forward_mm": 292,
+        "max_lateral_mm": 204,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 27.93,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236
+          ],
+          "settled_tilt_deg": 20.897767775251754
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "падение",
+          "продвижение менее 600 мм",
+          "опора на поверхности косогора не подтверждена"
+        ],
+        "cutout": null,
+        "seconds": 0.002,
+        "forward_mm": 0,
+        "max_lateral_mm": 1,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 100,
+        "placement": {
+          "pad_gap_mm": [
+            -10.868211593162949,
+            -10.86821159316293,
+            -10.868211593162949,
+            -10.86821159316293
+          ],
+          "settled_tilt_deg": 57.5429215429766
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19037,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 20
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 2.128,
+          "error_deg": 23.086532592773438
+        },
+        "seconds": 2.128,
+        "forward_mm": 104,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 70.96,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 20.89796142306784
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 2.548,
+          "error_deg": 41.79075622558594
+        },
+        "seconds": 2.548,
+        "forward_mm": 175,
+        "max_lateral_mm": 90,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 32.42,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 20.89796142306784
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "падение",
+          "продвижение менее 600 мм",
+          "опора на поверхности косогора не подтверждена"
+        ],
+        "cutout": null,
+        "seconds": 0.002,
+        "forward_mm": 0,
+        "max_lateral_mm": 1,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 100,
+        "placement": {
+          "pad_gap_mm": [
+            -10.86821159316293,
+            -10.868211593162949,
+            -10.86821159316293,
+            -10.868211593162949
+          ],
+          "settled_tilt_deg": 57.52943180975175
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19037,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 30
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1869,
+        "max_lateral_mm": 63,
+        "sill_cleared_s": 26.68,
+        "peak_saturation_pct": 26.37
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2080,
+        "max_lateral_mm": 44,
+        "sill_cleared_s": 23.900000000000002,
+        "peak_saturation_pct": 21.32
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19037,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 28
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 12.168000000000001,
+          "error_deg": 35.49592971801758
+        },
+        "seconds": 12.168000000000001,
+        "forward_mm": 575,
+        "max_lateral_mm": 41,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 33.27
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 22.928,
+          "error_deg": 43.50716781616211
+        },
+        "seconds": 22.928,
+        "forward_mm": 1239,
+        "max_lateral_mm": 37,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 30.08
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19069,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -18
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 7.308
+        },
+        "seconds": 7.308,
+        "forward_mm": 430,
+        "max_lateral_mm": 266,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.79,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 18.68824188244914
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 6.548
+        },
+        "seconds": 6.548,
+        "forward_mm": 351,
+        "max_lateral_mm": 268,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 19.64,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028
+          ],
+          "settled_tilt_deg": 18.68824188244914
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм",
+          "опора на поверхности косогора не подтверждена"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 7.5280000000000005
+        },
+        "seconds": 7.5280000000000005,
+        "forward_mm": 428,
+        "max_lateral_mm": 264,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 10.65,
+        "placement": {
+          "pad_gap_mm": [
+            -8.631858866459803,
+            -8.631858866459876,
+            -8.631858866459803,
+            -8.631858866459876
+          ],
+          "settled_tilt_deg": 18.66924857765858
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19069,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 18
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 6.508
+        },
+        "seconds": 6.508,
+        "forward_mm": 371,
+        "max_lateral_mm": 267,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 17.12,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 18.688076275367848
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 6.968
+        },
+        "seconds": 6.968,
+        "forward_mm": 418,
+        "max_lateral_mm": 238,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 12.34,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032028,
+            0.9999520868032722,
+            0.9999520868032028,
+            0.9999520868032722
+          ],
+          "settled_tilt_deg": 18.688076275367848
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 6.788
+        },
+        "seconds": 6.788,
+        "forward_mm": 397,
+        "max_lateral_mm": 256,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 10.75,
+        "placement": {
+          "pad_gap_mm": [
+            -8.631858866459876,
+            -8.631858866459803,
+            -8.631858866459876,
+            -8.631858866459803
+          ],
+          "settled_tilt_deg": 18.669423988076044
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19069,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 35
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1912,
+        "max_lateral_mm": 111,
+        "sill_cleared_s": 25.52,
+        "peak_saturation_pct": 13.73
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "боковой снос ≥ 230 мм",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 1147,
+        "max_lateral_mm": 332,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 11.43
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19069,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 32
+      },
+      "before": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2206,
+        "max_lateral_mm": 89,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.99
+      },
+      "current": {
+        "passed": true,
+        "issues": [],
+        "cutout": null,
+        "seconds": 36,
+        "forward_mm": 2215,
+        "max_lateral_mm": 99,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 15.56
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19087,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": -20
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 1.488,
+          "error_deg": 23.15489959716797
+        },
+        "seconds": 1.488,
+        "forward_mm": 70,
+        "max_lateral_mm": 28,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 46.51,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236
+          ],
+          "settled_tilt_deg": 21.041987216533457
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 4.228
+        },
+        "seconds": 4.228,
+        "forward_mm": 251,
+        "max_lateral_mm": 239,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.84,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236
+          ],
+          "settled_tilt_deg": 21.041987216533457
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "продвижение менее 600 мм",
+          "опора на поверхности косогора не подтверждена"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 0.008
+        },
+        "seconds": 0.008,
+        "forward_mm": 0,
+        "max_lateral_mm": 4,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 100,
+        "placement": {
+          "pad_gap_mm": [
+            -10.868211593162949,
+            -10.86821159316293,
+            -10.868211593162949,
+            -10.86821159316293
+          ],
+          "settled_tilt_deg": 50.60658624482355
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19087,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "incline",
+        "bankStart": "surface",
+        "height": 20
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 3.3080000000000003
+        },
+        "seconds": 3.3080000000000003,
+        "forward_mm": 244,
+        "max_lateral_mm": 211,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 29.81,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 21.04209012179469
+        }
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "боковой снос ≥ 230 мм",
+          "продвижение менее 600 мм"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 5.368
+        },
+        "seconds": 5.368,
+        "forward_mm": 316,
+        "max_lateral_mm": 287,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 25.86,
+        "placement": {
+          "pad_gap_mm": [
+            0.9999520868032236,
+            0.9999520868032132,
+            0.9999520868032236,
+            0.9999520868032132
+          ],
+          "settled_tilt_deg": 21.04209012179469
+        }
+      },
+      "legacy_start": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по IMU",
+          "продвижение менее 600 мм",
+          "опора на поверхности косогора не подтверждена"
+        ],
+        "cutout": {
+          "reason": "imu",
+          "time_s": 0.008
+        },
+        "seconds": 0.008,
+        "forward_mm": 0,
+        "max_lateral_mm": 4,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 100,
+        "placement": {
+          "pad_gap_mm": [
+            -10.86821159316293,
+            -10.868211593162949,
+            -10.86821159316293,
+            -10.868211593162949
+          ],
+          "settled_tilt_deg": 50.59598194958345
+        }
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19087,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "home",
+        "height": 40
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 29.128,
+          "error_deg": 28.309139251708984
+        },
+        "seconds": 29.128,
+        "forward_mm": 1285,
+        "max_lateral_mm": 175,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.31
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша",
+          "проход порога четырьмя лапами не подтверждён"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 2,
+          "time_s": 32.528,
+          "error_deg": 43.88092803955078
+        },
+        "seconds": 32.528,
+        "forward_mm": 1278,
+        "max_lateral_mm": 218,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 16.08
+      }
+    },
+    {
+      "series": "extended",
+      "config": {
+        "seed": 19087,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12,
+        "scanMs": 5,
+        "mode": "yard",
+        "height": 36
+      },
+      "before": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 22.468,
+          "error_deg": 43.081600189208984
+        },
+        "seconds": 22.468,
+        "forward_mm": 1227,
+        "max_lateral_mm": 52,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 18.01
+      },
+      "current": {
+        "passed": false,
+        "issues": [
+          "отключение приводов по ошибке сустава",
+          "задние или передние стопы до финиша"
+        ],
+        "cutout": {
+          "reason": "tracking",
+          "joint": 5,
+          "time_s": 18.128,
+          "error_deg": 51.45288848876953
+        },
+        "seconds": 18.128,
+        "forward_mm": 903,
+        "max_lateral_mm": 116,
+        "sill_cleared_s": null,
+        "peak_saturation_pct": 24.74
+      }
+    }
+  ]
+}

@@ -1,0 +1,3658 @@
+{
+  "engine": "4.0.1",
+  "hashes": {
+    "policy": "0e6d0ac8b6e52b525145a4be24bc6c88c6b1744789fad9de3c81daa4159a0773",
+    "run": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "world": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "geometry": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "inertia": "74b7c68e1962bd35d67d1caa0d518d98a5ad577f89693d0baeb368682c0dcd76"
+  },
+  "original_count": 34,
+  "group_joint_samples": 1440,
+  "checked_joint_samples": 1200,
+  "different_from_release_samples": 776,
+  "deadline": {
+    "reason": "deadline_before_target",
+    "time_s": 0.02
+  },
+  "pairs": [
+    {
+      "config": {
+        "mode": "home",
+        "seed": 907,
+        "varied": true,
+        "height": 20
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2222,
+          "max_lateral_mm": 59,
+          "sill_cleared_s": 22.02,
+          "peak_saturation_pct": 15.11
+        },
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1532,
+          "max_lateral_mm": 459,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.92
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2161,
+          "max_lateral_mm": 81,
+          "sill_cleared_s": 22.84,
+          "peak_saturation_pct": 17.96
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2123,
+          "max_lateral_mm": 79,
+          "sill_cleared_s": 23.16,
+          "peak_saturation_pct": 18.25
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2123,
+          "max_lateral_mm": 79,
+          "sill_cleared_s": 23.16,
+          "peak_saturation_pct": 18.25
+        },
+        "5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1527,
+          "max_lateral_mm": 455,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.01
+        },
+        "5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1532,
+          "max_lateral_mm": 467,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.55
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "seed": 12,
+        "height": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1200,
+          "max_lateral_mm": 43,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.59
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1189,
+          "max_lateral_mm": 109,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 26.93
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1176,
+          "max_lateral_mm": 137,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 27.17
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1193,
+          "max_lateral_mm": 85,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 24.02
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1203,
+          "max_lateral_mm": 91,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 24.03
+        },
+        "5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1182,
+          "max_lateral_mm": 104,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 27.03
+        },
+        "5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1187,
+          "max_lateral_mm": 105,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 26.37
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 9001,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2144,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": 22.86,
+          "peak_saturation_pct": 13.21
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2117,
+          "max_lateral_mm": 49,
+          "sill_cleared_s": 23.16,
+          "peak_saturation_pct": 15.99
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2000,
+          "max_lateral_mm": 57,
+          "sill_cleared_s": 24.88,
+          "peak_saturation_pct": 15.5
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 855,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.84
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 855,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.84
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 9001,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2263,
+          "max_lateral_mm": 29,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.12
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2076,
+          "max_lateral_mm": 50,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.94
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2345,
+          "max_lateral_mm": 34,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.77
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2146,
+          "max_lateral_mm": 57,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.5
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2146,
+          "max_lateral_mm": 57,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.5
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 9001,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1199,
+          "max_lateral_mm": 35,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.54
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1150,
+          "max_lateral_mm": 66,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.83
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1192,
+          "max_lateral_mm": 71,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1170,
+          "max_lateral_mm": 67,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.77
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1165,
+          "max_lateral_mm": 57,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.26
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 9001,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1193,
+          "max_lateral_mm": 41,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.6
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1152,
+          "max_lateral_mm": 59,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.84
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1203,
+          "max_lateral_mm": 60,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.99
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1167,
+          "max_lateral_mm": 61,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.99
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1174,
+          "max_lateral_mm": 54,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.26
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 9043,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2122,
+          "max_lateral_mm": 52,
+          "sill_cleared_s": 24.36,
+          "peak_saturation_pct": 15.61
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1971,
+          "max_lateral_mm": 77,
+          "sill_cleared_s": 26.04,
+          "peak_saturation_pct": 19.85
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2050,
+          "max_lateral_mm": 80,
+          "sill_cleared_s": 25.26,
+          "peak_saturation_pct": 18.19
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2072,
+          "max_lateral_mm": 73,
+          "sill_cleared_s": 24.84,
+          "peak_saturation_pct": 18.69
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2072,
+          "max_lateral_mm": 73,
+          "sill_cleared_s": 24.84,
+          "peak_saturation_pct": 18.69
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 9043,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2224,
+          "max_lateral_mm": 37,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.89
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2276,
+          "max_lateral_mm": 51,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.64
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2226,
+          "max_lateral_mm": 38,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.29
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2317,
+          "max_lateral_mm": 42,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.53
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2317,
+          "max_lateral_mm": 42,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.53
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 9043,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1184,
+          "max_lateral_mm": 40,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.42
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1146,
+          "max_lateral_mm": 74,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 28.73
+        },
+        "12": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 2.656,
+            "error_deg": 27.21906280517578
+          },
+          "seconds": 2.656,
+          "forward_mm": 132,
+          "max_lateral_mm": 40,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 44.05
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1175,
+          "max_lateral_mm": 64,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.56
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1177,
+          "max_lateral_mm": 59,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.18
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 9043,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1190,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.64
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1179,
+          "max_lateral_mm": 60,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.02
+        },
+        "12": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 3.236,
+            "error_deg": 27.246173858642578
+          },
+          "seconds": 3.236,
+          "forward_mm": 173,
+          "max_lateral_mm": 45,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 40.11
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1179,
+          "max_lateral_mm": 58,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 24.26
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1189,
+          "max_lateral_mm": 61,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 23.21
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 9103,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2141,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": 23.88,
+          "peak_saturation_pct": 17.28
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2109,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": 23.96,
+          "peak_saturation_pct": 24.79
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1957,
+          "max_lateral_mm": 82,
+          "sill_cleared_s": 26.46,
+          "peak_saturation_pct": 20.78
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2102,
+          "max_lateral_mm": 52,
+          "sill_cleared_s": 24.04,
+          "peak_saturation_pct": 23.82
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2102,
+          "max_lateral_mm": 52,
+          "sill_cleared_s": 24.04,
+          "peak_saturation_pct": 23.82
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 9103,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2265,
+          "max_lateral_mm": 30,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.82
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2105,
+          "max_lateral_mm": 45,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 28.96
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2131,
+          "max_lateral_mm": 42,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.72
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2258,
+          "max_lateral_mm": 45,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.04
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2258,
+          "max_lateral_mm": 45,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.04
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 9103,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1154,
+          "max_lateral_mm": 76,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 29.59
+        },
+        "5": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 1.488,
+            "error_deg": 30.85421371459961
+          },
+          "seconds": 1.488,
+          "forward_mm": 85,
+          "max_lateral_mm": 21,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 42.61
+        },
+        "12": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 1.476,
+            "error_deg": 39.94266128540039
+          },
+          "seconds": 1.476,
+          "forward_mm": 98,
+          "max_lateral_mm": 23,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 50.27
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 1.486,
+            "error_deg": 27.41991424560547
+          },
+          "seconds": 1.486,
+          "forward_mm": 77,
+          "max_lateral_mm": 21,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 43.47
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 1.486,
+            "error_deg": 27.41991424560547
+          },
+          "seconds": 1.486,
+          "forward_mm": 77,
+          "max_lateral_mm": 21,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 43.47
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 9103,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1193,
+          "max_lateral_mm": 95,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 26.58
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1123,
+          "max_lateral_mm": 212,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 34.18
+        },
+        "12": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "продвижение менее 600 мм"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 2.076,
+            "error_deg": 30.28646469116211
+          },
+          "seconds": 2.076,
+          "forward_mm": 114,
+          "max_lateral_mm": 32,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 48.94
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1163,
+          "max_lateral_mm": 123,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 30.33
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1162,
+          "max_lateral_mm": 139,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 31.39
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 9151,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2219,
+          "max_lateral_mm": 60,
+          "sill_cleared_s": 21.78,
+          "peak_saturation_pct": 11.27
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2048,
+          "max_lateral_mm": 45,
+          "sill_cleared_s": 23.06,
+          "peak_saturation_pct": 14.53
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2009,
+          "max_lateral_mm": 101,
+          "sill_cleared_s": 24.12,
+          "peak_saturation_pct": 13.69
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2083,
+          "max_lateral_mm": 48,
+          "sill_cleared_s": 22.98,
+          "peak_saturation_pct": 13.38
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2083,
+          "max_lateral_mm": 48,
+          "sill_cleared_s": 22.98,
+          "peak_saturation_pct": 13.38
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 9151,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2262,
+          "max_lateral_mm": 44,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 10.88
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2197,
+          "max_lateral_mm": 43,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.92
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2385,
+          "max_lateral_mm": 29,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 9.21
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2257,
+          "max_lateral_mm": 86,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.69
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2257,
+          "max_lateral_mm": 86,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.69
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 9151,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1159,
+          "max_lateral_mm": 112,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.41
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1089,
+          "max_lateral_mm": 195,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.41
+        },
+        "12": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1094,
+          "max_lateral_mm": 234,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.72
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1128,
+          "max_lateral_mm": 132,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.76
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1140,
+          "max_lateral_mm": 124,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.7
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 9151,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1164,
+          "max_lateral_mm": 131,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.19
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1075,
+          "max_lateral_mm": 228,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.72
+        },
+        "12": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1055,
+          "max_lateral_mm": 230,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 11.34
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1105,
+          "max_lateral_mm": 144,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.04
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1121,
+          "max_lateral_mm": 147,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.29
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 9209,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2168,
+          "max_lateral_mm": 70,
+          "sill_cleared_s": 23.2,
+          "peak_saturation_pct": 10.79
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2030,
+          "max_lateral_mm": 49,
+          "sill_cleared_s": 24.84,
+          "peak_saturation_pct": 15.75
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2074,
+          "max_lateral_mm": 78,
+          "sill_cleared_s": 24.46,
+          "peak_saturation_pct": 15.04
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2021,
+          "max_lateral_mm": 120,
+          "sill_cleared_s": 24.92,
+          "peak_saturation_pct": 16.36
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2021,
+          "max_lateral_mm": 120,
+          "sill_cleared_s": 24.92,
+          "peak_saturation_pct": 16.36
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 9209,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2427,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.3
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2288,
+          "max_lateral_mm": 63,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.67
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2433,
+          "max_lateral_mm": 33,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.88
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2362,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.38
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2362,
+          "max_lateral_mm": 39,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.38
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 9209,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1182,
+          "max_lateral_mm": 21,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.08
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1148,
+          "max_lateral_mm": 60,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.1
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1184,
+          "max_lateral_mm": 55,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.89
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1148,
+          "max_lateral_mm": 56,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.78
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1152,
+          "max_lateral_mm": 60,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.63
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 9209,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1181,
+          "max_lateral_mm": 28,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.14
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1147,
+          "max_lateral_mm": 62,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.34
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1190,
+          "max_lateral_mm": 55,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.06
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1147,
+          "max_lateral_mm": 58,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.07
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1144,
+          "max_lateral_mm": 57,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.96
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 9241,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2215,
+          "max_lateral_mm": 71,
+          "sill_cleared_s": 22.48,
+          "peak_saturation_pct": 14.7
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2079,
+          "max_lateral_mm": 51,
+          "sill_cleared_s": 23.900000000000002,
+          "peak_saturation_pct": 17.97
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2151,
+          "max_lateral_mm": 73,
+          "sill_cleared_s": 23.2,
+          "peak_saturation_pct": 16.33
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2109,
+          "max_lateral_mm": 69,
+          "sill_cleared_s": 23.3,
+          "peak_saturation_pct": 17.34
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2109,
+          "max_lateral_mm": 69,
+          "sill_cleared_s": 23.3,
+          "peak_saturation_pct": 17.34
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 9241,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2356,
+          "max_lateral_mm": 34,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.28
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2271,
+          "max_lateral_mm": 52,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.3
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2360,
+          "max_lateral_mm": 40,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.8
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2333,
+          "max_lateral_mm": 47,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.63
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2333,
+          "max_lateral_mm": 47,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.63
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 9241,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1173,
+          "max_lateral_mm": 24,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.12
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1160,
+          "max_lateral_mm": 62,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 24.26
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1198,
+          "max_lateral_mm": 54,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.81
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1155,
+          "max_lateral_mm": 59,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.83
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1157,
+          "max_lateral_mm": 65,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.5
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 9241,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1174,
+          "max_lateral_mm": 23,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.09
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1156,
+          "max_lateral_mm": 59,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 23.2
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1193,
+          "max_lateral_mm": 56,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.08
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1160,
+          "max_lateral_mm": 55,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.52
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1157,
+          "max_lateral_mm": 63,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.63
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 9283,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2218,
+          "max_lateral_mm": 52,
+          "sill_cleared_s": 22.8,
+          "peak_saturation_pct": 10.56
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2055,
+          "max_lateral_mm": 45,
+          "sill_cleared_s": 24.080000000000002,
+          "peak_saturation_pct": 13.96
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2200,
+          "max_lateral_mm": 57,
+          "sill_cleared_s": 23.44,
+          "peak_saturation_pct": 10.89
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2082,
+          "max_lateral_mm": 61,
+          "sill_cleared_s": 23.98,
+          "peak_saturation_pct": 12.05
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2082,
+          "max_lateral_mm": 61,
+          "sill_cleared_s": 23.98,
+          "peak_saturation_pct": 12.05
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 9283,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2286,
+          "max_lateral_mm": 36,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 9.59
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2151,
+          "max_lateral_mm": 50,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.93
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2391,
+          "max_lateral_mm": 34,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 8.84
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2182,
+          "max_lateral_mm": 35,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.28
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2182,
+          "max_lateral_mm": 35,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.28
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 9283,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1191,
+          "max_lateral_mm": 50,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.43
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1063,
+          "max_lateral_mm": 100,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.14
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1142,
+          "max_lateral_mm": 69,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.87
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1103,
+          "max_lateral_mm": 65,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.13
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1117,
+          "max_lateral_mm": 69,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.1
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 9283,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1184,
+          "max_lateral_mm": 50,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.21
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1077,
+          "max_lateral_mm": 97,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.69
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1158,
+          "max_lateral_mm": 59,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.33
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1117,
+          "max_lateral_mm": 68,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.57
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1110,
+          "max_lateral_mm": 72,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.78
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 9323,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2182,
+          "max_lateral_mm": 47,
+          "sill_cleared_s": 23.54,
+          "peak_saturation_pct": 10.87
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2011,
+          "max_lateral_mm": 81,
+          "sill_cleared_s": 25.42,
+          "peak_saturation_pct": 15.64
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2149,
+          "max_lateral_mm": 63,
+          "sill_cleared_s": 23.94,
+          "peak_saturation_pct": 12.74
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2132,
+          "max_lateral_mm": 53,
+          "sill_cleared_s": 23.98,
+          "peak_saturation_pct": 14.49
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2132,
+          "max_lateral_mm": 53,
+          "sill_cleared_s": 23.98,
+          "peak_saturation_pct": 14.49
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 9323,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2343,
+          "max_lateral_mm": 45,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.12
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2252,
+          "max_lateral_mm": 54,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.19
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2414,
+          "max_lateral_mm": 29,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 11.13
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2350,
+          "max_lateral_mm": 42,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.29
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2350,
+          "max_lateral_mm": 42,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.29
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 9323,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1115,
+          "max_lateral_mm": 153,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.99
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1105,
+          "max_lateral_mm": 169,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.16
+        },
+        "12": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1070,
+          "max_lateral_mm": 222,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.1
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1114,
+          "max_lateral_mm": 143,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.7
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1112,
+          "max_lateral_mm": 128,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.01
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 9323,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "0": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1110,
+          "max_lateral_mm": 132,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.63
+        },
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1105,
+          "max_lateral_mm": 184,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.71
+        },
+        "12": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1069,
+          "max_lateral_mm": 237,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.01
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1105,
+          "max_lateral_mm": 155,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.58
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1100,
+          "max_lateral_mm": 135,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.2
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 10007,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1957,
+          "max_lateral_mm": 56,
+          "sill_cleared_s": 24.44,
+          "peak_saturation_pct": 18.42
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1967,
+          "max_lateral_mm": 56,
+          "sill_cleared_s": 24.38,
+          "peak_saturation_pct": 16.94
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1967,
+          "max_lateral_mm": 56,
+          "sill_cleared_s": 24.38,
+          "peak_saturation_pct": 16.94
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 10007,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2098,
+          "max_lateral_mm": 68,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.83
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2140,
+          "max_lateral_mm": 65,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.77
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2140,
+          "max_lateral_mm": 65,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.77
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 10007,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1291,
+          "max_lateral_mm": 278,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.99
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1293,
+          "max_lateral_mm": 271,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.9
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1283,
+          "max_lateral_mm": 273,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.91
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 10007,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1294,
+          "max_lateral_mm": 272,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.7
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1298,
+          "max_lateral_mm": 270,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.64
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1284,
+          "max_lateral_mm": 272,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.43
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 10061,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2061,
+          "max_lateral_mm": 36,
+          "sill_cleared_s": 23.72,
+          "peak_saturation_pct": 15.96
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2126,
+          "max_lateral_mm": 53,
+          "sill_cleared_s": 23.44,
+          "peak_saturation_pct": 15.86
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2126,
+          "max_lateral_mm": 53,
+          "sill_cleared_s": 23.44,
+          "peak_saturation_pct": 15.86
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 10061,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2212,
+          "max_lateral_mm": 36,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.47
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2249,
+          "max_lateral_mm": 36,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.79
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2249,
+          "max_lateral_mm": 36,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.79
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 10061,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1258,
+          "max_lateral_mm": 88,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.63
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1267,
+          "max_lateral_mm": 79,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.39
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1274,
+          "max_lateral_mm": 82,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.53
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 10061,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1254,
+          "max_lateral_mm": 89,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.29
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1267,
+          "max_lateral_mm": 76,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.91
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1263,
+          "max_lateral_mm": 80,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.76
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 10111,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2071,
+          "max_lateral_mm": 40,
+          "sill_cleared_s": 24.3,
+          "peak_saturation_pct": 13.06
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2131,
+          "max_lateral_mm": 62,
+          "sill_cleared_s": 23.46,
+          "peak_saturation_pct": 12.47
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2131,
+          "max_lateral_mm": 62,
+          "sill_cleared_s": 23.46,
+          "peak_saturation_pct": 12.47
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 10111,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2095,
+          "max_lateral_mm": 41,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.04
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2084,
+          "max_lateral_mm": 71,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.21
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2084,
+          "max_lateral_mm": 71,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.21
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 10111,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1241,
+          "max_lateral_mm": 284,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.11
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1274,
+          "max_lateral_mm": 284,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.84
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1268,
+          "max_lateral_mm": 283,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.33
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 10111,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 11.7
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1247,
+          "max_lateral_mm": 286,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 14.69
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1286,
+          "max_lateral_mm": 279,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 13.17
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1292,
+          "max_lateral_mm": 266,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 12.12
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 10159,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 1988,
+          "max_lateral_mm": 68,
+          "sill_cleared_s": 24.6,
+          "peak_saturation_pct": 26.52
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2126,
+          "max_lateral_mm": 51,
+          "sill_cleared_s": 23.1,
+          "peak_saturation_pct": 22.71
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2126,
+          "max_lateral_mm": 51,
+          "sill_cleared_s": 23.1,
+          "peak_saturation_pct": 22.71
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 10159,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 11.488,
+            "error_deg": 31.7449951171875
+          },
+          "seconds": 11.488,
+          "forward_mm": 620,
+          "max_lateral_mm": 40,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 30.64
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2193,
+          "max_lateral_mm": 44,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.97
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2193,
+          "max_lateral_mm": 44,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 25.97
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 10159,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1282,
+          "max_lateral_mm": 106,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 27.29
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1273,
+          "max_lateral_mm": 97,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 26.89
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1286,
+          "max_lateral_mm": 102,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 26.69
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 10159,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1271,
+          "max_lateral_mm": 112,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 27.26
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1293,
+          "max_lateral_mm": 118,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 26.4
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1282,
+          "max_lateral_mm": 110,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 26.58
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 22,
+        "seed": 10211,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2077,
+          "max_lateral_mm": 83,
+          "sill_cleared_s": 24.28,
+          "peak_saturation_pct": 19.72
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2106,
+          "max_lateral_mm": 72,
+          "sill_cleared_s": 24.240000000000002,
+          "peak_saturation_pct": 17.66
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2106,
+          "max_lateral_mm": 72,
+          "sill_cleared_s": 24.240000000000002,
+          "peak_saturation_pct": 17.66
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 10211,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2266,
+          "max_lateral_mm": 42,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.26
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2243,
+          "max_lateral_mm": 49,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.62
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2243,
+          "max_lateral_mm": 49,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.62
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -15,
+        "seed": 10211,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1230,
+          "max_lateral_mm": 276,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.09
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1250,
+          "max_lateral_mm": 275,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.04
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1251,
+          "max_lateral_mm": 275,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.07
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 15,
+        "seed": 10211,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1235,
+          "max_lateral_mm": 274,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.14
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1253,
+          "max_lateral_mm": 275,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.86
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1273,
+          "max_lateral_mm": 273,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.99
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 15,
+        "seed": 10267,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2128,
+          "max_lateral_mm": 77,
+          "sill_cleared_s": 22.52,
+          "peak_saturation_pct": 15.73
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2204,
+          "max_lateral_mm": 73,
+          "sill_cleared_s": 21.66,
+          "peak_saturation_pct": 14.73
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2204,
+          "max_lateral_mm": 73,
+          "sill_cleared_s": 21.66,
+          "peak_saturation_pct": 14.73
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 10,
+        "seed": 10267,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2261,
+          "max_lateral_mm": 73,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.63
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2286,
+          "max_lateral_mm": 76,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.45
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2286,
+          "max_lateral_mm": 76,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.45
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -8,
+        "seed": 10267,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1207,
+          "max_lateral_mm": 82,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 22.06
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1209,
+          "max_lateral_mm": 66,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.87
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1211,
+          "max_lateral_mm": 67,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.76
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 8,
+        "seed": 10267,
+        "varied": true,
+        "mass": 1.15,
+        "voltage": 10.5
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1204,
+          "max_lateral_mm": 89,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.03
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1216,
+          "max_lateral_mm": 73,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.62
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1206,
+          "max_lateral_mm": 69,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.58
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 10301,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2136,
+          "max_lateral_mm": 36,
+          "sill_cleared_s": 22.32,
+          "peak_saturation_pct": 16.21
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2135,
+          "max_lateral_mm": 48,
+          "sill_cleared_s": 22.22,
+          "peak_saturation_pct": 16.57
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2135,
+          "max_lateral_mm": 48,
+          "sill_cleared_s": 22.22,
+          "peak_saturation_pct": 16.57
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 10301,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2394,
+          "max_lateral_mm": 53,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.87
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2436,
+          "max_lateral_mm": 65,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.5
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2436,
+          "max_lateral_mm": 65,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 21.5
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -12,
+        "seed": 10301,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1254,
+          "max_lateral_mm": 244,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.16
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1255,
+          "max_lateral_mm": 221,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.81
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1259,
+          "max_lateral_mm": 244,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.21
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 10301,
+        "varied": true,
+        "mass": 1.45,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1241,
+          "max_lateral_mm": 246,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 19.08
+        },
+        "2.5/reply": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1255,
+          "max_lateral_mm": 250,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.39
+        },
+        "2.5/request": {
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм"
+          ],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1252,
+          "max_lateral_mm": 246,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.19
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 18,
+        "seed": 10357,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2099,
+          "max_lateral_mm": 58,
+          "sill_cleared_s": 24.2,
+          "peak_saturation_pct": 14.7
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2086,
+          "max_lateral_mm": 70,
+          "sill_cleared_s": 24.900000000000002,
+          "peak_saturation_pct": 14.46
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2086,
+          "max_lateral_mm": 70,
+          "sill_cleared_s": 24.900000000000002,
+          "peak_saturation_pct": 14.46
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 14,
+        "seed": 10357,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2229,
+          "max_lateral_mm": 37,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 16.99
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2275,
+          "max_lateral_mm": 38,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.28
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 36,
+          "forward_mm": 2275,
+          "max_lateral_mm": 38,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 15.28
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": -10,
+        "seed": 10357,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1236,
+          "max_lateral_mm": 115,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 20.11
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1251,
+          "max_lateral_mm": 111,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.19
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1250,
+          "max_lateral_mm": 107,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.39
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 10,
+        "seed": 10357,
+        "varied": true,
+        "mass": 1.33,
+        "voltage": 12
+      },
+      "profiles": {
+        "5": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1244,
+          "max_lateral_mm": 149,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 18.89
+        },
+        "2.5/reply": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1259,
+          "max_lateral_mm": 112,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.76
+        },
+        "2.5/request": {
+          "passed": true,
+          "issues": [],
+          "cutout": null,
+          "seconds": 18,
+          "forward_mm": 1264,
+          "max_lateral_mm": 112,
+          "sill_cleared_s": null,
+          "peak_saturation_pct": 17.97
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "legs": {
+    "fl": {
+      "pivot_error_mm": 0.0,
+      "carrier_max_error_mm": 5.063232874867092e-06,
+      "screws_max_error_mm": 4.113530080152758e-06,
+      "knee wire_max_error_mm": 4.394404123549387e-06,
+      "plugs_max_error_mm": 3.991739903398581e-06,
+      "jumper tie_max_error_mm": 2.371900666980011e-06
+    },
+    "fr": {
+      "pivot_error_mm": 0.0,
+      "carrier_max_error_mm": 5.0632321735782395e-06,
+      "screws_max_error_mm": 4.1135309521687935e-06,
+      "knee wire_max_error_mm": 4.394405185457239e-06,
+      "plugs_max_error_mm": 3.991741197272842e-06,
+      "jumper tie_max_error_mm": 2.371900066120675e-06
+    },
+    "rl": {
+      "pivot_error_mm": 0.0,
+      "carrier_max_error_mm": 5.063229869897449e-06,
+      "screws_max_error_mm": 4.113529673171015e-06,
+      "knee wire_max_error_mm": 4.394404201020887e-06,
+      "plugs_max_error_mm": 3.991740906688436e-06,
+      "jumper tie_max_error_mm": 2.3718982618227515e-06
+    },
+    "rr": {
+      "pivot_error_mm": 2.7755575615628914e-14,
+      "carrier_max_error_mm": 5.06323372765022e-06,
+      "screws_max_error_mm": 4.113530700142463e-06,
+      "knee wire_max_error_mm": 4.394404653536449e-06,
+      "plugs_max_error_mm": 3.9917401676968506e-06,
+      "jumper tie_max_error_mm": 2.3719012996963134e-06
+    }
+  },
+  "sha256": {
+    "mechanics/assembly.glb": "b88208e2114865d2804b81c69c78b18dae9d46cac2229f750e0b3d4cd2882e10",
+    "mechanics/Waveshare_12DOF.step": "eda1d43b07b3b9145cc888016333612a23676424bd7721ac431611d64e6bddcb",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "mechanics/print/ST3215_Thigh_Left.stl": "131dacfc2b286a4ff99be81dfa8e980228bb53a797126e5f7935813e13d8a859",
+    "mechanics/print/ST3215_Thigh_Right.stl": "36825005726f76317896bf26d03ee38f21a3491cfaabafe20c5bd350defb7673"
+  }
+}

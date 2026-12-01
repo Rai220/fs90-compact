@@ -1,0 +1,2535 @@
+{
+  "physical_trials": 0,
+  "engine": "4.0.1",
+  "hashes": {
+    "grip-trials.mjs": "76be9b8e10b76a8b4e15f3196760b7654488c4dc9fd62ef0078cddf7b236077a",
+    "src/run.mjs": "e60e1767d8bd06533cb1522d14d42b4c8d6d5ec7a21d0ab4e6538e883898ca83",
+    "src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "src/grip.mjs": "8725ce5f622d4d6306c9cb1b300be010bef18f8aab0308b6e97519bb3ee4f26e",
+    "src/grip-panel.mjs": "83103f56af6880df9285ec8892c35953423d3fc15a91f086a53d543f7f7068be",
+    "src/app.mjs": "6ba246ac12c8fb7dfb236292a4e83a0137be7a47fa1af1e1e7da35ad7eb0e321",
+    "src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
+    "bank-stop.wasm": "f7ded04b73c8e56d8363fe6745b93bd5eef83c7a84ccd172f8e9c62142d5c80b",
+    "src/shoulder-inertia.json": "52f3ac3d136d436ef26fd675f2c6a8f1a630856ac11a7b3628277dd315a5b57c",
+    "src/shoulder-hulls.json": "fb141f4440c1bb7272ac2c611a1a2f435f627113dba2a013f13b6af71b56cd38",
+    "src/inertia.json": "74b7c68e1962bd35d67d1caa0d518d98a5ad577f89693d0baeb368682c0dcd76",
+    "src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce"
+  },
+  "pulls": [
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 0,
+      "mu": 0.2,
+      "mean_draw_N": 2.5898176709344125,
+      "mean_speed_m_s": 0.030001404847955132,
+      "effective_mu": 0.19999827564130698
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 45,
+      "mu": 0.2,
+      "mean_draw_N": 1.8313020565825529,
+      "mean_speed_m_s": 0.03000351422309555,
+      "effective_mu": 0.14142202271820287
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 90,
+      "mu": 0.2,
+      "mean_draw_N": 2.5898176709344125,
+      "mean_speed_m_s": 0.03000140484795518,
+      "effective_mu": 0.19999827564130698
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 0,
+      "mu": 0.65,
+      "mean_draw_N": 8.416948494619964,
+      "mean_speed_m_s": 0.03000050358790007,
+      "effective_mu": 0.6499975670018197
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 45,
+      "mu": 0.65,
+      "mean_draw_N": 5.951703728673211,
+      "mean_speed_m_s": 0.029999995921375113,
+      "effective_mu": 0.45961941499654113
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 90,
+      "mu": 0.65,
+      "mean_draw_N": 8.416948494619964,
+      "mean_speed_m_s": 0.030000503587900004,
+      "effective_mu": 0.6499975670018197
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 0,
+      "mu": 0.2,
+      "mean_draw_N": 5.179691189046238,
+      "mean_speed_m_s": 0.03000296872010361,
+      "effective_mu": 0.20000043203619675
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 45,
+      "mu": 0.2,
+      "mean_draw_N": 3.662565982890783,
+      "mean_speed_m_s": 0.030005104475403988,
+      "effective_mu": 0.14142055041588603
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 90,
+      "mu": 0.2,
+      "mean_draw_N": 5.1796911890462365,
+      "mean_speed_m_s": 0.030002968720103603,
+      "effective_mu": 0.2000004320361967
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 0,
+      "mu": 0.65,
+      "mean_draw_N": 16.832359287083044,
+      "mean_speed_m_s": 0.02997690502595649,
+      "effective_mu": 0.6499381925942546
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 45,
+      "mu": 0.65,
+      "mean_draw_N": 11.903323203339932,
+      "mean_speed_m_s": 0.02999760853047959,
+      "effective_mu": 0.45961616174512443
+    },
+    {
+      "cone": "pyramidal",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 90,
+      "mu": 0.65,
+      "mean_draw_N": 16.832359287083047,
+      "mean_speed_m_s": 0.029976905025956527,
+      "effective_mu": 0.6499381925942547
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 0,
+      "mu": 0.2,
+      "mean_draw_N": 2.589684417825928,
+      "mean_speed_m_s": 0.03000466839370744,
+      "effective_mu": 0.19998798519027647
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 45,
+      "mu": 0.2,
+      "mean_draw_N": 2.589542857414512,
+      "mean_speed_m_s": 0.030000194959969625,
+      "effective_mu": 0.19997705320904086
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 90,
+      "mu": 0.2,
+      "mean_draw_N": 2.589684417825927,
+      "mean_speed_m_s": 0.03000466839370741,
+      "effective_mu": 0.19998798519027636
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 0,
+      "mu": 0.65,
+      "mean_draw_N": 8.41735982195735,
+      "mean_speed_m_s": 0.02998155218804748,
+      "effective_mu": 0.6500293316928728
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 45,
+      "mu": 0.65,
+      "mean_draw_N": 8.416012175472236,
+      "mean_speed_m_s": 0.030004396861082215,
+      "effective_mu": 0.6499252598980814
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.33,
+      "angle_deg": 90,
+      "mu": 0.65,
+      "mean_draw_N": 8.41735982195735,
+      "mean_speed_m_s": 0.02998155218804751,
+      "effective_mu": 0.6500293316928728
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 0,
+      "mu": 0.2,
+      "mean_draw_N": 5.179535590302517,
+      "mean_speed_m_s": 0.029999121275693444,
+      "effective_mu": 0.19999442399154063
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 45,
+      "mu": 0.2,
+      "mean_draw_N": 5.179996567196655,
+      "mean_speed_m_s": 0.03000342726837562,
+      "effective_mu": 0.20001222342680067
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 90,
+      "mu": 0.2,
+      "mean_draw_N": 5.179535590302517,
+      "mean_speed_m_s": 0.029999121275693465,
+      "effective_mu": 0.19999442399154063
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 0,
+      "mu": 0.65,
+      "mean_draw_N": 16.83237456453927,
+      "mean_speed_m_s": 0.03001733049721556,
+      "effective_mu": 0.6499387824938709
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 45,
+      "mu": 0.65,
+      "mean_draw_N": 16.833862865504717,
+      "mean_speed_m_s": 0.030013034688036663,
+      "effective_mu": 0.6499962494016895
+    },
+    {
+      "cone": "elliptic",
+      "load_per_pad_kg": 0.66,
+      "angle_deg": 90,
+      "mu": 0.65,
+      "mean_draw_N": 16.832374564539272,
+      "mean_speed_m_s": 0.030017330497215566,
+      "effective_mu": 0.649938782493871
+    }
+  ],
+  "cases": [
+    {
+      "config": {
+        "mode": "flat",
+        "height": 0,
+        "seed": 42,
+        "varied": false,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "tile",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 1195,
+          "max_lateral_mm": 23,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.881971756541798,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 0,
+          "course_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "observed": {
+            "tile": {
+              "contacts": 1233,
+              "min": 0.65,
+              "max": 0.65
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "matched": {
+          "forward_mm": 1195,
+          "max_lateral_mm": 23,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.881971756541798,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 4,
+          "course_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "observed": {
+            "tile": {
+              "contacts": 1233,
+              "min": 0.65,
+              "max": 0.65
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "measured": {
+          "forward_mm": 1961,
+          "max_lateral_mm": 18,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.334228804977887,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 4,
+          "course_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "observed": {
+            "tile": {
+              "contacts": 1339,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 1152,
+          "max_lateral_mm": 27,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.883910765447943,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 4,
+          "course_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "observed": {
+            "tile": {
+              "contacts": 1226,
+              "min": 0.65,
+              "max": 0.65
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 1579,
+          "max_lateral_mm": 28,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.877230657745464,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 4,
+          "course_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "observed": {
+            "tile": {
+              "contacts": 1325,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 42,
+        "varied": false,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "tile",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 2086,
+          "max_lateral_mm": 38,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.881971756541798,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 0,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1692,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 246,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 330,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 113,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 147,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 836
+          }
+        },
+        "matched": {
+          "forward_mm": 2086,
+          "max_lateral_mm": 38,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.881971756541798,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1692,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 246,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 330,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 113,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 147,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 836
+          }
+        },
+        "measured": {
+          "forward_mm": 0,
+          "max_lateral_mm": 0,
+          "passed": false,
+          "issues": [
+            "отключение приводов по IMU",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "start_accel_m_s2": 5.991362387787139,
+          "cutout": {
+            "reason": "imu",
+            "time_s": 0.008
+          },
+          "seconds": 0.008,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 2,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 1915,
+          "max_lateral_mm": 78,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.883910765447943,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1553,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 240,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 416,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 199,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 139,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 994
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 693,
+          "max_lateral_mm": 77,
+          "passed": false,
+          "issues": [
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "start_accel_m_s2": 9.877230657745464,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1302,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "rug": {
+              "contacts": 375,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 851,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 194,
+              "min": 0.68,
+              "max": 0.68
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 1420
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 101,
+        "varied": false,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "tile",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 1092,
+          "max_lateral_mm": 289,
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "start_accel_m_s2": 9.902528828432894,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 0,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1097,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 240,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 321,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 352,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 399,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 1312
+          }
+        },
+        "matched": {
+          "forward_mm": 1092,
+          "max_lateral_mm": 289,
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "start_accel_m_s2": 9.902528828432894,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1097,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 240,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 321,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 352,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 399,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 1312
+          }
+        },
+        "measured": {
+          "forward_mm": 0,
+          "max_lateral_mm": 0,
+          "passed": false,
+          "issues": [
+            "отключение приводов по IMU",
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "start_accel_m_s2": 5.995062858298459,
+          "cutout": {
+            "reason": "imu",
+            "time_s": 0.008
+          },
+          "seconds": 0.008,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 2,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 1753,
+          "max_lateral_mm": 86,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.90445091772602,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1445,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 243,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 463,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 241,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 158,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 1105
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 809,
+          "max_lateral_mm": 78,
+          "passed": false,
+          "issues": [
+            "задние или передние стопы до финиша",
+            "проход порога четырьмя лапами не подтверждён"
+          ],
+          "start_accel_m_s2": 9.897841039476383,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1191,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "rug": {
+              "contacts": 360,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 869,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 345,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 5,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 1579
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 31051,
+        "varied": true,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "rug",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          },
+          {
+            "material": "sill",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 2078,
+          "max_lateral_mm": 45,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.83976816765446,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 0,
+          "course_sha256": "9e5c5ab3b426d166cba753c3669ac52830395b6f5733bc03559f5064fe32d2c7",
+          "observed": {
+            "tile": {
+              "contacts": 1759,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 195,
+              "min": 0.9728305242722854,
+              "max": 0.9728305242722854
+            },
+            "slick": {
+              "contacts": 266,
+              "min": 0.07492078751558438,
+              "max": 0.07492078751558438
+            },
+            "seam": {
+              "contacts": 171,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 125,
+              "min": 0.5538183322176338,
+              "max": 0.5538183322176338
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2196
+          }
+        },
+        "matched": {
+          "forward_mm": 2094,
+          "max_lateral_mm": 40,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.83976816765446,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "9e5c5ab3b426d166cba753c3669ac52830395b6f5733bc03559f5064fe32d2c7",
+          "observed": {
+            "tile": {
+              "contacts": 1766,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 195,
+              "min": 0.9728305242722854,
+              "max": 0.9728305242722854
+            },
+            "slick": {
+              "contacts": 266,
+              "min": 0.07492078751558438,
+              "max": 0.07492078751558438
+            },
+            "seam": {
+              "contacts": 169,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 123,
+              "min": 0.5538183322176338,
+              "max": 0.5538183322176338
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2201
+          }
+        },
+        "measured": {
+          "forward_mm": 2210,
+          "max_lateral_mm": 44,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.83976816765446,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "9e5c5ab3b426d166cba753c3669ac52830395b6f5733bc03559f5064fe32d2c7",
+          "observed": {
+            "tile": {
+              "contacts": 1953,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 122,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "slick": {
+              "contacts": 224,
+              "min": 0.07492078751558438,
+              "max": 0.07492078751558438
+            },
+            "seam": {
+              "contacts": 139,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 118,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2316
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 1708,
+          "max_lateral_mm": 83,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.841722017843844,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "9e5c5ab3b426d166cba753c3669ac52830395b6f5733bc03559f5064fe32d2c7",
+          "observed": {
+            "tile": {
+              "contacts": 1513,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 192,
+              "min": 0.9728305242722854,
+              "max": 0.9728305242722854
+            },
+            "slick": {
+              "contacts": 395,
+              "min": 0.07492078751558438,
+              "max": 0.07492078751558438
+            },
+            "seam": {
+              "contacts": 297,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 127,
+              "min": 0.5538183322176338,
+              "max": 0.5538183322176338
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2205
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 1826,
+          "max_lateral_mm": 78,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.841722017843844,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "9e5c5ab3b426d166cba753c3669ac52830395b6f5733bc03559f5064fe32d2c7",
+          "observed": {
+            "tile": {
+              "contacts": 1692,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 174,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "slick": {
+              "contacts": 297,
+              "min": 0.07492078751558438,
+              "max": 0.07492078751558438
+            },
+            "seam": {
+              "contacts": 183,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 161,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2172
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 31121,
+        "varied": true,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "rug",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          },
+          {
+            "material": "sill",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 2114,
+          "max_lateral_mm": 41,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.901901756672801,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 0,
+          "course_sha256": "a6425a4a044eb27841affaf22809771b2fd4b998542f4fd9fbc72f2420461239",
+          "observed": {
+            "tile": {
+              "contacts": 1844,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 220,
+              "min": 0.7758899902459234,
+              "max": 0.7758899902459234
+            },
+            "slick": {
+              "contacts": 197,
+              "min": 0.1455371658108197,
+              "max": 0.1455371658108197
+            },
+            "seam": {
+              "contacts": 85,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 142,
+              "min": 0.654407662479207,
+              "max": 0.654407662479207
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2126
+          }
+        },
+        "matched": {
+          "forward_mm": 2114,
+          "max_lateral_mm": 41,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.901901756672801,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "a6425a4a044eb27841affaf22809771b2fd4b998542f4fd9fbc72f2420461239",
+          "observed": {
+            "tile": {
+              "contacts": 1844,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 220,
+              "min": 0.7758899902459234,
+              "max": 0.7758899902459234
+            },
+            "slick": {
+              "contacts": 197,
+              "min": 0.1455371658108197,
+              "max": 0.1455371658108197
+            },
+            "seam": {
+              "contacts": 85,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 142,
+              "min": 0.654407662479207,
+              "max": 0.654407662479207
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2126
+          }
+        },
+        "measured": {
+          "forward_mm": 2081,
+          "max_lateral_mm": 77,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.901901756672801,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "a6425a4a044eb27841affaf22809771b2fd4b998542f4fd9fbc72f2420461239",
+          "observed": {
+            "tile": {
+              "contacts": 1849,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 179,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "slick": {
+              "contacts": 202,
+              "min": 0.1455371658108197,
+              "max": 0.1455371658108197
+            },
+            "seam": {
+              "contacts": 124,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 168,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2175
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 1960,
+          "max_lateral_mm": 60,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.903892887704993,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "a6425a4a044eb27841affaf22809771b2fd4b998542f4fd9fbc72f2420461239",
+          "observed": {
+            "tile": {
+              "contacts": 1668,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 228,
+              "min": 0.7758899902459234,
+              "max": 0.7758899902459234
+            },
+            "slick": {
+              "contacts": 265,
+              "min": 0.1455371658108197,
+              "max": 0.1455371658108197
+            },
+            "seam": {
+              "contacts": 182,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 125,
+              "min": 0.654407662479207,
+              "max": 0.654407662479207
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2115
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 1880,
+          "max_lateral_mm": 73,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.903892887704993,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 8,
+          "course_sha256": "a6425a4a044eb27841affaf22809771b2fd4b998542f4fd9fbc72f2420461239",
+          "observed": {
+            "tile": {
+              "contacts": 1744,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 254,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "slick": {
+              "contacts": 220,
+              "min": 0.1455371658108197,
+              "max": 0.1455371658108197
+            },
+            "seam": {
+              "contacts": 151,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 163,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2115
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 31121,
+        "varied": true,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "soil",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 527,
+          "max_lateral_mm": 73,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "start_accel_m_s2": 9.901972024770693,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 10.188,
+            "error_deg": 25.044357299804688
+          },
+          "seconds": 10.188,
+          "pairs": 0,
+          "course_sha256": "ca3ff19b46ec6f0f3ec0dbdd46ec65baa534a0cc375152c7b0cf297392dd4c32",
+          "observed": {
+            "base": {
+              "contacts": 204,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 585,
+              "min": 0.5653741661351362,
+              "max": 0.7369041134334763
+            },
+            "stone": {
+              "contacts": 11,
+              "min": 0.5310583656860981,
+              "max": 0.5310583656860981
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 7609,
+            "otherPad": 215
+          }
+        },
+        "matched": {
+          "forward_mm": 2329,
+          "max_lateral_mm": 60,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.901972024770693,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 748,
+          "course_sha256": "ca3ff19b46ec6f0f3ec0dbdd46ec65baa534a0cc375152c7b0cf297392dd4c32",
+          "observed": {
+            "base": {
+              "contacts": 1440,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1229,
+              "min": 0.5653741661351362,
+              "max": 0.7476858793577477
+            },
+            "stone": {
+              "contacts": 22,
+              "min": 0.5310583656860981,
+              "max": 0.5310583656860981
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 27624,
+            "otherPad": 1462
+          }
+        },
+        "measured": {
+          "forward_mm": 645,
+          "max_lateral_mm": 60,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "start_accel_m_s2": 9.901972024770693,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 8.808,
+            "error_deg": 45.782325744628906
+          },
+          "seconds": 8.808,
+          "pairs": 748,
+          "course_sha256": "ca3ff19b46ec6f0f3ec0dbdd46ec65baa534a0cc375152c7b0cf297392dd4c32",
+          "observed": {
+            "base": {
+              "contacts": 179,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 636,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "stone": {
+              "contacts": 4,
+              "min": 0.5310583656860981,
+              "max": 0.5310583656860981
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 6551,
+            "otherPad": 183
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 628,
+          "max_lateral_mm": 50,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "start_accel_m_s2": 9.903545014565882,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 11.508000000000001,
+            "error_deg": 36.58377456665039
+          },
+          "seconds": 11.508000000000001,
+          "pairs": 748,
+          "course_sha256": "ca3ff19b46ec6f0f3ec0dbdd46ec65baa534a0cc375152c7b0cf297392dd4c32",
+          "observed": {
+            "base": {
+              "contacts": 215,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 648,
+              "min": 0.5653741661351362,
+              "max": 0.7369041134334763
+            },
+            "stone": {
+              "contacts": 6,
+              "min": 0.5310583656860981,
+              "max": 0.5310583656860981
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 8158,
+            "otherPad": 221
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 1937,
+          "max_lateral_mm": 93,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.903545014565882,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 748,
+          "course_sha256": "ca3ff19b46ec6f0f3ec0dbdd46ec65baa534a0cc375152c7b0cf297392dd4c32",
+          "observed": {
+            "base": {
+              "contacts": 1160,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1860,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "stone": {
+              "contacts": 9,
+              "min": 0.5310583656860981,
+              "max": 0.5310583656860981
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 28587,
+            "otherPad": 1169
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 18,
+        "seed": 31039,
+        "varied": true,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "soil",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 2272,
+          "max_lateral_mm": 38,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.845474334591565,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 0,
+          "course_sha256": "e66fb105fe0df2809f6fc0b409bfd4b507ca6797e1874d43a9cada0f2518b170",
+          "observed": {
+            "base": {
+              "contacts": 1430,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1236,
+              "min": 0.556829985682809,
+              "max": 0.7385836526406381
+            },
+            "stone": {
+              "contacts": 14,
+              "min": 0.5216238763774745,
+              "max": 0.5216238763774745
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 23821,
+            "otherPad": 1444
+          }
+        },
+        "matched": {
+          "forward_mm": 2276,
+          "max_lateral_mm": 36,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.845474334591565,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 748,
+          "course_sha256": "e66fb105fe0df2809f6fc0b409bfd4b507ca6797e1874d43a9cada0f2518b170",
+          "observed": {
+            "base": {
+              "contacts": 1452,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1183,
+              "min": 0.556829985682809,
+              "max": 0.7385836526406381
+            },
+            "stone": {
+              "contacts": 4,
+              "min": 0.5216238763774745,
+              "max": 0.5216238763774745
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 23618,
+            "otherPad": 1456
+          }
+        },
+        "measured": {
+          "forward_mm": 2366,
+          "max_lateral_mm": 88,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.845474334591565,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 748,
+          "course_sha256": "e66fb105fe0df2809f6fc0b409bfd4b507ca6797e1874d43a9cada0f2518b170",
+          "observed": {
+            "base": {
+              "contacts": 1470,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1424,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "stone": {
+              "contacts": 4,
+              "min": 0.5216238763774745,
+              "max": 0.5216238763774745
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 23201,
+            "otherPad": 1474
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 2138,
+          "max_lateral_mm": 61,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.847050471710643,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 748,
+          "course_sha256": "e66fb105fe0df2809f6fc0b409bfd4b507ca6797e1874d43a9cada0f2518b170",
+          "observed": {
+            "base": {
+              "contacts": 1342,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1278,
+              "min": 0.556829985682809,
+              "max": 0.7376463691110643
+            },
+            "stone": {
+              "contacts": 5,
+              "min": 0.5216238763774745,
+              "max": 0.5216238763774745
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 24459,
+            "otherPad": 1347
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 2090,
+          "max_lateral_mm": 41,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.847050471710643,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 748,
+          "course_sha256": "e66fb105fe0df2809f6fc0b409bfd4b507ca6797e1874d43a9cada0f2518b170",
+          "observed": {
+            "base": {
+              "contacts": 1375,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1534,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "stone": {
+              "contacts": 7,
+              "min": 0.5216238763774745,
+              "max": 0.5216238763774745
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 24117,
+            "otherPad": 1382
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "home",
+        "height": 20,
+        "seed": 42,
+        "varied": false,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "seam",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          },
+          {
+            "material": "slick",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 2086,
+          "max_lateral_mm": 38,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.881971756541798,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 0,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1692,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 246,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 330,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 113,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 147,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2085
+          }
+        },
+        "matched": {
+          "forward_mm": 2081,
+          "max_lateral_mm": 38,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.881971756541798,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 16,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1696,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 246,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 330,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 113,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 147,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2089
+          }
+        },
+        "measured": {
+          "forward_mm": 1987,
+          "max_lateral_mm": 64,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.881971756541798,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 16,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1750,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 235,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 321,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "seam": {
+              "contacts": 90,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "sill": {
+              "contacts": 176,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2161
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 1915,
+          "max_lateral_mm": 78,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.883910765447943,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 16,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1553,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 240,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 416,
+              "min": 0.08,
+              "max": 0.08
+            },
+            "seam": {
+              "contacts": 199,
+              "min": 0.68,
+              "max": 0.68
+            },
+            "sill": {
+              "contacts": 139,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 1932
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 1941,
+          "max_lateral_mm": 34,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.883910765447943,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 16,
+          "course_sha256": "af01a100faa4aa1eb642280e1989942433eb374c4f5b301580d16a2ddce595b2",
+          "observed": {
+            "tile": {
+              "contacts": 1691,
+              "min": 0.65,
+              "max": 0.65
+            },
+            "rug": {
+              "contacts": 253,
+              "min": 0.9,
+              "max": 0.9
+            },
+            "slick": {
+              "contacts": 379,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "seam": {
+              "contacts": 57,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "sill": {
+              "contacts": 174,
+              "min": 0.62,
+              "max": 0.62
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 2118
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "yard",
+        "height": 16,
+        "seed": 42,
+        "varied": false,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "base",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 2300,
+          "max_lateral_mm": 49,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.882042285966119,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 0,
+          "course_sha256": "d712009c907b66736a490fa48e866b48db4595fa429204f5bb22e437e0b3110f",
+          "observed": {
+            "base": {
+              "contacts": 1413,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1120,
+              "min": 0.5816982864588499,
+              "max": 0.7780001886375248
+            },
+            "stone": {
+              "contacts": 7,
+              "min": 0.55,
+              "max": 0.55
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 28868,
+            "otherPad": 1127
+          }
+        },
+        "matched": {
+          "forward_mm": 2300,
+          "max_lateral_mm": 49,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.882042285966119,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "d712009c907b66736a490fa48e866b48db4595fa429204f5bb22e437e0b3110f",
+          "observed": {
+            "base": {
+              "contacts": 1413,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1120,
+              "min": 0.5816982864588499,
+              "max": 0.7780001886375248
+            },
+            "stone": {
+              "contacts": 7,
+              "min": 0.55,
+              "max": 0.55
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 28868,
+            "otherPad": 1127
+          }
+        },
+        "measured": {
+          "forward_mm": 1250,
+          "max_lateral_mm": 68,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "задние или передние стопы до финиша"
+          ],
+          "start_accel_m_s2": 9.334228804977887,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 2,
+            "time_s": 22.128,
+            "error_deg": 49.180110931396484
+          },
+          "seconds": 22.128,
+          "pairs": 4,
+          "course_sha256": "d712009c907b66736a490fa48e866b48db4595fa429204f5bb22e437e0b3110f",
+          "observed": {
+            "base": {
+              "contacts": 393,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "soil": {
+              "contacts": 1388,
+              "min": 0.5816982864588499,
+              "max": 0.7780001886375248
+            },
+            "stone": {
+              "contacts": 6,
+              "min": 0.55,
+              "max": 0.55
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 16770,
+            "otherPad": 1394
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 2163,
+          "max_lateral_mm": 53,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.883569654173703,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "d712009c907b66736a490fa48e866b48db4595fa429204f5bb22e437e0b3110f",
+          "observed": {
+            "base": {
+              "contacts": 1316,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "soil": {
+              "contacts": 1204,
+              "min": 0.5816982864588499,
+              "max": 0.7780001886375248
+            },
+            "stone": {
+              "contacts": 3,
+              "min": 0.55,
+              "max": 0.55
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 28995,
+            "otherPad": 1207
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 2240,
+          "max_lateral_mm": 44,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.877230657745464,
+          "cutout": null,
+          "seconds": 36,
+          "pairs": 4,
+          "course_sha256": "d712009c907b66736a490fa48e866b48db4595fa429204f5bb22e437e0b3110f",
+          "observed": {
+            "base": {
+              "contacts": 1393,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "soil": {
+              "contacts": 1277,
+              "min": 0.5816982864588499,
+              "max": 0.7780001886375248
+            },
+            "stone": {
+              "contacts": 16,
+              "min": 0.55,
+              "max": 0.55
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 29083,
+            "otherPad": 1293
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "gravel",
+        "height": 16,
+        "seed": 42,
+        "varied": false,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "stone",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 818,
+          "max_lateral_mm": 34,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.882042285966119,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 0,
+          "course_sha256": "e0142b045a7a3e69ccabac5a3a63000dadf5cae7b9d89f3c8f937b2a540949a9",
+          "observed": {
+            "base": {
+              "contacts": 976,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "stone": {
+              "contacts": 445,
+              "min": 0.55,
+              "max": 0.8180574895162136
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 8217,
+            "otherPad": 976
+          }
+        },
+        "matched": {
+          "forward_mm": 804,
+          "max_lateral_mm": 52,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.882042285966119,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 660,
+          "course_sha256": "e0142b045a7a3e69ccabac5a3a63000dadf5cae7b9d89f3c8f937b2a540949a9",
+          "observed": {
+            "base": {
+              "contacts": 907,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "stone": {
+              "contacts": 599,
+              "min": 0.55,
+              "max": 0.8180574895162136
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 8182,
+            "otherPad": 907
+          }
+        },
+        "measured": {
+          "forward_mm": 887,
+          "max_lateral_mm": 74,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.882042285966119,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 660,
+          "course_sha256": "e0142b045a7a3e69ccabac5a3a63000dadf5cae7b9d89f3c8f937b2a540949a9",
+          "observed": {
+            "base": {
+              "contacts": 1052,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "stone": {
+              "contacts": 416,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 7637,
+            "otherPad": 1052
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 901,
+          "max_lateral_mm": 34,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.883569654173703,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 660,
+          "course_sha256": "e0142b045a7a3e69ccabac5a3a63000dadf5cae7b9d89f3c8f937b2a540949a9",
+          "observed": {
+            "base": {
+              "contacts": 895,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "stone": {
+              "contacts": 517,
+              "min": 0.55,
+              "max": 0.802753633800894
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 8184,
+            "otherPad": 895
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 840,
+          "max_lateral_mm": 71,
+          "passed": null,
+          "issues": [],
+          "start_accel_m_s2": 9.883569654173703,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 660,
+          "course_sha256": "e0142b045a7a3e69ccabac5a3a63000dadf5cae7b9d89f3c8f937b2a540949a9",
+          "observed": {
+            "base": {
+              "contacts": 1048,
+              "min": 0.6,
+              "max": 0.6
+            },
+            "stone": {
+              "contacts": 407,
+              "min": 0.2,
+              "max": 0.2
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 7504,
+            "otherPad": 1048
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "mode": "incline",
+        "height": 12,
+        "seed": 42,
+        "varied": false,
+        "scanMs": 5,
+        "voltage": 10.5,
+        "revision": "bank-stop-v1",
+        "bankStart": "surface",
+        "shoulder": "printed"
+      },
+      "profile": {
+        "format": "terrain-grip-1",
+        "samples": [
+          {
+            "material": "slope",
+            "source": "example",
+            "normal_g": 350,
+            "pull_gf": [
+              63,
+              70,
+              77
+            ],
+            "note": ""
+          }
+        ]
+      },
+      "runs": {
+        "stock": {
+          "forward_mm": 858,
+          "max_lateral_mm": 65,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.891943728132196,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 0,
+          "course_sha256": "85e35a8401974eb949a3d9b2f076ba96add995f5ced3978b9a99dce8206dab66",
+          "observed": {
+            "slope": {
+              "contacts": 1313,
+              "min": 0.7,
+              "max": 0.7
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "matched": {
+          "forward_mm": 858,
+          "max_lateral_mm": 65,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.891943728132196,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 4,
+          "course_sha256": "85e35a8401974eb949a3d9b2f076ba96add995f5ced3978b9a99dce8206dab66",
+          "observed": {
+            "slope": {
+              "contacts": 1313,
+              "min": 0.7,
+              "max": 0.7
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "measured": {
+          "forward_mm": 170,
+          "max_lateral_mm": 283,
+          "passed": false,
+          "issues": [
+            "отключение приводов по ошибке сустава",
+            "боковой снос ≥ 230 мм",
+            "продвижение менее 600 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "start_accel_m_s2": 8.898926132896918,
+          "cutout": {
+            "reason": "tracking",
+            "joint": 5,
+            "time_s": 2.108,
+            "error_deg": 49.58780288696289
+          },
+          "seconds": 2.108,
+          "pairs": 4,
+          "course_sha256": "85e35a8401974eb949a3d9b2f076ba96add995f5ced3978b9a99dce8206dab66",
+          "observed": {
+            "slope": {
+              "contacts": 110,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "tile": {
+              "contacts": 44,
+              "min": 0.65,
+              "max": 0.65
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 44
+          }
+        },
+        "matched_elliptic": {
+          "forward_mm": 830,
+          "max_lateral_mm": 35,
+          "passed": true,
+          "issues": [],
+          "start_accel_m_s2": 9.894580392132287,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 4,
+          "course_sha256": "85e35a8401974eb949a3d9b2f076ba96add995f5ced3978b9a99dce8206dab66",
+          "observed": {
+            "slope": {
+              "contacts": 1293,
+              "min": 0.7,
+              "max": 0.7
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 0
+          }
+        },
+        "measured_elliptic": {
+          "forward_mm": 766,
+          "max_lateral_mm": 250,
+          "passed": false,
+          "issues": [
+            "боковой снос ≥ 230 мм",
+            "опора на поверхности косогора не подтверждена"
+          ],
+          "start_accel_m_s2": 12.021261515277327,
+          "cutout": null,
+          "seconds": 18,
+          "pairs": 4,
+          "course_sha256": "85e35a8401974eb949a3d9b2f076ba96add995f5ced3978b9a99dce8206dab66",
+          "observed": {
+            "slope": {
+              "contacts": 966,
+              "min": 0.2,
+              "max": 0.2
+            },
+            "tile": {
+              "contacts": 585,
+              "min": 0.65,
+              "max": 0.65
+            }
+          },
+          "unrelated": {
+            "stoneFloor": 0,
+            "otherPad": 585
+          }
+        }
+      }
+    }
+  ]
+}

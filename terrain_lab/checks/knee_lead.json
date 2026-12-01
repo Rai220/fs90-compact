@@ -1,0 +1,367 @@
+{
+  "physical_tests": 0,
+  "units": "mm",
+  "max_jacket_diameter": 6.0,
+  "plug_exterior_mm": [
+    5.2,
+    8.0,
+    9.0
+  ],
+  "zip_tie_mm": [
+    2.5,
+    0.85,
+    4.8
+  ],
+  "sources": [
+    "https://ftservo.github.io/ftservo-wiki/en/products/models/st-3215-c018/main/",
+    "https://docs.waveshare.com/ST3215_Servo/FAQ"
+  ],
+  "coverage": "Shaped rigid jumper including plugs and tie. Chassis and body fasteners, own shoulder and shin checked. Incoming flexible lead, neighbouring legs, terrain, fatigue and wire deformation excluded.",
+  "profiles": {
+    "short": {
+      "free_length_mm": 141.26,
+      "mark_from_hip_plug_mm": 74.68,
+      "arch_center_from_seats_mm": [
+        19.83,
+        18.95
+      ],
+      "sampled_min_bend_radius_mm": 8.35,
+      "legs": [
+        {
+          "leg": 0,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.276,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 127,
+            "lower_bound_mm": 8.5
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        },
+        {
+          "leg": 1,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.275,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 127,
+            "lower_bound_mm": 8.5
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        },
+        {
+          "leg": 2,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.276,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 429,
+            "lower_bound_mm": 3.002
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        },
+        {
+          "leg": 3,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.275,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 429,
+            "lower_bound_mm": 3.002
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        }
+      ]
+    },
+    "standard": {
+      "free_length_mm": 150.01,
+      "mark_from_hip_plug_mm": 83.43,
+      "arch_center_from_seats_mm": [
+        25.96,
+        18.95
+      ],
+      "sampled_min_bend_radius_mm": 8.35,
+      "legs": [
+        {
+          "leg": 0,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.276,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 127,
+            "lower_bound_mm": 8.5
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        },
+        {
+          "leg": 1,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.275,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 127,
+            "lower_bound_mm": 8.5
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        },
+        {
+          "leg": 2,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.276,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 429,
+            "lower_bound_mm": 3.002
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        },
+        {
+          "leg": 3,
+          "wire_to_thigh_mm": 0.142,
+          "plugs_to_thigh_mm": 0.412,
+          "plug_insertion_gap_mm": 0.412,
+          "tie_to_servo_and_screws_mm": 6.275,
+          "tie_carrier_intersection_mm3": 0.0,
+          "shoulder": {
+            "range_deg": [
+              -35,
+              50
+            ],
+            "closest_deg": -31.0,
+            "sampled_mm": 1.798,
+            "lower_bound_mm": 1.004
+          },
+          "knee": {
+            "range_deg": [
+              -44,
+              38
+            ],
+            "closest_deg": 12.0,
+            "sampled_mm": 1.806,
+            "lower_bound_mm": 0.996
+          },
+          "body": {
+            "roll_range_deg": [
+              -15,
+              25
+            ],
+            "hip_range_deg": [
+              -35,
+              50
+            ],
+            "checked_poses": 429,
+            "lower_bound_mm": 3.002
+          },
+          "bracket_gap_with_3mm_extra_mm": 20.206
+        }
+      ]
+    }
+  },
+  "sha256": {
+    "mechanics/Waveshare_12DOF.step": "eda1d43b07b3b9145cc888016333612a23676424bd7721ac431611d64e6bddcb",
+    "mechanics/knee_lead.py": "9883df9d49571e34bc8d962306d7e9f53657ebf02f0d33710a938f3300d6a2c3",
+    "mechanics/check_knee_lead.py": "382f84a3615ca10e9342583fdb4464c982a1c56aca5e9c24f263d51849f4cb3c",
+    "mechanics/check_thigh_fit.py": "6c86cce0d65c162be62a1f85a86f77e6b5f53f8dd34f6325c51162feffd155dc",
+    "mechanics/check_motion.py": "4c8068af5ee211db08c8bb031bb311468528b0468850d6ca7136d439d0555c74",
+    "mechanics/thigh.py": "a6da4fb20457a780530e8143a94b12c97facb77729cae3af5aededb1c98afb93",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "mechanics/print/ST3215_Thigh_Left.stl": "131dacfc2b286a4ff99be81dfa8e980228bb53a797126e5f7935813e13d8a859",
+    "mechanics/print/ST3215_Thigh_Right.stl": "36825005726f76317896bf26d03ee38f21a3491cfaabafe20c5bd350defb7673"
+  }
+}

@@ -1,0 +1,124 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Пульт робособаки</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f2eb;color:#20342d;font:16px/1.4 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:540px;margin:auto;padding:18px 16px}header,.actions,.readings{display:flex;align-items:center;justify-content:space-between;gap:8px}h1{font-size:1.45rem;margin:0}#link{font-size:.85rem;color:#426457}.status{border-block:1px solid #bdc9bc;padding:10px 0;margin:14px 0}p{margin:4px 0}.small,small{font-size:.84rem;color:#485c50}button,select{font:inherit;color:inherit;border:1px solid #abb8ac;border-radius:8px;background:#fff;min-height:45px;padding:6px 10px}button{cursor:pointer}button:disabled,select:disabled{opacity:.53;cursor:default}button:focus-visible,select:focus-visible{outline:3px solid #1e766a}.actions{align-items:stretch}.actions>*{flex:1}.actions button:last-child{color:#8d271c;background:#fceae6;border-color:#b4695d}label{display:flex;align-items:center;justify-content:space-between;margin:10px 0}select{max-width:70%}.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.pad button{min-height:64px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.pad button span{display:block;font-size:1.4em;line-height:1}.pad button[aria-pressed=true]{background:#285f4d;color:#fff;border-color:#285f4d}.back{grid-column:2}.readings{align-items:flex-start;gap:10px;border-top:1px solid #bdc9bc;padding-top:10px}.readings span,.readings small{display:block}.readings span{font-weight:650}#notice{overflow-wrap:anywhere}button:active:not(:disabled){background:#d6e7dc}
+</style></head><body><main><header><h1>Пульт робособаки</h1><span id="link" role="status">Подключение…</span></header>
+<div class="status"><b id="mode">Ожидание ESP32</b><p id="notice" class="small" aria-live="polite"></p></div>
+<label>Походка<select id="gait"><option value="1">Штатная</option><option value="2">По кромке</option><option value="14">Шаг вверх по косогору</option><option value="13">Удержание курса на косогоре</option><option value="12">Автовыбор по опоре</option><option value="11">Шаг по одной лапе</option></select></label>
+<div class="actions"><button id="arm" disabled>Включить приводы</button><button id="off" disabled>Отключить</button></div>
+<div class="pad" id="pad">
+<button data-action="8" disabled><span>↶</span>Поворот</button><button data-action="4" disabled><span>↑</span>Вперёд</button><button data-action="9" disabled><span>↷</span>Поворот</button>
+<button data-action="6" disabled><span>←</span>Вбок</button><button id="stand" disabled><span>●</span>Стойка</button><button data-action="7" disabled><span>→</span>Вбок</button>
+<button data-action="5" class="back" disabled><span>↓</span>Назад</button></div>
+<p class="small">Удерживайте кнопку для движения. Отпустите для стойки.</p>
+<div class="readings"><div><small>По оптике</small><span id="speed">—</span></div><div><small>Ошибка сустава</small><span id="lag">—</span></div><div><small id="railLabel">Мин. питание</small><span id="rail">—</span></div></div>
+<p class="small" id="decision"></p><button id="saveTrace" disabled>Сохранить заезд</button><p id="traceInfo" class="small"></p><button id="testLoss" hidden disabled>Прервать связь на 2 с</button>
+</main><script>
+'use strict';
+const $=id=>document.getElementById(id),buttons=[...document.querySelectorAll('[data-action]')];
+const motion=['','','','Стойка','Вперёд','Назад','Влево','Вправо','Поворот влево','Поворот вправо'];
+const states=['Стойка','Ходьба','Высокий шаг','Упор','Потеря устойчивости','Потеря IMU'];
+const client=crypto.getRandomValues(new Uint32Array(1))[0]||1;
+const lab=window.parent!==window&&window.parent.terrainPhoneLab;
+let s=null,seq=0,held=3,pointer=null,engaged=false,seenOwner=false,received=0;
+const own=()=>!!s&&s.owner===client;
+const fresh=()=>!!s&&performance.now()-received<250;
+function release(){held=3;pointer=null;buttons.forEach(b=>b.setAttribute('aria-pressed','false'));}
+async function post(action){
+ if(!fresh())return false;
+ const words=[s.generation,client,++seq,s.stamp,action];
+ if(lab)return lab.send(words);
+ const buffer=new ArrayBuffer(20),view=new DataView(buffer);
+ words.forEach((v,i)=>view.setUint32(i*4,v,true));
+ const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),350);
+ try{
+  const response=await fetch('/command',{method:'POST',signal:abort.signal,body:buffer,headers:{'X-Terrain-Panel':'1'},cache:'no-store',keepalive:action===10});
+  return response.ok;
+ }catch{return false;}finally{clearTimeout(timer);}
+}
+let record=null,reading=false;
+function inspectCapture(c){
+ if(!c?.id||c.owner!==client)return;
+ if(record?.meta.id!==c.id)record={meta:{...c},blocks:[],count:0,lost:false};
+ record.meta={...c};
+ if(record.count<c.first&&!reading)record.lost=true;
+ if(!reading&&!record.lost&&record.count<c.count)void readBatch(record);
+}
+async function readBatch(r){
+ reading=true;
+ const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),600);
+ try{
+  const res=await fetch('/trace?id='+r.meta.id+'&first='+r.count,{cache:'no-store',signal:abort.signal});
+  if(!res.ok)return;
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  if(record!==r||!bytes.length)return;
+  if(bytes.length%276||bytes.length>16*276)throw Error('size');
+  const view=new DataView(bytes.buffer);
+  for(let i=0;i<bytes.length/276;i++)if(view.getUint32(i*276,true)!==r.count+i)throw Error('sequence');
+  r.blocks.push(btoa(String.fromCharCode(...bytes)));r.count+=bytes.length/276;
+ }catch{/* The next poll retries the same cursor. Overrun is reported explicitly. */}
+ finally{clearTimeout(timer);reading=false;}
+}
+$('saveTrace').onclick=()=>{
+ if(lab){lab.save();return;}
+ if(!record)return;
+ const {meta,blocks,count,lost}=record,warnings=[];
+ if(lost||count<meta.count)warnings.push('Сохранены первые '+count+' кадров. Остальная часть записи отсутствует.');
+ if(meta.open)warnings.push('Запись сохранена до подтверждения отключения.');
+ if(count===9000)warnings.push('Достигнут предел записи 180 с.');
+ const {owner,...capture}=meta;
+ const file=new Blob([JSON.stringify({format:'terrain-radio-1',capture,count,blocks,warnings})],{type:'application/json'});
+ const a=document.createElement('a'),url=URL.createObjectURL(file);a.href=url;a.download='terrain-radio-'+meta.id+'.json';a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),2000);
+};
+function display(){
+ const ok=fresh(),control=ok&&own()&&engaged&&s.mode===2;
+ $('link').textContent=ok?(lab?'3D-полигон':'ESP32 на связи'):'Связь потеряна';
+ $('mode').textContent=!ok?'Нет свежих данных':s.mode===0?'Приводы выключены':s.mode===1?'Проверка позы':s.mode===3?'Занято стендовым тестом':own()?(motion[s.direction]||'Приводы включены'):'Управляет другой пульт';
+ $('arm').disabled=!ok||s.mode!==0;$('gait').disabled=$('arm').disabled;
+ $('saveTrace').disabled=lab?!lab.canSave():!record||(!record.count&&!record.meta.end);
+ $('traceInfo').textContent=lab?'Запись модели открывается в полигоне.':record?
+   'Получено '+record.count+' из '+record.meta.count+' кадров · 50 Гц'+(record.lost?' · разрыв передачи':record.meta.open?' · идёт запись':' · запись остановлена'):'';
+ $('testLoss').hidden=!lab;$('testLoss').disabled=!control;
+ $('off').disabled=!ok||(!s.mode&&!engaged);$('stand').disabled=!control;
+ buttons.forEach(b=>{b.disabled=!control;});
+ $('notice').textContent=!ok?'Ожидание связи с роботом.':s.release?'Отпустите кнопку и нажмите снова.':s.note||'';
+ $('speed').textContent=ok&&s.mode===2&&(s.valid&2)?s.speed+' мм/с':'—';
+ $('lag').textContent=ok&&s.mode===2&&s.rail?(s.joint?'ID '+s.joint+' · ':'')+s.lag+'°':'—';
+ $('rail').textContent=ok&&s.mode===2&&s.rail?(s.rail/10).toFixed(1)+' В':'—';
+ $('decision').textContent=ok&&s.mode===2?(states[s.state]||'')+(s.selectedGait===0?' · по одной лапе':s.selectedGait===1?' · диагональный шаг':'')+' · '+(s.delayed?'вынос лапы с задержкой':'обычный вынос'):'';
+}
+function stopDriving(){release();if(engaged){engaged=false;void post(10);}display();}
+$('testLoss').onclick=()=>lab?.drop();
+$('arm').onclick=async()=>{release();seenOwner=false;engaged=true;$('arm').disabled=true;
+ if(!await post(Number($('gait').value))){engaged=false;display();}};
+$('off').onclick=()=>{engaged=false;release();void post(10);display();};
+$('stand').onclick=()=>{release();void post(3);};
+function up(e){if(pointer!==e.pointerId)return;release();if(engaged)void post(3);}
+for(const b of buttons){
+ b.onpointerdown=e=>{if(pointer!==null||!own()||!engaged||s.mode!==2||b.disabled||e.button!==0||!fresh())return;
+  e.preventDefault();pointer=e.pointerId;held=Number(b.dataset.action);b.setPointerCapture(e.pointerId);
+  b.setAttribute('aria-pressed','true');void post(held);};
+ b.onpointerup=b.onpointercancel=b.onlostpointercapture=up;b.oncontextmenu=e=>e.preventDefault();
+}
+window.addEventListener('pagehide',stopDriving);window.addEventListener('blur',stopDriving);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopDriving();});
+async function poll(){
+ if(document.hidden){setTimeout(poll,100);return;}
+ const start=performance.now();let timer;
+ try{
+  let next;
+  if(lab)next=lab.state();else{
+   const abort=new AbortController();timer=setTimeout(()=>abort.abort(),400);
+   const res=await fetch('/state',{cache:'no-store',signal:abort.signal});
+   if(!res.ok)throw Error();next=await res.json();
+  }
+  if(!next.generation||performance.now()-start>=250)throw Error();
+  s=next;received=start;if(!lab)inspectCapture(s.capture);
+  if(own()){seenOwner=true;
+   if(engaged){await post(s.mode===1?3:held);}
+  }else if(seenOwner){release();engaged=false;seenOwner=false;}
+ }catch{release();engaged=false;s=null;}
+ finally{clearTimeout(timer);display();setTimeout(poll,90);}
+}
+if(lab)$('railLabel').textContent='Питание модели';
+release();poll();
+</script></body></html>

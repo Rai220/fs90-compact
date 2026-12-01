@@ -1,0 +1,563 @@
+{
+  "physical_tests": 0,
+  "runs": [
+    {
+      "leg": "FL",
+      "condition": "free",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.111564,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.255,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FL",
+      "condition": "roll",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.7,
+        0.046739,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=1",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.189,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "FL",
+      "condition": "hip",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.10824,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=2",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.198,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FL",
+      "condition": "knee",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.10832,
+        0.047526,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=3",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.21,
+      "cad_encoder_error_mm": 0.232,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "FL",
+      "condition": "free",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.112947,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.232,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FL",
+      "condition": "roll",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.7,
+        0.04674,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=1",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.189,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "FL",
+      "condition": "hip",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.109801,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=2",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.207,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FL",
+      "condition": "knee",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.109873,
+        0.047538,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=3",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.171,
+      "cad_encoder_error_mm": 0.243,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "FR",
+      "condition": "free",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.111544,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.254,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FR",
+      "condition": "roll",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.7,
+        0.046739,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=4",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.189,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "FR",
+      "condition": "hip",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.108217,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=5",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.198,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FR",
+      "condition": "knee",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.108297,
+        0.047525,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=6",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.21,
+      "cad_encoder_error_mm": 0.232,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "FR",
+      "condition": "free",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.112928,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.232,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FR",
+      "condition": "roll",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.7,
+        0.04674,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=4",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.189,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "FR",
+      "condition": "hip",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.109778,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=5",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.207,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "FR",
+      "condition": "knee",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.10985,
+        0.047538,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=6",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.171,
+      "cad_encoder_error_mm": 0.243,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RL",
+      "condition": "free",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.111548,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.262,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RL",
+      "condition": "roll",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.7,
+        0.046739,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=7",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.2,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RL",
+      "condition": "hip",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.108223,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=8",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.226,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RL",
+      "condition": "knee",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.108303,
+        0.047526,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=9",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.21,
+      "cad_encoder_error_mm": 0.193,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RL",
+      "condition": "free",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.112931,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.259,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RL",
+      "condition": "roll",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.7,
+        0.04674,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=7",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.2,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RL",
+      "condition": "hip",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.109784,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=8",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.219,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RL",
+      "condition": "knee",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.109856,
+        0.047538,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=9",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.171,
+      "cad_encoder_error_mm": 0.206,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RR",
+      "condition": "free",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.111546,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.262,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RR",
+      "condition": "roll",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.7,
+        0.046739,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=10",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.2,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RR",
+      "condition": "hip",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.10822,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=11",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.226,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RR",
+      "condition": "knee",
+      "shoulder": "metal",
+      "peak_moments_nm": [
+        0.1083,
+        0.047525,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=12",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.21,
+      "cad_encoder_error_mm": 0.193,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RR",
+      "condition": "free",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.112929,
+        0.076523,
+        0.016891
+      ],
+      "samples": 201,
+      "end": "leg complete",
+      "end_s": 4.02,
+      "lift_mm": 21.621,
+      "peak_foot_error_mm": 1.797,
+      "cad_encoder_error_mm": 0.259,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RR",
+      "condition": "roll",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.7,
+        0.04674,
+        0.007171
+      ],
+      "samples": 46,
+      "end": "leg tracking id=10",
+      "end_s": 0.92,
+      "lift_mm": 0.08,
+      "peak_foot_error_mm": 13.456,
+      "cad_encoder_error_mm": 0.2,
+      "firmware_setpoint_error_deg": 0.00497
+    },
+    {
+      "leg": "RR",
+      "condition": "hip",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.109781,
+        0.7,
+        0.010739
+      ],
+      "samples": 71,
+      "end": "leg tracking id=11",
+      "end_s": 1.42,
+      "lift_mm": 25.562,
+      "peak_foot_error_mm": 18.633,
+      "cad_encoder_error_mm": 0.219,
+      "firmware_setpoint_error_deg": 0.00499
+    },
+    {
+      "leg": "RR",
+      "condition": "knee",
+      "shoulder": "printed",
+      "peak_moments_nm": [
+        0.109853,
+        0.047538,
+        0.7
+      ],
+      "samples": 46,
+      "end": "leg tracking id=12",
+      "end_s": 0.92,
+      "lift_mm": 5.134,
+      "peak_foot_error_mm": 8.171,
+      "cad_encoder_error_mm": 0.206,
+      "firmware_setpoint_error_deg": 0.00497
+    }
+  ],
+  "sha256": {
+    "lab/src/shoulder-hulls.json": "fb141f4440c1bb7272ac2c611a1a2f435f627113dba2a013f13b6af71b56cd38",
+    "mechanics/shoulder_fixture.glb": "0adad3294c3c01f7aa86975f39783d75603e30d5fadf22a82a5f477f7f99c490",
+    "lab/src/shoulder-inertia.json": "52f3ac3d136d436ef26fd675f2c6a8f1a630856ac11a7b3628277dd315a5b57c",
+    "lab/leg-test.wasm": "616e9fdc861a14f00d3487bc5fa1264d166c65782e00b52c5d82a010ee9e221e",
+    "lab/src/leg-fixture.mjs": "88ca2f7abfefe9751f5a3214df24f16f3a5c18eacd32532aaa8677d878ffbd2d",
+    "lab/src/leg-panel.mjs": "c9a14cd16a27cac49cd764275f00a5a6eb5de956cf46086a11c2f8636977348d",
+    "lab/src/view.mjs": "13dc492ff0191926ece17f19e35a60bdb7fce56ca7822af6eb478630cc1fdda8",
+    "lab/src/page.html": "73a10a94f73c1291388385cd8161fa98e5a93e04074772a0280d0fbdc581f226",
+    "lab/src/world.mjs": "b12730fd2c9ed819a82b7dbabf58d3ebc20b57351c09cfa4fc98b99b529e26f2",
+    "lab/src/geometry.json": "7ebb45e5b0355cefdb777bd229a601648eeab99c43874d364fe4c749f301b8ce",
+    "lab/src/inertia.json": "74b7c68e1962bd35d67d1caa0d518d98a5ad577f89693d0baeb368682c0dcd76",
+    "controller/include/LegTest.h": "5ccea42802893f86c6652e953af306314699a0d4e3c707fd79f8fd58e2b138d8"
+  }
+}
