@@ -99,8 +99,9 @@ export function modelXML(shapes,mu,drive=DRIVES.baseline){
  <keyframe><key name="stand" qpos="0 0 .066 1 0 0 0 ${HOME.map(x=>x*RAD).join(' ')}" ctrl="${HOME.map(x=>x*RAD).join(' ')}"/></keyframe></mujoco>`;
 }
 export class Run{
- constructor(mj,mode='flat',level=0,mu=.65,seed=42,drive=DRIVES.baseline,auto=false,speedCurve=false){
-  this.speedCurve=speedCurve;
+ constructor(mj,mode='flat',level=0,mu=.65,seed=42,drive=DRIVES.baseline,auto=false,speedCurve=false,controller=null){
+  this.controller=controller;
+  this.speedCurve=speedCurve||!!controller;
   this.route=mode==='home'||mode==='yard';
   this.step=mode==='step'||mode==='home';this.drive=drive;this.auto=auto&&mode==='step';this.feedbackOnly=auto==='feedback';
   this.mj=mj;this.shapes=course(mode,level,seed);
@@ -118,6 +119,7 @@ export class Run{
   this.joints=Array.from({length:8},()=>({peak:0,squares:0,limited:0}));
   this.startX=data.qpos[0];this.worstTilt=0;this.peakTorque=0;
   this.lastHeading=this.heading();this.yawTravel=0;
+  this.controller?.reset();
   this.torqueHistory=new Float32Array(1000*8);
   this.readEffort(false);
  }
@@ -131,9 +133,7 @@ export class Run{
    bounds[2*j+1]=omega>0?available:cap;
   }
  }
- tick(hz,direction,turn=0){
-  if(this.fallen)return;
-  if(this.ticks%10===0){
+ legacyTargets(hz,direction,turn){
    const dt=.02;
    if(this.auto&&turn&&this.brain.state!=='approach')this.brain=new Threshold(this.feedbackOnly,this.drive.flatHipLag);
    const approach=this.auto&&direction===1&&!turn;
@@ -156,6 +156,22 @@ export class Run{
    const targets=gaitTargets(this.phase,this.amplitude,this.leftStride,this.rightStride,this.drive.gaitTable);
    const high=this.blend?highTargets(this.phase,this.amplitude):targets;
    for(let j=0;j<8;j++)this.data.ctrl[j]=(targets[j]+this.blend*(high[j]-targets[j]))*RAD;
+ }
+ tick(hz,direction,turn=0){
+  if(this.fallen)return;
+  if(this.ticks%10===0){
+   if(this.controller){
+    const q=this.data.qpos;
+    const hips=this.drive.sense==='none'?[NaN,NaN]:[q[7]/RAD,q[9]/RAD];
+    const targets=this.controller.tick({hz,direction,turn,hips});
+    if(targets.length!==8)throw Error('Expected eight joint targets');
+    const limits=this.model.actuator_ctrlrange;
+    for(let j=0;j<8;j++){
+     const value=targets[j]*RAD;
+     if(!Number.isFinite(value)||value<limits[2*j]-1e-6||value>limits[2*j+1]+1e-6)throw Error('Joint target outside mechanical limits: '+j+' '+targets[j]);
+     this.data.ctrl[j]=value;
+    }
+   }else this.legacyTargets(hz,direction,turn);
   }
   if(this.speedCurve)this.limitBySpeed();
   this.mj.mj_step(this.model,this.data);this.ticks++;this.time=this.ticks*.002;

@@ -24,9 +24,9 @@ def check_page(page, model, course):
     assert canvas.count() == 1 and canvas.evaluate('(c) => c.width > 0 && c.height > 0')
     url = urlsplit(page.url)
     if compact:
-        assert url.path.endswith('/simulator/FS90_Lab.html') and url.fragment == 'school'
-        assert page.input_value('#drive') == 'school'
-        assert page.inner_text('#simMass') == '188'
+        assert url.path.endswith('/simulator/FS90_Lab.html') and url.fragment == 'adaptive'
+        assert page.input_value('#drive') == 'front'
+        assert page.inner_text('#simMass') == '196'
         assert page.locator('[data-mode][aria-pressed=true]').get_attribute('data-mode') == course
         table, clock, step = '#channels', '#timer', '#single'
     else:
@@ -69,11 +69,11 @@ with sync_playwright() as p:
     page.on('pageerror', lambda error: errors.append(str(error)))
     compact = (ROOT / 'simulator/FS90_Lab.html').as_uri()
     terrain = (ROOT / 'terrain_lab/Terrain_Lab.html').as_uri()
-    round_trip(page, compact + '#school', 'compact', 'flat')
+    round_trip(page, compact + '?course=flat#adaptive', 'compact', 'flat')
     round_trip(page, terrain + '?course=yard', 'terrain', 'yard')
     page.set_viewport_size({'width': 320, 'height': 760})
     round_trip(page, terrain, 'terrain', 'home')
-    round_trip(page, compact + '?course=step#school', 'compact', 'step')
+    round_trip(page, compact + '?course=step#adaptive', 'compact', 'step')
     page.goto(compact + '?course=step#school')
     page.locator('#play:enabled').wait_for()
     page.locator('#trial').click()

@@ -52,7 +52,7 @@ export function drawStatic(){
  el('kneeLabel').setAttribute('x',kx-8);el('kneeLabel').setAttribute('y',ky-10);
  el('footLabel').setAttribute('x',fx+9);el('footLabel').setAttribute('y',fy+19);
 }
-export function showLoads(run){
+export function showLoads(run,pilotLabel){
  cells.forEach(({tr,tile,moment,percent},j)=>{
   const s=run.joints[j],t=run.ticks||1;
   const load=s.use===null?'—':num(100*s.use,0)+'%';
@@ -67,7 +67,7 @@ export function showLoads(run){
  drawTrace(run);
  if(run.step){
   const label={approach:'Поиск кромки',climb:'Высокий шаг',halt:'Попытка закончена · стойка',level:'Возврат к ходьбе'};
-  el('stepStatus').textContent=(run.auto?label[run.brain.state]:run.drive.gaitTable?'Плавный шаг':'Обычный шаг')+' · '+
+  el('stepStatus').textContent=(pilotLabel??(run.auto?label[run.brain.state]:run.drive.gaitTable?'Плавный шаг':'Обычный шаг'))+' · '+
    (run.crossedAt!==null?'Все лапы наверху к '+num(run.crossedAt,2)+' с':'Переход четырьмя лапами пока не подтверждён');
  }
 }

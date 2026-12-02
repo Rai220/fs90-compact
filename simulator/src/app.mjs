@@ -1,8 +1,10 @@
 import load from '@mujoco/mujoco';
-import {MODES,Run} from './physics.mjs';
+import {HOME,MODES,RAD,Run} from './physics.mjs';
 import {profiles,smoothTable} from './school-drives.mjs';
 import {setupLoads,drawStatic,showLoads} from './load-panel.mjs';
 import {setupMotion} from './controls.mjs';
+import {createTerrainController} from './terrain-control.mjs';
+import {createActionPlayer} from './actions.mjs';
 import {View} from './view.mjs';
 import {getLaunchCourse,updateCourseLinks} from '../course-links.mjs';
 const $=id=>document.getElementById(id);
@@ -12,14 +14,58 @@ async function unpack(id){
  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
 }
 let run,view,mj,mode='rocks',playing=false,last=0,debt=0,dirty=true,finished=false;
-const motion=setupMotion($('direction'),$('motionPad'),()=>{
- if(!run||run.fallen)return;
+let pilot=null, action=null;
+const actionNames={run:'Бег вперёд',crouch:'Приседание',bow:'Поклон',paw:'Дай лапу'};
+const motion=setupMotion($('direction'),$('motionPad'),driveCommand);
+function wake(){
  if(!playing){debt=0;last=0;}
  playing=true;finished=false;dirty=true;indicators();
-});
+}
+function targetAngles(){return Array.from(run.data.ctrl,v=>v/RAD);}
+function driveCommand(){
+ if(!run||run.fallen)return;
+ if(action&&!action.finished){
+  if(action.id!=='stand'){
+   const angles=targetAngles();
+   action={id:'stand',finished:false,tick(){
+    let settled=true;
+    for(let j=0;j<8;j++){
+     const delta=HOME[j]-angles[j];angles[j]+=Math.max(-3,Math.min(3,delta));
+     if(Math.abs(delta)>3)settled=false;
+    }
+    this.finished=settled;return angles;
+   }};
+   run.controller=action;
+  }
+  motion.stand();
+ }else if(action){action=null;pilot.reset();run.controller=pilot;}
+ wake();
+}
+for(const button of document.querySelectorAll('[data-action]')){
+ button.onclick=()=>{
+  if(!run||!pilot||run.fallen||(action&&!action.finished))return;
+  action=createActionPlayer(button.dataset.action,targetAngles());
+  run.controller=action;motion.stand();wake();
+ };
+}
+function pilotLabel(){
+ if(action)return action.finished?'Стойка':action.id==='stand'?'Возврат в стойку':actionNames[action.id];
+ if($('direction').value==='0')return 'Стойка';
+ return pilot.state?'Высокий шаг':'Ходьба по рельефу';
+}
 function indicators(){
  if(!run)return;
- showLoads(run);
+ const label=pilot?pilotLabel():null;
+ showLoads(run,label);
+ if(pilot){
+  $('pilotState').textContent=label;
+  $('senseLeft').textContent=fmt(run.data.qpos[7]/RAD)+'°';
+  $('senseRight').textContent=fmt(run.data.qpos[9]/RAD)+'°';
+  for(const button of document.querySelectorAll('[data-action]')){
+   button.disabled=run.fallen||!!(action&&!action.finished);
+   button.setAttribute('aria-pressed',String(button.dataset.action===action?.id&&!action.finished));
+  }
+ }
  $('routeStatus').hidden=!run.route;
  if(run.route)$('routeStatus').textContent=run.finishAt===null?'Финишная линия в 40 см от старта':'Все четыре лапы за линией 40 см к '+fmt(run.finishAt,2)+' с';
  $('play').textContent=playing?'Ⅱ Пауза':run.fallen?'↺ Новый заезд':run.time?'▶ Продолжить':'▶ Начать заезд';
@@ -27,7 +73,7 @@ function indicators(){
  $('timer').textContent=fmt(run.time,2)+' с';$('dist').textContent=fmt((run.data.qpos[0]-run.startX)*1000,0);
  const {pitch,roll}=run.attitude();$('pitch').textContent=fmt(pitch);$('roll').textContent=fmt(roll);
  $('yaw').textContent=fmt(run.yawTravel,1)+'°';
- $('commandName').textContent=$('direction').selectedOptions[0].textContent;
+ $('commandName').textContent=action?label:$('direction').selectedOptions[0].textContent;
  $('force').textContent=fmt(run.peakTorque,3);
  [...$('feet').children].forEach((el,i)=>el.classList.toggle('on',run.data.sensordata[i]>.03));
 }
@@ -36,13 +82,14 @@ function restart(){
  motion.stopKeys();
  const profile=profiles[$('drive').value];
  const drive=$('walkShape').value==='smooth'?{...profile,gaitTable:smoothTable}:profile;
- const next=new Run(mj,mode,+$('level').value,+$('grip').value,+$('seed').value,drive,$('brain').value==='off'?false:$('brain').value,$('speedCurve').checked);
+ pilot=$('walkShape').value==='terrain'?createTerrainController():null;action=null;
+ const next=new Run(mj,mode,+$('level').value,+$('grip').value,+$('seed').value,drive,pilot||$('brain').value==='off'?false:$('brain').value,$('speedCurve').checked,pilot);
  run?.dispose();run=next;playing=false;finished=false;debt=0;dirty=true;
  view.updateCourse(run.shapes,mode);indicators();
 }
 function terrain(name,height=MODES[name].level){
  updateCourseLinks(name);
- mode=name;$('trialLong').hidden=!['home','yard'].includes(mode);syncWalkShape();$('brainWrap').hidden=name!=='step';$('stepStatus').hidden=!['step','home'].includes(name);$('seedwrap').hidden=!['rocks','yard'].includes(name);const opt=MODES[name];$('levelwrap').hidden=name==='flat';
+ mode=name;$('trialLong').hidden=!['home','yard'].includes(mode);syncWalkShape();$('stepStatus').hidden=!['step','home'].includes(name);$('seedwrap').hidden=!['rocks','yard'].includes(name);const opt=MODES[name];$('levelwrap').hidden=name==='flat';
  $('level').min=name==='ramp'?2:1;$('level').max=name==='ramp'?20:26;$('level').value=height;
  $('levelLabel').textContent={step:'Высота уступа',ramp:'Угол подъёма',rocks:'Высота камней',home:'Высота порога',yard:'Высота камней'}[name]||'';
  $('levelOut').textContent=height+' '+opt.unit;
@@ -66,31 +113,35 @@ $('play').onclick=()=>{if(!run)return;if(run.fallen)restart();motion.stopKeys();
 $('single').onclick=()=>{if(!run||run.fallen)return;playing=false;finished=false;const command=motion.command();for(let i=0;i<10;i++)run.tick(+$('rate').value,...command);dirty=true;indicators();};
 setupLoads();
 function syncWalkShape(){
- const adaptive=mode==='step'&&$('brain').value!=='off';
- const select=$('walkShape');
- select.disabled=adaptive;
- select.value=adaptive?'classic':select.dataset.manual;
+ const select=$('walkShape'),pilotSelected=select.dataset.manual==='terrain';
+ const legacyBrain=!pilotSelected&&mode==='step'&&$('brain').value!=='off';
+ select.disabled=legacyBrain;select.value=legacyBrain?'classic':select.dataset.manual;
  const smooth=select.value==='smooth';
- $('rate').disabled=smooth||adaptive;
- $('rate').value=smooth?.95:adaptive?1.15:($('rate').dataset.classic??1.15);
- $('rateOut').textContent=fmt(+$('rate').value,2)+' Гц';
+ $('actionPanel').hidden=!pilotSelected;
+ $('brainWrap').hidden=mode!=='step'||pilotSelected;
+ $('speedCurve').disabled=pilotSelected;
+ if(pilotSelected)$('speedCurve').checked=true;
+ $('rate').disabled=smooth||legacyBrain||pilotSelected;
+ $('rate').value=smooth?.95:legacyBrain?1.15:($('rate').dataset.classic??1.15);
+ $('rateOut').textContent=pilotSelected?'Авто':fmt(+$('rate').value,2)+' Гц';
 }
 function applyWalkShape(){
  $('walkShape').dataset.manual=$('walkShape').value;
  syncWalkShape();restart();
 }
 $('walkShape').onchange=applyWalkShape;
-function chooseDrive(){
+function chooseDrive(shape){
  const drive=profiles[$('drive').value],brain=$('brain');
  for(const option of brain.options)option.disabled=(option.value==='feedback'&&drive.sense==='none')||(option.value==='on'&&!!drive.sense);
  if(brain.selectedOptions[0].disabled)brain.value='off';
  $('senseInfo').textContent=drive.sense==='none'?'Восемь обычных FS90. ESP32 задаёт позу и скорость шага. Углы и моменты на экране вычисляет симулятор.':
    drive.sense==='front'?'Два FS90-FB передают углы передних бёдер. Контроллер использует их для автоматического высокого шага.':'Восемь FS90-FB передают углы всех суставов.';
  const school=$('drive').value==='school';
- $('walkShapeField').hidden=false;$('walkShape').value=school?'smooth':'classic';
+ $('walkShapeField').hidden=false;$('walkShape').options[0].disabled=drive.sense==='none';
+ $('walkShape').value=shape??(school?'smooth':drive.sense==='front'?'terrain':'classic');
  drawStatic();applyWalkShape();
 }
-$('drive').onchange=chooseDrive;
+$('drive').onchange=()=>chooseDrive();
 chooseDrive();
 $('brain').onchange=()=>{syncWalkShape();restart();};
 $('speedCurve').onchange=restart;
@@ -121,7 +172,7 @@ function pauseOnLeave(){
 }
 window.addEventListener('blur',pauseOnLeave);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseOnLeave();});
-$('direction').addEventListener('change',indicators);
+$('direction').addEventListener('change',()=>action?driveCommand():indicators());
 $('traceJoint').onchange=indicators;
 let lastReadout=0;
 function frame(stamp){
@@ -137,9 +188,11 @@ async function start(){
   const [wasm,model]=await Promise.all([unpack('wasmBlob'),unpack('cadBlob')]);
   view=new View($('stage'));await view.load(model);mj=await load({wasmBinary:new Uint8Array(wasm)});
   const course=getLaunchCourse();
-  if(location.hash==='#school'||location.hash==='#school-front'||(!location.hash&&course)){
+  if(!location.hash||location.hash==='#adaptive'){
+   $('drive').value='front';$('brain').value='off';chooseDrive('terrain');terrain(course?.name??'yard',course?.height);
+  }else if(location.hash==='#school'||location.hash==='#school-front'){
    const front=location.hash==='#school-front';
-   $('drive').value=front?'front':'school';chooseDrive();$('brain').value=front?'feedback':'off';terrain(course?.name??(front?'step':'flat'),course?.height);
+   $('drive').value=front?'front':'school';chooseDrive(front?'classic':'smooth');$('brain').value=front?'feedback':'off';terrain(course?.name??(front?'step':'flat'),course?.height);
   }else if(location.hash==='#feedback'){
    $('drive').value='baseline';chooseDrive();$('brain').value='off';$('walkShape').value='smooth';applyWalkShape();terrain(course?.name??'flat',course?.height);
   }else{

@@ -17,11 +17,26 @@ body{margin:0;background:var(--bg);color:var(--ink);font:14px 'Inter',-apple-sys
   .telegrid .metric:last-child{grid-column:1/-1}
   .feet{display:grid;grid-template-columns:repeat(2,max-content)}
 }
+.action-panel{padding:12px 16px;border-block:1px solid var(--line)}
+.action-buttons,.pilot-readout{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.action-buttons{gap:6px}
+.action-buttons button{background:var(--project-card);padding:7px 12px}
+.action-buttons button[aria-pressed=true]{background:var(--project-tint);border-color:var(--green)}
+.pilot-readout{margin:9px 0 0;color:var(--muted);font-size:13px}
+.pilot-readout strong{color:var(--green)}
+.pilot-readout output{font-variant-numeric:tabular-nums}
 </style><body><main class="shell"><header class="top"><div class="brand"><span class="glyph"></span>FS90 Compact</div><div class="engine">Движок <b>MuJoCo 4.0.1</b></div></header>
 <div class="intro"><div><h1>Полигон FS90 Compact</h1><p>Испытания походки на разных поверхностях</p></div><span class="mono">ESP32 &nbsp;/&nbsp; 8 приводов</span></div>
 <div class="layout"><section class="viewport" aria-label="Трёхмерный полигон"><div id="stage" class="stage" tabindex="0"><div class="hud"><span class="dot"></span><span id="state">Загрузка модели</span></div><div class="cameras" aria-label="Камера"><button data-cam="orbit" aria-pressed="true">Орбита</button><button data-cam="side" aria-pressed="false">Сбоку</button><button data-cam="top" aria-pressed="false">Сверху</button></div><div class="scale">Сетка 50 мм</div><div class="yaw" title="Суммарный поворот от старта. Плюс — влево">Поворот <b id="yaw">0°</b></div><div id="error" class="err" role="alert"></div></div>
 <div id="routeStatus" class="hint" hidden></div>
 <div class="transport"><button class="primary" id="play" disabled>▶ Начать заезд</button><button id="single" title="Продвинуть физику на 20 мс">+20 мс</button><button id="trial" title="Рассчитать двадцать секунд со стартовой позиции">Тест 20 с</button><button id="trialLong" hidden>Тест 40 с</button><button id="reset" title="Вернуть робота на старт">↺ Сброс</button><label class="field check"><input id="followCamera" type="checkbox" checked> Следить за собакой</label><span id="timer" class="time mono">0,00 с</span></div>
+<section id="actionPanel" class="action-panel" aria-label="Движения FS90" hidden>
+  <div class="action-buttons" aria-label="Команды для собаки">
+    <button type="button" data-action="run">Бег вперёд</button><button type="button" data-action="crouch">Присесть</button>
+    <button type="button" data-action="bow">Поклон</button><button type="button" data-action="paw">Дай лапу</button>
+  </div>
+  <p class="pilot-readout"><strong id="pilotState">Ходьба по рельефу</strong><span>Углы передних бёдер в модели: левое <output id="senseLeft">—</output>, правое <output id="senseRight">—</output></span></p>
+</section>
 <div class="pilot"><div class="padbox"><div class="padhead"><h2>Управление</h2><output id="commandName"></output></div><div class="motionpad" id="motionPad" role="group" aria-label="Манёвры"></div><p class="hint">Нажмите кнопку для движения, ■ для стойки. На клавиатуре удерживайте WASD или стрелки.</p></div>
 <div><h2>Нагрузка сейчас · Н·м</h2><div class="livegrid" id="liveGrid"><span class="colname">Лапа</span><span class="colname">Бедро</span><span class="colname">Колено</span></div><p class="hint">Процент от доступного момента. Нажмите на значение, чтобы выделить серву и выбрать её график ниже.</p></div></div></section>
 <aside class="controls"><h2>Поверхность</h2><div class="cards" id="cards"></div><div class="params">
@@ -30,7 +45,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:14px 'Inter',-apple-sys
 <div><label class="field" for="grip">Коэффициент трения<output id="gripOut">0,65</output></label><input type="range" id="grip" min=".15" max="1.05" step=".05" value=".65"></div>
 <label id="seedwrap" class="field">Раскладка камней <select id="seed"><option value="17">A</option><option value="42" selected>B</option><option value="83">C</option></select></label>
 <label class="field">Манёвр <select id="direction"><option value="1">Вперёд</option><option value="0">Стойка</option><option value="-1">Назад</option></select></label>
-<label class="field" id="walkShapeField" hidden>Шаг FS90 <select id="walkShape"><option value="smooth">Плавный · 0,95 Гц</option><option value="classic">Исходный</option></select></label>
+<label class="field" id="walkShapeField" hidden>Шаг FS90 <select id="walkShape"><option value="terrain">По рельефу · по углам бёдер</option><option value="smooth">Плавный · 0,95 Гц</option><option value="classic">Исходный</option></select></label>
 <label class="field">Привод <select id="drive"></select></label>
 <label class="field check"><input type="checkbox" id="speedCurve" checked> Момент с учётом скорости</label>
 <label class="field" id="brainWrap" hidden>Походка <select id="brain"><option value="off">Обычный шаг</option><option value="feedback">ESP32 · по углам</option><option value="on">Углы и два виртуальных дальномера</option></select></label>

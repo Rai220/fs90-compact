@@ -1,6 +1,26 @@
 {
   "host_command_tests": "passed",
+  "mock_io_checks": [
+    "two physical ADC channels with independent synthetic millivolt values; six missing readings",
+    "blank FRONT, persisted ALL/FRONT/NONE and legacy v1 calibration",
+    "TERRAIN, RUN, CROUCH, BOW, PAW; joint bounds and automatic home",
+    "fragmented and oversized USB input and invalid ranges",
+    "bounded return, busy rejection and completion timeout",
+    "disconnect, ADC loss, position, battery and timing faults",
+    "onboard BOOT finite terrain walk without USB, stop and release"
+  ],
   "compared_angles": 12000,
   "maximum_error_deg": 0.00012218672693364852,
-  "hardware_executed": false
+  "hardware_executed": false,
+  "source_sha256": {
+    "firmware/RoboDogTest/RoboDogTest.ino": "ed4ec32fd80aac52ddcbbddcc4fedd58a93610e494368b4a4777e3d8dea36429",
+    "firmware/RoboDogTest/Feedback.h": "9f7c5606fa10a1534996d2cd150302265f1ae9fb84190a165149aa22da96ba41",
+    "firmware/RoboDogTest/TerrainGait.h": "9dd70542526c4fd3cda2a500d6d1093b330229e525a83a1ba3ed534a70af7ce2",
+    "firmware/RoboDogTest/TerrainGaitTables.h": "fcd31ba78900dba99bb830cb4e2501bd49e266313a13e2248e96a73426d89c83",
+    "firmware/RoboDogTest/Actions.h": "844d3db8bf9b633637a002d7088e218a55c170db54a6d37202fdb878e4e9bec4",
+    "firmware/RoboDogTest/ActionFrames.h": "83ed3513706b7df70fdbf03044fbaf7849500d2c456ae44740641e0b1d33f1eb",
+    "firmware/test/host/bench.cpp": "a888190898605e812191471ef2d72b54b4efefa3125367d602ad08d6dcf0e16e",
+    "firmware/test/host/Arduino.h": "b85c51c3ba1df0004e331807674a7beccd64743779489b96e709cd4da14b4fb0",
+    "firmware/test/host/Preferences.h": "e8fb418feb7d0923d1419e6cf0fa4aa32f259b6d8c3dc00223b36f7855cab179"
+  }
 }

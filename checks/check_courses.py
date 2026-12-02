@@ -14,7 +14,6 @@ HEIGHTS = {
     'compact': {'home': 15, 'yard': 5, 'step': 18},
     'terrain': {'home': 20, 'yard': 16, 'step': 18},
 }
-FS90_TRIAL = {'flat': 'flat', 'home': 'school_home15', 'yard': 'school_yard42'}
 
 
 def verify_choice(page, name, value):
@@ -63,9 +62,9 @@ def verify_run(page, model, course, references):
     compact = model == 'compact'
     height = HEIGHTS[model].get(course)
     if compact:
-        assert target.path.endswith('/simulator/FS90_Lab.html') and target.fragment == 'school'
-        expect(page.locator('#drive')).to_have_value('school')
-        expect(page.locator('#simMass')).to_have_text('188')
+        assert target.path.endswith('/simulator/FS90_Lab.html') and target.fragment == 'adaptive'
+        expect(page.locator('#drive')).to_have_value('front')
+        expect(page.locator('#simMass')).to_have_text('196')
         expect(page.locator('#cards [aria-pressed=true]')).to_have_attribute('data-mode', course)
         # Visibility here depends on the instantiated Run's route property.
         assert page.locator('#routeStatus').is_visible() == (course in ('home', 'yard'))
@@ -90,16 +89,11 @@ def verify_run(page, model, course, references):
     if compact:
         # Compare the actual body's travel to the existing deterministic solver runs.
         page.locator('#trial').click()
-        distance = int(page.locator('#dist').inner_text())
-        if course in FS90_TRIAL:
-            assert distance == references[FS90_TRIAL[course]], (course, distance)
-        else:
-            # This particular 18 mm comparison is new. Repeat via the simulator's own controls.
-            page.locator('[data-mode=step]').click()
-            page.locator('#level').fill('18')
-            page.locator('#level').dispatch_event('change')
-            page.locator('#trial').click()
-            assert distance == int(page.locator('#dist').inner_text()), (course, distance)
+        distance = int(''.join(page.locator('#dist').inner_text().split()))
+        expected = references[course]
+        assert abs(distance - expected['x_mm']) <= 0.55, (course, distance, expected)
+        if course in ('step', 'home'):
+            assert ('Все лапы наверху' in page.locator('#stepStatus').inner_text()) == (expected['all_feet_up_s'] is not None)
     else:
         # The trace exports the configuration and first sample from the running physics instance.
         with page.expect_download() as saved:
@@ -142,8 +136,7 @@ def check_keyboard(page, url):
 
 def main():
     url = sys.argv[1] if len(sys.argv) > 1 else (ROOT / 'index.html').as_uri()
-    references = {r['id']: r['x_mm'] for r in json.loads((ROOT / 'checks/walk_loads.json').read_text())['trials']
-                  if r['style'] == 'smooth' and r['profile'] == 'school'}
+    references = json.loads((ROOT / 'checks/front_terrain.json').read_text())['canonical']
     cache = Path.home() / 'Library/Caches/ms-playwright'
     shells = sorted(cache.glob('chromium_headless_shell-*/**/chrome-headless-shell'), key=lambda f: f.stat().st_mtime)
     with sync_playwright() as playwright:

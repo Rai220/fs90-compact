@@ -2,13 +2,57 @@
   "board": "ESP32 DevKitC V4 WROOM-32E 4 MB",
   "platform": "espressif32@6.12.0",
   "pio_result": "SUCCESS",
-  "image_sha256": "aede0bfe6b063a8a4b905a9b5f984c6b97c0a173e2480ab05c2c0f689796ea23",
+  "image_sha256": "4d5c73ef60ee4c3b4f9d7776d92587f6d78b55e559d9a5d199d6b934c9b2887a",
+  "image_bytes": 419232,
   "flash_offset": 0,
   "segments_verified": {
+    "0x1000": "3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8",
     "0x8000": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1",
     "0xe000": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
-    "0x10000": "e4fef5e94d8e8b231aa0962708440bca797df6eb58bdb38b9c8786eb2947f41a",
-    "0x1000": "3d234a7471f67b013686dabd4dee7c1fa915c9928463616a94bc9297acf1abf8"
+    "0x10000": "389a40c1a98536782018e70df55c28965d815fea5d52a08dddaba398b3c5ba73"
   },
-  "physical_board": false
+  "source_sha256": {
+    "RoboDogTest/ActionFrames.h": "83ed3513706b7df70fdbf03044fbaf7849500d2c456ae44740641e0b1d33f1eb",
+    "RoboDogTest/Actions.h": "844d3db8bf9b633637a002d7088e218a55c170db54a6d37202fdb878e4e9bec4",
+    "RoboDogTest/Feedback.h": "9f7c5606fa10a1534996d2cd150302265f1ae9fb84190a165149aa22da96ba41",
+    "RoboDogTest/GaitTable.h": "6e3cc5c374a458b72b397bcb1f924fafef969fa8058f997479175d5cf94dba29",
+    "RoboDogTest/Motion.h": "e637e41f0aded0ee2febab007c67a19fffc14a390758532bdcaa2c0a64aac49b",
+    "RoboDogTest/RoboDogTest.ino": "ed4ec32fd80aac52ddcbbddcc4fedd58a93610e494368b4a4777e3d8dea36429",
+    "RoboDogTest/SmoothGaitTable.h": "847e9a855f79bbb34fb65233a6586a77173d02a2aa0eb3a2311fcd943259fa3a",
+    "RoboDogTest/TerrainGait.h": "9dd70542526c4fd3cda2a500d6d1093b330229e525a83a1ba3ed534a70af7ce2",
+    "RoboDogTest/TerrainGaitTables.h": "fcd31ba78900dba99bb830cb4e2501bd49e266313a13e2248e96a73426d89c83",
+    "platformio.ini": "e7d787b2c08e04999cd29e56421c7449219163d904320bd1eb0cb3d81482a34a"
+  },
+  "app_flash": {
+    "used_bytes": 353337,
+    "capacity_bytes": 1310720,
+    "free_bytes": 957383
+  },
+  "static_ram": {
+    "used_bytes": 22492,
+    "capacity_bytes": 327680,
+    "free_bytes": 305188
+  },
+  "configured_cpu_hz": 240000000,
+  "scheduled_controller_hz": 50,
+  "physical_board": false,
+  "native_profile": {
+    "execution": "native C++ -O2, math only, no device I/O",
+    "os": "Darwin",
+    "machine": "arm64",
+    "ticks_per_batch": 1000,
+    "batches": 100,
+    "microseconds_per_tick_from_batch_means": {
+      "terrain": {
+        "median": 0.036542,
+        "p95": 0.040958,
+        "maximum": 0.045708
+      },
+      "run": {
+        "median": 0.004042,
+        "p95": 0.004125,
+        "maximum": 0.004167
+      }
+    }
+  }
 }

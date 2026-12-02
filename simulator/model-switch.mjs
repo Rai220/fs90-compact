@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs';
 
 const theme = readFileSync(new URL('./project.css', import.meta.url), 'utf8');
 const models = [
-  {id: 'compact', title: 'Бюджетная', servos: '8 × FS90', href: '../simulator/FS90_Lab.html#school'},
+  {id: 'compact', title: 'Бюджетная', servos: '8 × FS90', href: '../simulator/FS90_Lab.html#adaptive'},
   {id: 'terrain', title: 'Мощная', servos: '12 × ST3215', href: '../terrain_lab/Terrain_Lab.html'},
 ];
 

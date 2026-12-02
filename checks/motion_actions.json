@@ -1,0 +1,1228 @@
+{
+  "engine": "MuJoCo 4.0.1",
+  "physical_tests": 0,
+  "profile": "2 FS90-FB + 6 FS90",
+  "mass_g": 196,
+  "fixed_floor": "flat",
+  "command_dt_ms": 20,
+  "integration_dt_ms": 2,
+  "pwm_model": "position PD, torque/velocity envelope",
+  "walk_reference": "smooth 0.95 Hz",
+  "run_hz": 2.7777777777777777,
+  "run_comparison_window": "full cycles between run-in and run-out; same wall-clock interval for walk",
+  "flight_definition": "zero MuJoCo geometric contacts; reported events last at least 3 consecutive integration steps",
+  "parity": {
+    "frames": 2424,
+    "channels": 8,
+    "max_abs_error_deg": 0.0000037,
+    "start_pose_deg": [
+      -14,
+      47,
+      -24,
+      32,
+      26,
+      -52,
+      15,
+      -45
+    ],
+    "cycles": [
+      1,
+      8,
+      40
+    ]
+  },
+  "cases": [
+    {
+      "id": "walk",
+      "friction": 0.35,
+      "cycles": 8,
+      "distance_mm": 87.05,
+      "time_s": 3.9,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 47.69,
+          "rms_mNm": 8.14,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 16.52,
+          "torque_limited_pct": 4.31
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 47.68,
+          "rms_mNm": 8.2,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 15.15,
+          "torque_limited_pct": 3.23
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 52.48,
+          "rms_mNm": 8.9,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 14.06,
+          "torque_limited_pct": 2.41
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 52.5,
+          "rms_mNm": 9.09,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 16.45,
+          "torque_limited_pct": 4.41
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 2.31,
+      "max_measured_front_hip_error_deg": [
+        1.91,
+        1.91
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 23.58,
+      "contact_free_episodes_at_least_6ms": 0,
+      "longest_contact_free_ms": 2,
+      "steady_contact_free_pct": 0.35,
+      "max_simultaneous_sole_clearance_mm": 0.007
+    },
+    {
+      "id": "run",
+      "friction": 0.35,
+      "cycles": 8,
+      "distance_mm": 292.57,
+      "time_s": 3.9,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 24.27,
+          "torque_limited_pct": 8.46
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 20.51,
+          "torque_limited_pct": 5.64
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 24.06,
+          "torque_limited_pct": 8.1
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 21.44,
+          "torque_limited_pct": 6.92
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.13,
+          "torque_limited_pct": 9.13
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 24.58,
+          "torque_limited_pct": 8.67
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.09,
+          "torque_limited_pct": 9.23
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 24.04,
+          "torque_limited_pct": 8
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 2.35,
+      "max_measured_front_hip_error_deg": [
+        7.54,
+        7.62
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 88.8,
+      "contact_free_episodes_at_least_6ms": 22,
+      "longest_contact_free_ms": 12,
+      "steady_contact_free_pct": 9.79,
+      "max_simultaneous_sole_clearance_mm": 0.263
+    },
+    {
+      "id": "walk",
+      "friction": 0.65,
+      "cycles": 8,
+      "distance_mm": 88.63,
+      "time_s": 3.9,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 47.84,
+          "rms_mNm": 8.52,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 16.65,
+          "torque_limited_pct": 4.31
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 47.81,
+          "rms_mNm": 8.64,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 15.35,
+          "torque_limited_pct": 3.23
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 54.32,
+          "rms_mNm": 9.7,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 13.84,
+          "torque_limited_pct": 2.21
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 52.5,
+          "rms_mNm": 9.62,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 13.7,
+          "torque_limited_pct": 1.95
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.14,
+      "max_abs_tilt_deg": 2.29,
+      "max_measured_front_hip_error_deg": [
+        1.91,
+        1.91
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 24.11,
+      "contact_free_episodes_at_least_6ms": 0,
+      "longest_contact_free_ms": 0,
+      "steady_contact_free_pct": 0,
+      "max_simultaneous_sole_clearance_mm": 0
+    },
+    {
+      "id": "run",
+      "friction": 0.65,
+      "cycles": 8,
+      "distance_mm": 318.31,
+      "time_s": 3.9,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.49,
+          "torque_limited_pct": 8.31
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 21.87,
+          "torque_limited_pct": 7.23
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.38,
+          "torque_limited_pct": 8.92
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 22.19,
+          "torque_limited_pct": 7.23
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 28.8,
+          "torque_limited_pct": 12.77
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.07,
+          "torque_limited_pct": 7.28
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 28.16,
+          "torque_limited_pct": 12.05
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.3,
+          "torque_limited_pct": 8.05
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 2.48,
+      "max_measured_front_hip_error_deg": [
+        7.75,
+        7.86
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 96.22,
+      "contact_free_episodes_at_least_6ms": 22,
+      "longest_contact_free_ms": 12,
+      "steady_contact_free_pct": 8.19,
+      "max_simultaneous_sole_clearance_mm": 0.31
+    },
+    {
+      "id": "walk",
+      "friction": 0.85,
+      "cycles": 8,
+      "distance_mm": 87.91,
+      "time_s": 3.9,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 47.93,
+          "rms_mNm": 8.57,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 16.71,
+          "torque_limited_pct": 4.31
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 47.86,
+          "rms_mNm": 8.68,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 15.4,
+          "torque_limited_pct": 3.23
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 55.35,
+          "rms_mNm": 9.86,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 11.17,
+          "torque_limited_pct": 0.36
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 54.9,
+          "rms_mNm": 9.83,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 11.47,
+          "torque_limited_pct": 0.46
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.14,
+      "max_abs_tilt_deg": 2.2,
+      "max_measured_front_hip_error_deg": [
+        1.92,
+        1.9
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 23.93,
+      "contact_free_episodes_at_least_6ms": 0,
+      "longest_contact_free_ms": 0,
+      "steady_contact_free_pct": 0,
+      "max_simultaneous_sole_clearance_mm": 0
+    },
+    {
+      "id": "run",
+      "friction": 0.85,
+      "cycles": 8,
+      "distance_mm": 326.61,
+      "time_s": 3.9,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 26.19,
+          "torque_limited_pct": 8.46
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 21.34,
+          "torque_limited_pct": 5.95
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 26.14,
+          "torque_limited_pct": 8.87
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 21.63,
+          "torque_limited_pct": 6.31
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 30.4,
+          "torque_limited_pct": 14.56
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.53,
+          "torque_limited_pct": 6.97
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 30.26,
+          "torque_limited_pct": 13.85
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 25.17,
+          "torque_limited_pct": 7.03
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 2.43,
+      "max_measured_front_hip_error_deg": [
+        7.84,
+        7.89
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 98.88,
+      "contact_free_episodes_at_least_6ms": 23,
+      "longest_contact_free_ms": 12,
+      "steady_contact_free_pct": 7.99,
+      "max_simultaneous_sole_clearance_mm": 0.184
+    },
+    {
+      "id": "run",
+      "friction": 0.65,
+      "cycles": 1,
+      "distance_mm": 71.86,
+      "time_s": 1.38,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 20.7,
+          "torque_limited_pct": 4.49
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 18.06,
+          "torque_limited_pct": 5.36
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 21.11,
+          "torque_limited_pct": 5.36
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 18.32,
+          "torque_limited_pct": 4.93
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 23.48,
+          "torque_limited_pct": 7.39
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 19.58,
+          "torque_limited_pct": 4.2
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 22.99,
+          "torque_limited_pct": 6.67
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 19.44,
+          "torque_limited_pct": 4.49
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 2.27,
+      "max_measured_front_hip_error_deg": [
+        7.75,
+        7.86
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 92.1,
+      "contact_free_episodes_at_least_6ms": 5,
+      "longest_contact_free_ms": 10,
+      "steady_contact_free_pct": 8.89,
+      "max_simultaneous_sole_clearance_mm": 0.196
+    },
+    {
+      "id": "run",
+      "friction": 0.65,
+      "cycles": 40,
+      "distance_mm": 1507.03,
+      "time_s": 15.42,
+      "peak_joint_torque_mNm": 63.74,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 27.11,
+          "torque_limited_pct": 9.9
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 23.19,
+          "torque_limited_pct": 7.78
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 27.05,
+          "torque_limited_pct": 10.17
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 22.67,
+          "torque_limited_pct": 7.09
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 30.05,
+          "torque_limited_pct": 13.83
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 26.36,
+          "torque_limited_pct": 8.13
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 63.74,
+          "rms_mNm": 29.95,
+          "torque_limited_pct": 13.83
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 63.74,
+          "rms_mNm": 26.88,
+          "torque_limited_pct": 9.25
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 2.48,
+      "max_measured_front_hip_error_deg": [
+        7.86,
+        8.04
+      ],
+      "fallen": false,
+      "steady_speed_mm_s": 102.09,
+      "contact_free_episodes_at_least_6ms": 83,
+      "longest_contact_free_ms": 14,
+      "steady_contact_free_pct": 8,
+      "max_simultaneous_sole_clearance_mm": 0.443
+    },
+    {
+      "id": "crouch",
+      "friction": 0.35,
+      "cycles": null,
+      "distance_mm": -0.41,
+      "time_s": 2.46,
+      "peak_joint_torque_mNm": 34.77,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 19.43,
+          "rms_mNm": 3.8,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 34.77,
+          "rms_mNm": 8.56,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 19.43,
+          "rms_mNm": 3.8,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 34.77,
+          "rms_mNm": 8.56,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 19.34,
+          "rms_mNm": 3.75,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 34.58,
+          "rms_mNm": 8.35,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 19.34,
+          "rms_mNm": 3.75,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 34.58,
+          "rms_mNm": 8.35,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 0.13,
+      "max_measured_front_hip_error_deg": [
+        0.57,
+        0.57
+      ],
+      "fallen": false,
+      "chassis_drop_mm": 5.92
+    },
+    {
+      "id": "crouch",
+      "friction": 0.65,
+      "cycles": null,
+      "distance_mm": 0.11,
+      "time_s": 2.46,
+      "peak_joint_torque_mNm": 36.04,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 17.26,
+          "rms_mNm": 4.33,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 36.04,
+          "rms_mNm": 8.88,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 17.26,
+          "rms_mNm": 4.33,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 36.04,
+          "rms_mNm": 8.88,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 17.19,
+          "rms_mNm": 4.32,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 35.85,
+          "rms_mNm": 8.66,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 17.19,
+          "rms_mNm": 4.32,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 35.85,
+          "rms_mNm": 8.66,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 0.02,
+      "max_measured_front_hip_error_deg": [
+        0.5,
+        0.5
+      ],
+      "fallen": false,
+      "chassis_drop_mm": 5.82
+    },
+    {
+      "id": "crouch",
+      "friction": 0.85,
+      "cycles": null,
+      "distance_mm": -0.33,
+      "time_s": 2.46,
+      "peak_joint_torque_mNm": 38.9,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 15.32,
+          "rms_mNm": 5.23,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 38.9,
+          "rms_mNm": 9.28,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 15.32,
+          "rms_mNm": 5.23,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 38.9,
+          "rms_mNm": 9.28,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 15.4,
+          "rms_mNm": 5.22,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 38.72,
+          "rms_mNm": 9.1,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 15.4,
+          "rms_mNm": 5.22,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 38.72,
+          "rms_mNm": 9.1,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 0.1,
+      "max_measured_front_hip_error_deg": [
+        0.49,
+        0.49
+      ],
+      "fallen": false,
+      "chassis_drop_mm": 5.82
+    },
+    {
+      "id": "bow",
+      "friction": 0.35,
+      "cycles": null,
+      "distance_mm": 1.83,
+      "time_s": 2.58,
+      "peak_joint_torque_mNm": 37.44,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 17.51,
+          "rms_mNm": 4.14,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 37.44,
+          "rms_mNm": 8.6,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 17.51,
+          "rms_mNm": 4.14,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 37.44,
+          "rms_mNm": 8.6,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 11.77,
+          "rms_mNm": 3.23,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 24.42,
+          "rms_mNm": 5.59,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 11.77,
+          "rms_mNm": 3.23,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 24.42,
+          "rms_mNm": 5.59,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 6.62,
+      "max_measured_front_hip_error_deg": [
+        0.62,
+        0.62
+      ],
+      "fallen": false,
+      "nose_down_deg": 6.62
+    },
+    {
+      "id": "bow",
+      "friction": 0.65,
+      "cycles": null,
+      "distance_mm": 1,
+      "time_s": 2.58,
+      "peak_joint_torque_mNm": 37.4,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 16.41,
+          "rms_mNm": 3.77,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 37.4,
+          "rms_mNm": 8.69,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 16.41,
+          "rms_mNm": 3.77,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 37.4,
+          "rms_mNm": 8.69,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 12.92,
+          "rms_mNm": 3.46,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 24.6,
+          "rms_mNm": 5.72,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 12.92,
+          "rms_mNm": 3.46,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 24.6,
+          "rms_mNm": 5.72,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 6.59,
+      "max_measured_front_hip_error_deg": [
+        0.61,
+        0.61
+      ],
+      "fallen": false,
+      "nose_down_deg": 6.59
+    },
+    {
+      "id": "bow",
+      "friction": 0.85,
+      "cycles": null,
+      "distance_mm": 0.79,
+      "time_s": 2.58,
+      "peak_joint_torque_mNm": 37.75,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 16.38,
+          "rms_mNm": 3.68,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 37.75,
+          "rms_mNm": 8.44,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 16.38,
+          "rms_mNm": 3.68,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 37.75,
+          "rms_mNm": 8.44,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 13.4,
+          "rms_mNm": 3.47,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 24.02,
+          "rms_mNm": 5.63,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 13.4,
+          "rms_mNm": 3.47,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 24.02,
+          "rms_mNm": 5.63,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 6.6,
+      "max_measured_front_hip_error_deg": [
+        0.59,
+        0.59
+      ],
+      "fallen": false,
+      "nose_down_deg": 6.6
+    },
+    {
+      "id": "paw",
+      "friction": 0.35,
+      "cycles": null,
+      "distance_mm": -0.45,
+      "time_s": 4.22,
+      "peak_joint_torque_mNm": 45.83,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 28.91,
+          "rms_mNm": 5.61,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 45.83,
+          "rms_mNm": 5.59,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 11.78,
+          "rms_mNm": 4.4,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 11.29,
+          "rms_mNm": 8.68,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 14.94,
+          "rms_mNm": 10.67,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 6.63,
+          "rms_mNm": 3.4,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 15.08,
+          "rms_mNm": 2.77,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 6.78,
+          "rms_mNm": 2.08,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 0.95,
+      "max_measured_front_hip_error_deg": [
+        1.18,
+        0.52
+      ],
+      "fallen": false,
+      "left_forepaw_clearance_mm": 13.96,
+      "continuous_three_feet_support_ms": 2102,
+      "two_waves_signed_travel_mm": [
+        -12.95,
+        12.97,
+        -12.97,
+        12.97
+      ]
+    },
+    {
+      "id": "paw",
+      "friction": 0.65,
+      "cycles": null,
+      "distance_mm": 0.03,
+      "time_s": 4.22,
+      "peak_joint_torque_mNm": 45.81,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 28.84,
+          "rms_mNm": 5.74,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 45.81,
+          "rms_mNm": 5.62,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 10.86,
+          "rms_mNm": 4.27,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 10.8,
+          "rms_mNm": 8.62,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 16.2,
+          "rms_mNm": 10.56,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 4.9,
+          "rms_mNm": 3.45,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 11.93,
+          "rms_mNm": 2.65,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 5.36,
+          "rms_mNm": 2.07,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 0.96,
+      "max_measured_front_hip_error_deg": [
+        1.18,
+        0.56
+      ],
+      "fallen": false,
+      "left_forepaw_clearance_mm": 13.82,
+      "continuous_three_feet_support_ms": 2710,
+      "two_waves_signed_travel_mm": [
+        -12.96,
+        12.98,
+        -12.98,
+        12.98
+      ]
+    },
+    {
+      "id": "paw",
+      "friction": 0.85,
+      "cycles": null,
+      "distance_mm": 0.2,
+      "time_s": 4.22,
+      "peak_joint_torque_mNm": 45.81,
+      "joints": [
+        {
+          "name": "FL hip",
+          "peak_mNm": 28.84,
+          "rms_mNm": 6.09,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FL knee",
+          "peak_mNm": 45.81,
+          "rms_mNm": 5.73,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR hip",
+          "peak_mNm": 10.97,
+          "rms_mNm": 4.24,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "FR knee",
+          "peak_mNm": 10.74,
+          "rms_mNm": 8.6,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL hip",
+          "peak_mNm": 18.7,
+          "rms_mNm": 10.47,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RL knee",
+          "peak_mNm": 5.97,
+          "rms_mNm": 3.58,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR hip",
+          "peak_mNm": 12.16,
+          "rms_mNm": 2.7,
+          "torque_limited_pct": 0
+        },
+        {
+          "name": "RR knee",
+          "peak_mNm": 5.7,
+          "rms_mNm": 2.07,
+          "torque_limited_pct": 0
+        }
+      ],
+      "all_four_feet_support_after_1s": true,
+      "final_max_home_error_deg": 0.13,
+      "max_abs_tilt_deg": 0.98,
+      "max_measured_front_hip_error_deg": [
+        1.18,
+        0.56
+      ],
+      "fallen": false,
+      "left_forepaw_clearance_mm": 13.65,
+      "continuous_three_feet_support_ms": 2700,
+      "two_waves_signed_travel_mm": [
+        -12.97,
+        12.98,
+        -12.98,
+        12.98
+      ]
+    }
+  ]
+}

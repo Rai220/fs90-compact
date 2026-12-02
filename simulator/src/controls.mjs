@@ -43,6 +43,7 @@ export function setupMotion(select,pad,onDrive){
  choose('1');
  return {
   command(){const [,forward,turn]=actions.find(([id])=>id===select.value);return [forward,turn];},
-  stopKeys
+  stopKeys,
+  stand(){held.clear();choose('0');}
  };
 }

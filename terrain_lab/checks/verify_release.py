@@ -464,12 +464,12 @@ def validate(check_only=False):
         'index.html', 'BUDGET_RU.md', 'media/fs90-terrain-preview.webp', 'media/st3215-terrain-preview.webp',
         'simulator/FS90_Lab.html', 'simulator/model-switch.mjs', 'simulator/course-links.mjs', 'simulator/project.css',
         'simulator/camera-follow.mjs',
-        'checks/check_model_switch.py', 'checks/check_courses.py', 'checks/check_camera.py', 'checks/walk_loads.json',
+        'checks/check_model_switch.py', 'checks/check_courses.py', 'checks/check_camera.py', 'checks/front_terrain.json',
     ]
     shared.extend('simulator/src/'+n for n in ['physics.mjs', 'loads.mjs', 'threshold.mjs', 'gait.json'])
     for name in shared:
         assert (ROOT.parent/name).is_file(), name
-    assert 'href="../simulator/FS90_Lab.html#school"' in html
+    assert 'href="../simulator/FS90_Lab.html#adaptive"' in html
     compact = (ROOT.parent/'simulator/FS90_Lab.html').read_text()
     assert 'href="../terrain_lab/Terrain_Lab.html"' in compact
     assert 'href="../index.html?model=terrain"' in html and 'href="../index.html?model=compact"' in compact

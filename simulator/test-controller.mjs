@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import os from 'node:os';
+import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
@@ -45,6 +46,9 @@ try{
   }
  }
  if(rows.length!==1500||!Number.isFinite(error)||error>.002)throw Error('Controller angle mismatch '+error);
- fs.writeFileSync(path.join(root,'checks/controller_test.json'),JSON.stringify({host_command_tests:'passed',compared_angles:rows.length*8,maximum_error_deg:error,hardware_executed:false},null,2));
+ const files=['firmware/RoboDogTest/RoboDogTest.ino','firmware/RoboDogTest/Feedback.h','firmware/RoboDogTest/TerrainGait.h','firmware/RoboDogTest/TerrainGaitTables.h','firmware/RoboDogTest/Actions.h','firmware/RoboDogTest/ActionFrames.h','firmware/test/host/bench.cpp','firmware/test/host/Arduino.h','firmware/test/host/Preferences.h'];
+ const source_sha256=Object.fromEntries(files.map(f=>[f,createHash('sha256').update(fs.readFileSync(path.join(root,f))).digest('hex')]));
+ const checks=['two physical ADC channels with independent synthetic millivolt values; six missing readings','blank FRONT, persisted ALL/FRONT/NONE and legacy v1 calibration','TERRAIN, RUN, CROUCH, BOW, PAW; joint bounds and automatic home','fragmented and oversized USB input and invalid ranges','bounded return, busy rejection and completion timeout','disconnect, ADC loss, position, battery and timing faults','onboard BOOT finite terrain walk without USB, stop and release'];
+ fs.writeFileSync(path.join(root,'checks/controller_test.json'),JSON.stringify({host_command_tests:'passed',mock_io_checks:checks,compared_angles:rows.length*8,maximum_error_deg:error,hardware_executed:false,source_sha256},null,2)+'\n');
  console.log('Controller commands passed;',rows.length*8,'target angles within',error,'degrees.');
 }finally{fs.rmSync(temp,{recursive:true,force:true});}

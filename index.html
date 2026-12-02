@@ -105,7 +105,7 @@
             <label><input type="radio" name="model" value="compact">
               <span class="card model"><img src="media/fs90-terrain-preview.webp" alt="Компактная робособака в симуляторе">
                 <span class="model-copy"><span class="headline"><b>FS90 Compact</b><span class="radio" aria-hidden="true"></span></span>
-                <span class="model-detail">Бюджетная · 8 серв · 188 г · <strong class="option-price">≈ 7 800 ₽</strong></span></span>
+                <span class="model-detail">Бюджетная · 6 FS90 + 2 FS90-FB · 196 г · <strong class="option-price">≈ 13 500 ₽</strong></span></span>
               </span>
             </label>
           </div>
@@ -152,13 +152,13 @@
           </article>
           <article class="bom-model" id="bom-compact"><h3>FS90 Compact</h3>
             <table aria-label="Смета FS90 Compact"><tbody>
-              <tr><th scope="row">8 позиционных серв<small>FEETECH FS90, по две на лапу</small></th><td>1 680 ₽</td></tr>
+              <tr><th scope="row">8 позиционных серв<small>6 × FS90 и 2 × FS90-FB на передних бёдрах</small></th><td>7 438 ₽</td></tr>
               <tr><th scope="row">Управление<small>ESP32-DevKitC с WROOM-32D, 4 МБ</small></th><td>756 ₽</td></tr>
               <tr><th scope="row">Питание приводов<small>Преобразователь Pololu D24V50F5 на 5 В</small></th><td>2 545 ₽</td></tr>
               <tr><th scope="row">Аккумулятор и зарядник<small>1 аккумулятор 2S 300 мА·ч и балансный зарядник</small></th><td>1 076 ₽</td></tr>
               <tr><th scope="row">Рама, лапы и монтаж<small>1 кг PLA, плата-носитель, контроль батареи, проводка и крепёж</small></th><td>1 699 ₽</td></tr>
-            </tbody><tfoot><tr><th scope="row">Расчётная сумма</th><td>7 756 ₽</td></tr></tfoot></table>
-            <p>В расчёте один аккумулятор стоит около 476 ₽, зарядник — 600 ₽.</p>
+            </tbody><tfoot><tr><th scope="row">Расчётная сумма</th><td>13 514 ₽</td></tr></tfoot></table>
+            <p>Один аккумулятор — 476 ₽. Если найти два FS90-FB по 640 ₽, весь комплект обойдётся примерно в 8 616 ₽.</p>
             <a href="BUDGET_RU.md">Полная смета FS90 Compact</a>
           </article>
         </div>
@@ -185,7 +185,7 @@
       document.querySelector('#home-detail').textContent = compact ? 'Порог 15 мм' : 'Порог 20 мм';
       document.querySelector('#yard-detail').textContent = compact ? 'Камни 5 мм' : 'Камни 16 мм';
       const launch = compact
-        ? 'simulator/FS90_Lab.html?course=' + course + '#school'
+        ? 'simulator/FS90_Lab.html?course=' + course + '#adaptive'
         : 'terrain_lab/Terrain_Lab.html?course=' + course;
       document.querySelector('#launch').href = launch;
       const start = compact ? 'Нажмите «Начать заезд».' : 'Нажмите «Старт».';
